@@ -1,0 +1,43 @@
+expression Products =
+		let
+		  Source = Sql.Database("7zp3e6znuwjufhq4zvhzk5f2ja-wmpr7nut3mperiyizom5w4knya.datawarehouse.fabric.microsoft.com", "DP-8OO SQL DB"),
+		  #"Navigation 1" = Source{[Schema = "dbo", Item = "Products"]}[Data]
+		in
+		  #"Navigation 1"
+	lineageTag: 6104e90f-3f9e-4358-aa3a-b4d63688e2dc
+
+	annotation PBI_ResultType = Table
+
+expression ProductModel =
+		let
+		  Source = Sql.Database("7zp3e6znuwjufhq4zvhzk5f2ja-wmpr7nut3mperiyizom5w4knya.datawarehouse.fabric.microsoft.com", "DP-8OO SQL DB"),
+		  #"Navigation 1" = Source{[Schema = "dbo", Item = "ProductModel"]}[Data],
+		  #"Choose columns" = Table.SelectColumns(#"Navigation 1", {"ProductModelID", "Name", "CatalogDescription"})
+		in
+		  #"Choose columns"
+	lineageTag: a52774cd-88ea-4157-a830-facccb3a6a2f
+
+	annotation PBI_ResultType = Table
+
+expression ProductModelProductDescription =
+		let
+		  Source = Sql.Database("7zp3e6znuwjufhq4zvhzk5f2ja-wmpr7nut3mperiyizom5w4knya.datawarehouse.fabric.microsoft.com", "DP-8OO SQL DB"),
+		  #"Navigation 1" = Source{[Schema = "dbo", Item = "ProductModelProductDescription"]}[Data],
+		  #"Choose columns" = Table.SelectColumns(#"Navigation 1", {"ProductModelID", "ProductDescriptionID", "Culture"})
+		in
+		  #"Choose columns"
+	lineageTag: d13921dc-eb87-4fe1-b310-86a74fcfda6b
+
+	annotation PBI_ResultType = Table
+
+expression ProductDescription =
+		let
+		  Source = Sql.Database("7zp3e6znuwjufhq4zvhzk5f2ja-wmpr7nut3mperiyizom5w4knya.datawarehouse.fabric.microsoft.com", "DP-8OO SQL DB"),
+		  #"Navigation 1" = Source{[Schema = "dbo", Item = "ProductDescription"]}[Data],
+		  #"Choose columns" = Table.SelectColumns(#"Navigation 1", {"ProductDescriptionID", "Description"})
+		in
+		  #"Choose columns"
+	lineageTag: 7fb3261c-8651-441d-95d4-1679083442b4
+
+	annotation PBI_ResultType = Table
+

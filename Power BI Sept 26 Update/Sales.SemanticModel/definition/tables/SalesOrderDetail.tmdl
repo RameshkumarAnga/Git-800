@@ -1,0 +1,81 @@
+table SalesOrderDetail
+	lineageTag: 5620d6c2-9bad-493c-89af-bc2c0c4b598c
+
+	column SalesOrderID
+		dataType: int64
+		formatString: 0
+		lineageTag: a3b3542a-d8f1-492e-a83a-4e7319c9d9d4
+		summarizeBy: none
+		sourceColumn: SalesOrderID
+
+		annotation SummarizationSetBy = Automatic
+
+	column SalesOrderDetailID
+		dataType: int64
+		formatString: 0
+		lineageTag: 2f7d4020-b560-430f-8ed3-6d079dc7108c
+		summarizeBy: count
+		sourceColumn: SalesOrderDetailID
+
+		annotation SummarizationSetBy = Automatic
+
+	column OrderQty
+		dataType: int64
+		formatString: 0
+		lineageTag: 533ae3d9-4301-48b3-ab01-e52443abb220
+		summarizeBy: sum
+		sourceColumn: OrderQty
+
+		annotation SummarizationSetBy = Automatic
+
+	column ProductID
+		dataType: int64
+		formatString: 0
+		lineageTag: 4ac9358b-9124-47c2-a71f-62ae27a0a36d
+		summarizeBy: none
+		sourceColumn: ProductID
+
+		annotation SummarizationSetBy = Automatic
+
+	column UnitPrice
+		dataType: double
+		lineageTag: aa7cea21-2fe3-4e8a-a39b-c97170178c6a
+		summarizeBy: sum
+		sourceColumn: UnitPrice
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column UnitPriceDiscount
+		dataType: double
+		lineageTag: 3b4fc9e4-f4e9-4f00-8f7d-05f8e6fb87e3
+		summarizeBy: sum
+		sourceColumn: UnitPriceDiscount
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column LineTotal
+		dataType: double
+		lineageTag: 9382c1f5-df76-47e5-b1b4-ef9c778936f6
+		summarizeBy: sum
+		sourceColumn: LineTotal
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition SalesOrderDetail = m
+		mode: import
+		source =
+				let
+				  Source = Sql.Database("7zp3e6znuwjufhq4zvhzk5f2ja-wmpr7nut3mperiyizom5w4knya.datawarehouse.fabric.microsoft.com", "DP-8OO SQL DB"),
+				  #"Navigation 1" = Source{[Schema = "dbo", Item = "SalesOrderDetail"]}[Data],
+				  #"Choose columns" = Table.SelectColumns(#"Navigation 1", {"SalesOrderID", "SalesOrderDetailID", "OrderQty", "ProductID", "UnitPrice", "UnitPriceDiscount", "LineTotal"})
+				in
+				  #"Choose columns"
+
+	annotation PBI_ResultType = Table
+

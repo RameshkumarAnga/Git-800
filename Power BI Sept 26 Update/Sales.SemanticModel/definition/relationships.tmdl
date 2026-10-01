@@ -1,0 +1,28 @@
+relationship AutoDetected_5c21b800-46f8-4919-b50f-f5b5ae1b92d3
+	crossFilteringBehavior: bothDirections
+	fromCardinality: one
+	fromColumn: CustomerAddress.AddressID
+	toColumn: Address.AddressID
+
+relationship AutoDetected_d1089760-0a13-42e6-8261-7c967a239b55
+	fromColumn: CustomerAddress.CustomerID
+	toColumn: Customer.CustomerID
+
+relationship AutoDetected_d4a9384b-1477-4911-88bd-670230129e75
+	crossFilteringBehavior: bothDirections
+	fromCardinality: one
+	fromColumn: SalesOrderHeader.CustomerID
+	toColumn: Customer.CustomerID
+
+relationship AutoDetected_d89f2b08-0108-4ff5-be38-cfc67af9e2d6
+	fromColumn: SalesOrderDetail.ProductID
+	toColumn: Product.ProductID
+
+relationship AutoDetected_933e6931-5b7f-4282-a051-2c5086dde725
+	fromColumn: Product.ProductCategoryID
+	toColumn: ProductCategory.ProductCategoryID
+
+relationship AutoDetected_9ef6cb56-7ff5-4544-b391-8f22e44a877b
+	fromColumn: SalesOrderDetail.SalesOrderID
+	toColumn: SalesOrderHeader.SalesOrderID
+

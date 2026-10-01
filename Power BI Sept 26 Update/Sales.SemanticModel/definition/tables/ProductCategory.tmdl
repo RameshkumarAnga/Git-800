@@ -1,0 +1,41 @@
+table ProductCategory
+	lineageTag: 3d9528c0-a61a-4089-b0ee-55c9126f7403
+
+	column ProductCategoryID
+		dataType: int64
+		formatString: 0
+		lineageTag: 19b9becd-d314-4a45-af2b-4395947d7e07
+		summarizeBy: none
+		sourceColumn: ProductCategoryID
+
+		annotation SummarizationSetBy = Automatic
+
+	column ParentProductCategoryID
+		dataType: int64
+		formatString: 0
+		lineageTag: 4b122dfe-1af5-443a-a7d0-eb08b7194d2a
+		summarizeBy: none
+		sourceColumn: ParentProductCategoryID
+
+		annotation SummarizationSetBy = Automatic
+
+	column Name
+		dataType: string
+		lineageTag: f79a9416-1348-4411-8b11-e2e72c8fcc9c
+		summarizeBy: none
+		sourceColumn: Name
+
+		annotation SummarizationSetBy = Automatic
+
+	partition ProductCategory = m
+		mode: import
+		source =
+				let
+				  Source = Sql.Database("7zp3e6znuwjufhq4zvhzk5f2ja-wmpr7nut3mperiyizom5w4knya.datawarehouse.fabric.microsoft.com", "DP-8OO SQL DB"),
+				  #"Navigation 1" = Source{[Schema = "dbo", Item = "ProductCategory"]}[Data],
+				  #"Choose columns" = Table.SelectColumns(#"Navigation 1", {"ProductCategoryID", "ParentProductCategoryID", "Name"})
+				in
+				  #"Choose columns"
+
+	annotation PBI_ResultType = Table
+

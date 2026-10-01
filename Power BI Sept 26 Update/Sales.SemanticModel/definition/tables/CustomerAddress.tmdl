@@ -1,0 +1,41 @@
+table CustomerAddress
+	lineageTag: 51d368ee-edd0-4bc4-9692-f59581fc4017
+
+	column CustomerID
+		dataType: int64
+		formatString: 0
+		lineageTag: 1da4ff3f-49e9-49cf-8e2f-3cb7028a744a
+		summarizeBy: none
+		sourceColumn: CustomerID
+
+		annotation SummarizationSetBy = Automatic
+
+	column AddressID
+		dataType: int64
+		formatString: 0
+		lineageTag: 6469a459-1c1f-4bb5-b612-0671b8b3eeed
+		summarizeBy: none
+		sourceColumn: AddressID
+
+		annotation SummarizationSetBy = Automatic
+
+	column AddressType
+		dataType: string
+		lineageTag: f1fb6ca7-fe48-4263-ae86-448781ebcd17
+		summarizeBy: none
+		sourceColumn: AddressType
+
+		annotation SummarizationSetBy = Automatic
+
+	partition CustomerAddress = m
+		mode: import
+		source =
+				let
+				  Source = Sql.Database("7zp3e6znuwjufhq4zvhzk5f2ja-wmpr7nut3mperiyizom5w4knya.datawarehouse.fabric.microsoft.com", "DP-8OO SQL DB"),
+				  #"Navigation 1" = Source{[Schema = "dbo", Item = "CustomerAddress"]}[Data],
+				  #"Choose columns" = Table.SelectColumns(#"Navigation 1", {"CustomerID", "AddressID", "AddressType"})
+				in
+				  #"Choose columns"
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,122 @@
+table Product
+	lineageTag: b86e6d4b-7f1e-4a64-af34-c6c4b718266c
+
+	column ProductID
+		dataType: int64
+		formatString: 0
+		lineageTag: 9475ffc9-cbea-48e4-a606-bbc6d601c71f
+		summarizeBy: none
+		sourceColumn: ProductID
+
+		annotation SummarizationSetBy = Automatic
+
+	column Name
+		dataType: string
+		lineageTag: ce368efd-e27e-4680-b134-9ae7c2083c94
+		summarizeBy: none
+		sourceColumn: Name
+
+		annotation SummarizationSetBy = Automatic
+
+	column ProductNumber
+		dataType: string
+		lineageTag: 2b94ed3a-132b-472a-bd4a-9e81379426cf
+		summarizeBy: none
+		sourceColumn: ProductNumber
+
+		annotation SummarizationSetBy = Automatic
+
+	column Color
+		dataType: string
+		lineageTag: fb2c1908-83b0-4ac8-bf74-738c9f0b67e0
+		summarizeBy: none
+		sourceColumn: Color
+
+		annotation SummarizationSetBy = Automatic
+
+	column StandardCost
+		dataType: double
+		lineageTag: f9f7c37e-95e2-49a9-96ab-573265490fbb
+		summarizeBy: sum
+		sourceColumn: StandardCost
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column ListPrice
+		dataType: double
+		lineageTag: ee155a9e-c793-46da-9d9e-4ccaa6280d69
+		summarizeBy: sum
+		sourceColumn: ListPrice
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Size
+		dataType: string
+		lineageTag: 29d0370a-810d-4fea-ab12-9ce59ec4d7e9
+		summarizeBy: none
+		sourceColumn: Size
+
+		annotation SummarizationSetBy = Automatic
+
+	column Weight
+		dataType: double
+		lineageTag: cb237e80-84aa-4082-98e3-772e70771840
+		summarizeBy: sum
+		sourceColumn: Weight
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column ProductCategoryID
+		dataType: int64
+		formatString: 0
+		lineageTag: 751627ad-75f4-43da-bc7f-ab0228bb0a94
+		summarizeBy: none
+		sourceColumn: ProductCategoryID
+
+		annotation SummarizationSetBy = Automatic
+
+	column ProductModelID
+		dataType: int64
+		formatString: 0
+		lineageTag: b9ffbfc2-3fef-4f65-a02f-584fb5d44040
+		summarizeBy: count
+		sourceColumn: ProductModelID
+
+		annotation SummarizationSetBy = Automatic
+
+	column SellStartDate
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 95f1cb1a-8008-4cac-accd-1d3c5d443e37
+		summarizeBy: none
+		sourceColumn: SellStartDate
+
+		annotation SummarizationSetBy = Automatic
+
+	column SellEndDate
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: a9ad2882-6458-4b3b-8e6e-ffd895b56790
+		summarizeBy: none
+		sourceColumn: SellEndDate
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Product = m
+		mode: import
+		source =
+				let
+				  Source = Sql.Database("7zp3e6znuwjufhq4zvhzk5f2ja-wmpr7nut3mperiyizom5w4knya.datawarehouse.fabric.microsoft.com", "DP-8OO SQL DB"),
+				  #"Navigation 1" = Source{[Schema = "dbo", Item = "Product"]}[Data],
+				  #"Choose columns" = Table.SelectColumns(#"Navigation 1", {"ProductID", "Name", "ProductNumber", "Color", "StandardCost", "ListPrice", "Size", "Weight", "ProductCategoryID", "ProductModelID", "SellStartDate", "SellEndDate"})
+				in
+				  #"Choose columns"
+
+	annotation PBI_ResultType = Table
+

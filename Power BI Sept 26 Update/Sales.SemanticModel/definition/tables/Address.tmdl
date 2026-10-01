@@ -1,0 +1,56 @@
+table Address
+	lineageTag: b531b652-d4cb-4130-97ef-36599c76cf08
+
+	column AddressID
+		dataType: int64
+		formatString: 0
+		lineageTag: c3d77f0e-da65-4992-ad22-b14e91cacd97
+		summarizeBy: none
+		sourceColumn: AddressID
+
+		annotation SummarizationSetBy = Automatic
+
+	column AddressLine1
+		dataType: string
+		lineageTag: efefaa05-3664-4e12-9534-e53c55388e59
+		summarizeBy: none
+		sourceColumn: AddressLine1
+
+		annotation SummarizationSetBy = Automatic
+
+	column City
+		dataType: string
+		lineageTag: 02a0566a-5fb5-41ad-9689-3fe502d406df
+		summarizeBy: none
+		sourceColumn: City
+
+		annotation SummarizationSetBy = Automatic
+
+	column StateProvince
+		dataType: string
+		lineageTag: 895103dc-cad7-4d80-8ff1-474816f2b2c0
+		summarizeBy: none
+		sourceColumn: StateProvince
+
+		annotation SummarizationSetBy = Automatic
+
+	column CountryRegion
+		dataType: string
+		lineageTag: 5a5161ca-ad25-46b2-8b1d-f2f01133dcbe
+		summarizeBy: none
+		sourceColumn: CountryRegion
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Address = m
+		mode: import
+		source =
+				let
+				  Source = Sql.Database("7zp3e6znuwjufhq4zvhzk5f2ja-wmpr7nut3mperiyizom5w4knya.datawarehouse.fabric.microsoft.com", "DP-8OO SQL DB"),
+				  #"Navigation 1" = Source{[Schema = "dbo", Item = "Address"]}[Data],
+				  #"Choose columns" = Table.SelectColumns(#"Navigation 1", {"AddressID", "AddressLine1", "City", "StateProvince", "CountryRegion"})
+				in
+				  #"Choose columns"
+
+	annotation PBI_ResultType = Table
+

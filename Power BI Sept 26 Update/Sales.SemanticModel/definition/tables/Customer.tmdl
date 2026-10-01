@@ -1,0 +1,72 @@
+table Customer
+	lineageTag: 3b61f021-8e6c-4e29-9500-7fa94ce2b192
+
+	column CustomerID
+		dataType: int64
+		formatString: 0
+		lineageTag: 6eb81cac-b0f6-4e71-ad09-d9d0a4509771
+		summarizeBy: none
+		sourceColumn: CustomerID
+
+		annotation SummarizationSetBy = Automatic
+
+	column FirstName
+		dataType: string
+		lineageTag: 6864fdbd-08b4-48db-b1ee-fd46ec9ab2f7
+		summarizeBy: none
+		sourceColumn: FirstName
+
+		annotation SummarizationSetBy = Automatic
+
+	column LastName
+		dataType: string
+		lineageTag: e885eeaa-9abe-467c-a931-bfbfd1e16687
+		summarizeBy: none
+		sourceColumn: LastName
+
+		annotation SummarizationSetBy = Automatic
+
+	column CompanyName
+		dataType: string
+		lineageTag: e3f864d4-3a64-43d6-8bf2-5fbd23009283
+		summarizeBy: none
+		sourceColumn: CompanyName
+
+		annotation SummarizationSetBy = Automatic
+
+	column SalesPerson
+		dataType: string
+		lineageTag: d96e2d96-f6d2-416d-b508-00d1c78336f8
+		summarizeBy: none
+		sourceColumn: SalesPerson
+
+		annotation SummarizationSetBy = Automatic
+
+	column EmailAddress
+		dataType: string
+		lineageTag: 4930e0c0-63a3-4ee9-b23e-e6788c40108f
+		summarizeBy: none
+		sourceColumn: EmailAddress
+
+		annotation SummarizationSetBy = Automatic
+
+	column Phone
+		dataType: string
+		lineageTag: 0d00d504-ad9d-4e64-91aa-f85228d4a619
+		summarizeBy: none
+		sourceColumn: Phone
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Customer = m
+		mode: import
+		source =
+				let
+				  Source = Sql.Database("7zp3e6znuwjufhq4zvhzk5f2ja-wmpr7nut3mperiyizom5w4knya.datawarehouse.fabric.microsoft.com", "DP-8OO SQL DB"),
+				  #"Navigation 1" = Source{[Schema = "dbo", Item = "Customer"]}[Data],
+				  #"Choose columns" = Table.SelectColumns(#"Navigation 1", {"CustomerID", "FirstName", "LastName", "CompanyName", "SalesPerson", "EmailAddress", "Phone"})
+				in
+				  #"Choose columns"
+
+	annotation PBI_ResultType = Table
+

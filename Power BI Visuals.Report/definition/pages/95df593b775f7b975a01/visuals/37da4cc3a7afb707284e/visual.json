@@ -1,0 +1,283 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "37da4cc3a7afb707284e",
+  "position": {
+    "x": 310.05200508494164,
+    "y": 146.74217034554491,
+    "z": 4000,
+    "height": 830.7500288917139,
+    "width": 629.57124696637,
+    "tabOrder": 20
+  },
+  "visual": {
+    "visualType": "gantt51446F686266453390398E5631FF15A1",
+    "query": {
+      "queryState": {
+        "category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Gantt software project"
+                    }
+                  },
+                  "Property": "Category"
+                }
+              },
+              "queryRef": "Gantt software project.Category",
+              "nativeQueryRef": "Category"
+            }
+          ]
+        },
+        "taskId": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Gantt software project"
+                    }
+                  },
+                  "Property": "Task ID"
+                }
+              },
+              "queryRef": "Gantt software project.Task ID",
+              "nativeQueryRef": "Task ID"
+            }
+          ]
+        },
+        "task": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Gantt software project"
+                    }
+                  },
+                  "Property": "Task"
+                }
+              },
+              "queryRef": "Gantt software project.Task",
+              "nativeQueryRef": "Task"
+            }
+          ]
+        },
+        "startDate": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Gantt software project"
+                    }
+                  },
+                  "Property": "Start"
+                }
+              },
+              "queryRef": "Gantt software project.Start",
+              "nativeQueryRef": "Start"
+            }
+          ]
+        },
+        "endDate": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Gantt software project"
+                    }
+                  },
+                  "Property": "End"
+                }
+              },
+              "queryRef": "Gantt software project.End",
+              "nativeQueryRef": "End"
+            }
+          ]
+        },
+        "progress": {
+          "projections": [
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Gantt software project"
+                        }
+                      },
+                      "Property": "Progress"
+                    }
+                  },
+                  "Function": 0
+                }
+              },
+              "queryRef": "Sum(Gantt software project.Progress)",
+              "nativeQueryRef": "Sum of Progress"
+            }
+          ]
+        },
+        "dependencies": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Gantt software project"
+                    }
+                  },
+                  "Property": "Dependencies"
+                }
+              },
+              "queryRef": "Gantt software project.Dependencies",
+              "nativeQueryRef": "Dependencies"
+            }
+          ]
+        },
+        "markerDate": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Gantt software project"
+                    }
+                  },
+                  "Property": "FabCon"
+                }
+              },
+              "queryRef": "Gantt software project.FabCon Altanta",
+              "nativeQueryRef": "FabCon"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "Gantt software project"
+                  }
+                },
+                "Property": "Start"
+              }
+            },
+            "direction": "Ascending"
+          }
+        ],
+        "isDefaultSort": true
+      }
+    },
+    "objects": {
+      "bars": [
+        {
+          "properties": {
+            "barHeight": {
+              "expr": {
+                "Literal": {
+                  "Value": "24D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "labels": [
+        {
+          "properties": {
+            "taskWordWrap": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "taskFontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "12D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "grid": [
+        {
+          "properties": {}
+        }
+      ],
+      "connections": [
+        {
+          "properties": {}
+        }
+      ],
+      "groups": [
+        {
+          "properties": {}
+        }
+      ],
+      "todayMarker": [
+        {
+          "properties": {}
+        }
+      ],
+      "layout": [
+        {
+          "properties": {
+            "preset": {
+              "expr": {
+                "Literal": {
+                  "Value": "'comfortable'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Gantt chart I made and imported from file'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'GitHub copilot helped!'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

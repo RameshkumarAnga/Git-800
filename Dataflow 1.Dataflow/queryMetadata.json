@@ -1,0 +1,41 @@
+{
+  "formatVersion": "202502",
+  "computeEngineSettings": {
+    "allowModernEvaluationEngine": true
+  },
+  "name": "Dataflow 1",
+  "queryGroups": [],
+  "documentLocale": "en-US",
+  "gatewayObjectId": "eab3f563-ebaa-4385-995f-51017efd790a",
+  "queriesMetadata": {
+    "Financials": {
+      "queryId": "c5797fa2-9ab7-4487-90ac-54a43c119a36",
+      "queryName": "Financials",
+      "loadEnabled": false
+    },
+    "Financials_DataDestination": {
+      "queryId": "b043f8c5-dc4a-4be3-87aa-7e7072b2e4ca",
+      "queryName": "Financials_DataDestination",
+      "isHidden": true,
+      "loadEnabled": false
+    },
+    "DefaultDestination": {
+      "queryId": "1da78dc7-9f50-4202-9673-5e69bb3d74cc",
+      "queryName": "DefaultDestination",
+      "isHidden": true,
+      "loadEnabled": false
+    }
+  },
+  "connections": [
+    {
+      "path": "https://download.microsoft.com/download/1/4/E/14EDED28-6C58-4055-A65C-23B4DA81C4DE/Financial%20Sample.xlsx",
+      "kind": "Web",
+      "connectionId": "{\"ClusterId\":\"eab3f563-ebaa-4385-995f-51017efd790a\",\"DatasourceId\":\"1e02a6d6-de76-4d57-a344-19190a2b9cb2\"}"
+    },
+    {
+      "path": "FabricSql",
+      "kind": "FabricSql",
+      "connectionId": "{\"ClusterId\":\"eab3f563-ebaa-4385-995f-51017efd790a\",\"DatasourceId\":\"fa2fe0d7-22b8-4653-8503-e4dc1bcddb5c\"}"
+    }
+  ]
+}

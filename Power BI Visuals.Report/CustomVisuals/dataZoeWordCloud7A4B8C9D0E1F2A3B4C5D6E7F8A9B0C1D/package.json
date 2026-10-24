@@ -1,0 +1,29 @@
+{
+  "version": "1.0.5.0",
+  "author": {
+    "name": "Zoe Douglas",
+    "email": "zoe@datazoepowerbi.com"
+  },
+  "resources": [
+    {
+      "resourceId": "rId0",
+      "sourceType": 5,
+      "file": "resources/dataZoeWordCloud7A4B8C9D0E1F2A3B4C5D6E7F8A9B0C1D.pbiviz.json"
+    }
+  ],
+  "visual": {
+    "guid": "dataZoeWordCloud7A4B8C9D0E1F2A3B4C5D6E7F8A9B0C1D",
+    "name": "dataZoeWordCloud",
+    "displayName": "DataZoe Word Cloud",
+    "version": "1.0.5.0",
+    "description": "A beautiful word cloud visual with Fluent 2 design system styling",
+    "supportUrl": "https://datazoepowerbi.com",
+    "gitHubUrl": "",
+    "visualClassName": "Visual"
+  },
+  "metadata": {
+    "pbivizjson": {
+      "resourceId": "rId0"
+    }
+  }
+}

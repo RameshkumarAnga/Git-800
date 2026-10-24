@@ -1,0 +1,1256 @@
+{
+  "visual": {
+    "name": "dataZoeWordCloud",
+    "displayName": "DataZoe Word Cloud",
+    "guid": "dataZoeWordCloud7A4B8C9D0E1F2A3B4C5D6E7F8A9B0C1D",
+    "visualClassName": "Visual",
+    "version": "1.0.5.0",
+    "description": "A beautiful word cloud visual with Fluent 2 design system styling",
+    "supportUrl": "https://datazoepowerbi.com",
+    "gitHubUrl": ""
+  },
+  "author": {
+    "name": "Zoe Douglas",
+    "email": "zoe@datazoepowerbi.com"
+  },
+  "apiVersion": "5.3.0",
+  "style": "style/visual.less",
+  "stringResources": {
+    "de-DE": {
+      "Role_Words": "Wörter",
+      "Role_Values": "Werte",
+      "Role_Tooltips": "QuickInfos",
+      "Visual_PlotAreaBackground": "Diagrammbereich-Hintergrund",
+      "Visual_PlotAreaBackground_Description": "Hintergrundstyling für den Wortwolken-Container konfigurieren.",
+      "Visual_BackgroundColor": "Hintergrund",
+      "Visual_BackgroundColor_Description": "Hintergrundfarbe festlegen. Wortfarben werden automatisch für Lesbarkeit angepasst.",
+      "Visual_CornerRadius": "Eckenradius",
+      "Visual_CornerRadius_Description": "Ecken des Containers abrunden. 0 für eckige Ecken.",
+      "Visual_Padding": "Abstand",
+      "Visual_Padding_Description": "Abstand zwischen Containerrand und Wörtern festlegen.",
+      "Visual_ShowBorder": "Rahmen anzeigen",
+      "Visual_ShowBorder_Description": "Rahmen um den Wortwolken-Container anzeigen.",
+      "Visual_BorderWidth": "Rahmenbreite",
+      "Visual_BorderWidth_Description": "Rahmendicke in Pixeln festlegen.",
+      "Visual_BorderColor": "Rahmenfarbe",
+      "Visual_BorderColor_Description": "Rahmenfarbe festlegen.",
+      "Visual_EnableShadow": "Schatten",
+      "Visual_EnableShadow_Description": "Schlagschatten hinter dem Container hinzufügen.",
+      "Visual_Text": "Text",
+      "Visual_Text_Description": "Schrift- und Größeneinstellungen für die Wortanzeige konfigurieren.",
+      "Visual_Enable": "Aktivieren",
+      "Visual_Enable_Description": "Diese Einstellungsgruppe aktivieren oder deaktivieren.",
+      "Visual_LayoutCard": "Layout",
+      "Visual_LayoutCard_Description": "Wortanordnung und Abstände konfigurieren.",
+      "Visual_SplitText": "Text aufteilen",
+      "Visual_SplitText_Description": "Phrasen in einzelne Wörter aufteilen.",
+      "Visual_MinFontSize": "Min. Schriftgröße",
+      "Visual_MinFontSize_Description": "Kleinste Schriftgröße für Wörter mit niedrigen Werten.",
+      "Visual_MaxFontSize": "Max. Schriftgröße",
+      "Visual_MaxFontSize_Description": "Größte Schriftgröße für Wörter mit hohen Werten.",
+      "Visual_Font": "Schriftart",
+      "Visual_Font_Description": "Schriftfamilie für alle Wörter wählen.",
+      "Visual_Layout": "Layout",
+      "Visual_Layout_Description": "Anordnung der Wörter wählen. Archimedisch spiralt nach außen. Rechteckig füllt Zeilen. Kompakt maximiert Dichte. Zentriert platziert große Wörter in der Mitte. Zufällig verteilt Wörter.",
+      "Visual_Rotation": "Drehung",
+      "Visual_Rotation_Description": "Drehwinkel für Wörter festlegen. Horizontal: alle flach. Vertikal: 90°. Gemischt: wechselt 0° und 90°.",
+      "Visual_WordSpacing": "Abstand",
+      "Visual_WordSpacing_Description": "Mindestabstand zwischen Wörtern in Pixeln.",
+      "Visual_MaxWords": "Max. Wörter",
+      "Visual_MaxWords_Description": "Maximale Anzahl anzuzeigender Wörter. Wörter mit höchsten Werten erscheinen zuerst.",
+      "Visual_WordDelimiters": "Trennzeichen",
+      "Visual_WordDelimiters_Description": "Zusätzliche Zeichen zum Aufteilen von Phrasen eingeben. Leerzeichen werden immer verwendet.",
+      "Visual_MinWordLength": "Min. Wortlänge",
+      "Visual_MinWordLength_Description": "Wörter ausschließen, die kürzer als diese Zeichenanzahl sind.",
+      "Visual_ExcludeWords": "Ausgeschlossene Wörter",
+      "Visual_ExcludeWords_Description": "Auszuschließende Wörter eingeben, durch Kommas getrennt. Beispiel: der, und, oder, ein",
+      "Visual_Colors": "Farben",
+      "Visual_ColorScheme": "Farbschema",
+      "Visual_ColorScheme_Description": "Vordefinierte Palette wählen oder eigene Farben erstellen.",
+      "Visual_ImageDataUri": "Bild-URI",
+      "Visual_ImageDataUri_Description": "Base64-Daten-URI einfügen, um Farben aus einem Bild zu extrahieren.",
+      "Visual_ColorsToExtract": "Zu extrahierende Farben",
+      "Visual_ColorsToExtract_Description": "Anzahl der aus dem Bild zu extrahierenden Farben festlegen.",
+      "Visual_ShowExtractedColors": "Extrahierte Farben anzeigen",
+      "Visual_ShowExtractedColors_Description": "Die extrahierte Farbpalette auf dem Visual anzeigen.",
+      "Visual_CustomColor1": "Farbe 1",
+      "Visual_CustomColor1_Description": "Erste Farbe in der benutzerdefinierten Palette.",
+      "Visual_CustomColor2": "Farbe 2",
+      "Visual_CustomColor2_Description": "Zweite Farbe in der benutzerdefinierten Palette.",
+      "Visual_CustomColor3": "Farbe 3",
+      "Visual_CustomColor3_Description": "Dritte Farbe in der benutzerdefinierten Palette.",
+      "Visual_CustomColor4": "Farbe 4",
+      "Visual_CustomColor4_Description": "Vierte Farbe in der benutzerdefinierten Palette.",
+      "Visual_CustomColor5": "Farbe 5",
+      "Visual_CustomColor5_Description": "Fünfte Farbe in der benutzerdefinierten Palette.",
+      "Visual_Animation": "Animation",
+      "Visual_EnableAnimations": "Animationen",
+      "Visual_EnableAnimations_Description": "Wörter animieren, wenn sich Daten ändern oder das Visual geladen wird.",
+      "Visual_AnimationDuration": "Dauer",
+      "Visual_AnimationDuration_Description": "Animationslänge in Millisekunden festlegen. 1000 ms = 1 Sekunde.",
+      "Visual_HoverScale": "Hover-Skalierung",
+      "Visual_HoverScale_Description": "Vergrößerung beim Hovern festlegen. 100% = keine Änderung.",
+      "Visual_ReportTheme": "Berichtsdesign",
+      "Visual_Fluent2": "Fluent 2",
+      "Visual_BrandBlue": "Markenblau",
+      "Visual_CoolTones": "Kühle Töne",
+      "Visual_WarmTones": "Warme Töne",
+      "Visual_Rainbow": "Regenbogen",
+      "Visual_Monochrome": "Einfarbig",
+      "Visual_FromImage": "Aus Bild",
+      "Visual_Custom": "Benutzerdefiniert",
+      "Visual_HorizontalOnly": "Nur horizontal",
+      "Visual_VerticalOnly": "Nur vertikal",
+      "Visual_Mixed": "Gemischt (0° & 90°)",
+      "Visual_Diagonal": "Diagonal (±45°)",
+      "Visual_Slight": "Leicht (±15°)",
+      "Visual_Angled": "Gewinkelt (±60°)",
+      "Visual_AnyAngle": "Beliebiger Winkel (360°)",
+      "Visual_Archimedean": "Archimedisch",
+      "Visual_Rectangular": "Rechteckig",
+      "Visual_Compact": "Kompakt",
+      "Visual_Centered": "Zentriert",
+      "Visual_RandomScatter": "Zufällig verteilt",
+      "Landing_Title": "DataZoe Word Cloud",
+      "Landing_Instructions": "Fügen Sie Datenfelder hinzu, um Ihren Text zu visualisieren:",
+      "Landing_Required": "erforderlich",
+      "Landing_Optional": "optional",
+      "Landing_Words_Desc": "Text- oder Kategoriefeld mit anzuzeigenden Wörtern",
+      "Landing_Values_Desc": "Kennzahl zur Bestimmung der Wortgröße (Standard: Wortanzahl)",
+      "Landing_Tooltips_Desc": "Zusätzliche Felder zum Anzeigen beim Hovern",
+      "Landing_Features": "Funktionen: 8 Farbschemata • Bildfarbextraktion • Responsive Skalierung • Phrasen teilen • 7 Rotationsstile • 5 Layouts • Volle Barrierefreiheit"
+    },
+    "en-US": {
+      "Role_Words": "Words",
+      "Role_Values": "Values",
+      "Role_Tooltips": "Tooltips",
+      "Visual_PlotAreaBackground": "Plot area background",
+      "Visual_PlotAreaBackground_Description": "Configure the background styling for the word cloud container.",
+      "Visual_BackgroundColor": "Background",
+      "Visual_BackgroundColor_Description": "Set the background color. Word colors automatically adjust for readability.",
+      "Visual_CornerRadius": "Corner radius",
+      "Visual_CornerRadius_Description": "Round the corners of the container. Set to 0 for square corners.",
+      "Visual_Padding": "Padding",
+      "Visual_Padding_Description": "Set the space between the container edge and the words.",
+      "Visual_ShowBorder": "Show border",
+      "Visual_ShowBorder_Description": "Show a border around the word cloud container.",
+      "Visual_BorderWidth": "Border width",
+      "Visual_BorderWidth_Description": "Set the border thickness in pixels.",
+      "Visual_BorderColor": "Border color",
+      "Visual_BorderColor_Description": "Set the border color.",
+      "Visual_EnableShadow": "Shadow",
+      "Visual_EnableShadow_Description": "Add a drop shadow behind the container.",
+      "Visual_Text": "Text",
+      "Visual_Text_Description": "Configure font and size settings for word display.",
+      "Visual_Enable": "Enable",
+      "Visual_Enable_Description": "Enable or disable this settings group.",
+      "Visual_LayoutCard": "Layout",
+      "Visual_LayoutCard_Description": "Configure word arrangement and spacing.",
+      "Visual_SplitText": "Split text",
+      "Visual_SplitText_Description": "Split phrases into individual words.",
+      "Visual_MinFontSize": "Min font size",
+      "Visual_MinFontSize_Description": "Set the smallest font size for low-value words.",
+      "Visual_MaxFontSize": "Max font size",
+      "Visual_MaxFontSize_Description": "Set the largest font size for high-value words.",
+      "Visual_Font": "Font",
+      "Visual_Font_Description": "Choose the font family for all words.",
+      "Visual_Layout": "Layout",
+      "Visual_Layout_Description": "Choose how words are arranged. Archimedean spirals outward. Rectangular fills rows. Compact maximizes density. Centered places large words in the middle. Random scatters words.",
+      "Visual_Rotation": "Rotation",
+      "Visual_Rotation_Description": "Set word rotation angles. Horizontal: all flat. Vertical: 90°. Mixed: alternates 0° and 90°.",
+      "Visual_WordSpacing": "Spacing",
+      "Visual_WordSpacing_Description": "Set the minimum space between words in pixels.",
+      "Visual_MaxWords": "Max words",
+      "Visual_MaxWords_Description": "Set the maximum number of words to display. Words with the highest values appear first.",
+      "Visual_WordDelimiters": "Delimiters",
+      "Visual_WordDelimiters_Description": "Enter additional characters for splitting phrases. Spaces are always used.",
+      "Visual_MinWordLength": "Min word length",
+      "Visual_MinWordLength_Description": "Exclude words shorter than this number of characters.",
+      "Visual_ExcludeWords": "Excluded words",
+      "Visual_ExcludeWords_Description": "Enter words to exclude, separated by commas. For example: the, and, or, a",
+      "Visual_Colors": "Colors",
+      "Visual_ColorScheme": "Color scheme",
+      "Visual_ColorScheme_Description": "Choose a preset palette or create custom colors.",
+      "Visual_ImageDataUri": "Image URI",
+      "Visual_ImageDataUri_Description": "Paste a base64 data URI to extract colors from an image.",
+      "Visual_ColorsToExtract": "Colors to extract",
+      "Visual_ColorsToExtract_Description": "Set how many colors to extract from the image.",
+      "Visual_ShowExtractedColors": "Show extracted colors",
+      "Visual_ShowExtractedColors_Description": "Display the extracted color palette on the visual.",
+      "Visual_CustomColor1": "Color 1",
+      "Visual_CustomColor1_Description": "First color in the custom palette.",
+      "Visual_CustomColor2": "Color 2",
+      "Visual_CustomColor2_Description": "Second color in the custom palette.",
+      "Visual_CustomColor3": "Color 3",
+      "Visual_CustomColor3_Description": "Third color in the custom palette.",
+      "Visual_CustomColor4": "Color 4",
+      "Visual_CustomColor4_Description": "Fourth color in the custom palette.",
+      "Visual_CustomColor5": "Color 5",
+      "Visual_CustomColor5_Description": "Fifth color in the custom palette.",
+      "Visual_Animation": "Animation",
+      "Visual_EnableAnimations": "Animations",
+      "Visual_EnableAnimations_Description": "Animate words when data changes or when the visual loads.",
+      "Visual_AnimationDuration": "Duration",
+      "Visual_AnimationDuration_Description": "Set animation length in milliseconds. 1000 ms = 1 second.",
+      "Visual_HoverScale": "Hover scale",
+      "Visual_HoverScale_Description": "Set how much words grow on hover. 100% = no change.",
+      "Visual_ReportTheme": "Report theme",
+      "Visual_Fluent2": "Fluent 2",
+      "Visual_BrandBlue": "Brand blue",
+      "Visual_CoolTones": "Cool tones",
+      "Visual_WarmTones": "Warm tones",
+      "Visual_Rainbow": "Rainbow",
+      "Visual_Monochrome": "Monochrome",
+      "Visual_FromImage": "From image",
+      "Visual_Custom": "Custom",
+      "Visual_HorizontalOnly": "Horizontal only",
+      "Visual_VerticalOnly": "Vertical only",
+      "Visual_Mixed": "Mixed (0° & 90°)",
+      "Visual_Diagonal": "Diagonal (±45°)",
+      "Visual_Slight": "Slight (±15°)",
+      "Visual_Angled": "Angled (±60°)",
+      "Visual_AnyAngle": "Any angle (360°)",
+      "Visual_Archimedean": "Archimedean",
+      "Visual_Rectangular": "Rectangular",
+      "Visual_Compact": "Compact",
+      "Visual_Centered": "Centered",
+      "Visual_RandomScatter": "Random scatter",
+      "Landing_Title": "DataZoe Word Cloud",
+      "Landing_Instructions": "Add data fields to visualize your text:",
+      "Landing_Required": "required",
+      "Landing_Optional": "optional",
+      "Landing_Words_Desc": "Text or category field containing words to display",
+      "Landing_Values_Desc": "Measure to determine word size (defaults to word count)",
+      "Landing_Tooltips_Desc": "Additional fields to show on hover",
+      "Landing_Features": "Features: 8 color schemes • Image color extraction • Responsive scaling • Split phrases • 7 rotation styles • 5 layouts • Full accessibility"
+    },
+    "es-ES": {
+      "Role_Words": "Palabras",
+      "Role_Values": "Valores",
+      "Role_Tooltips": "Información sobre herramientas",
+      "Visual_PlotAreaBackground": "Fondo del área de trazado",
+      "Visual_PlotAreaBackground_Description": "Configurar el estilo de fondo para el contenedor de la nube de palabras.",
+      "Visual_BackgroundColor": "Fondo",
+      "Visual_BackgroundColor_Description": "Establecer el color de fondo. Los colores de las palabras se ajustan automáticamente para legibilidad.",
+      "Visual_CornerRadius": "Radio de esquina",
+      "Visual_CornerRadius_Description": "Redondear las esquinas del contenedor. Establecer en 0 para esquinas cuadradas.",
+      "Visual_Padding": "Relleno",
+      "Visual_Padding_Description": "Establecer el espacio entre el borde del contenedor y las palabras.",
+      "Visual_ShowBorder": "Mostrar borde",
+      "Visual_ShowBorder_Description": "Mostrar un borde alrededor del contenedor de la nube de palabras.",
+      "Visual_BorderWidth": "Ancho del borde",
+      "Visual_BorderWidth_Description": "Establecer el grosor del borde en píxeles.",
+      "Visual_BorderColor": "Color del borde",
+      "Visual_BorderColor_Description": "Establecer el color del borde.",
+      "Visual_EnableShadow": "Sombra",
+      "Visual_EnableShadow_Description": "Añadir una sombra detrás del contenedor.",
+      "Visual_Text": "Texto",
+      "Visual_Text_Description": "Configurar ajustes de fuente y tamaño para la visualización de palabras.",
+      "Visual_Enable": "Habilitar",
+      "Visual_Enable_Description": "Habilitar o deshabilitar este grupo de ajustes.",
+      "Visual_LayoutCard": "Diseño",
+      "Visual_LayoutCard_Description": "Configurar la disposición y espaciado de palabras.",
+      "Visual_SplitText": "Dividir texto",
+      "Visual_SplitText_Description": "Dividir frases en palabras individuales.",
+      "Visual_MinFontSize": "Tamaño mín. fuente",
+      "Visual_MinFontSize_Description": "Establecer el tamaño de fuente más pequeño para palabras de bajo valor.",
+      "Visual_MaxFontSize": "Tamaño máx. fuente",
+      "Visual_MaxFontSize_Description": "Establecer el tamaño de fuente más grande para palabras de alto valor.",
+      "Visual_Font": "Fuente",
+      "Visual_Font_Description": "Elegir la familia de fuentes para todas las palabras.",
+      "Visual_Layout": "Diseño",
+      "Visual_Layout_Description": "Elegir cómo se organizan las palabras. Arquimediano espirala hacia afuera. Rectangular llena filas. Compacto maximiza la densidad. Centrado coloca palabras grandes en el medio. Aleatorio dispersa las palabras.",
+      "Visual_Rotation": "Rotación",
+      "Visual_Rotation_Description": "Establecer ángulos de rotación de palabras. Horizontal: todas planas. Vertical: 90°. Mixto: alterna 0° y 90°.",
+      "Visual_WordSpacing": "Espaciado",
+      "Visual_WordSpacing_Description": "Establecer el espacio mínimo entre palabras en píxeles.",
+      "Visual_MaxWords": "Máx. palabras",
+      "Visual_MaxWords_Description": "Establecer el número máximo de palabras a mostrar. Las palabras con valores más altos aparecen primero.",
+      "Visual_WordDelimiters": "Delimitadores",
+      "Visual_WordDelimiters_Description": "Introducir caracteres adicionales para dividir frases. Los espacios siempre se usan.",
+      "Visual_MinWordLength": "Long. mín. palabra",
+      "Visual_MinWordLength_Description": "Excluir palabras más cortas que este número de caracteres.",
+      "Visual_ExcludeWords": "Palabras excluidas",
+      "Visual_ExcludeWords_Description": "Introducir palabras a excluir, separadas por comas. Por ejemplo: el, y, o, un",
+      "Visual_Colors": "Colores",
+      "Visual_ColorScheme": "Esquema de colores",
+      "Visual_ColorScheme_Description": "Elegir una paleta predefinida o crear colores personalizados.",
+      "Visual_ImageDataUri": "URI de imagen",
+      "Visual_ImageDataUri_Description": "Pegar un URI de datos base64 para extraer colores de una imagen.",
+      "Visual_ColorsToExtract": "Colores a extraer",
+      "Visual_ColorsToExtract_Description": "Establecer cuántos colores extraer de la imagen.",
+      "Visual_ShowExtractedColors": "Mostrar colores extraídos",
+      "Visual_ShowExtractedColors_Description": "Mostrar la paleta de colores extraídos en el visual.",
+      "Visual_CustomColor1": "Color 1",
+      "Visual_CustomColor1_Description": "Primer color en la paleta personalizada.",
+      "Visual_CustomColor2": "Color 2",
+      "Visual_CustomColor2_Description": "Segundo color en la paleta personalizada.",
+      "Visual_CustomColor3": "Color 3",
+      "Visual_CustomColor3_Description": "Tercer color en la paleta personalizada.",
+      "Visual_CustomColor4": "Color 4",
+      "Visual_CustomColor4_Description": "Cuarto color en la paleta personalizada.",
+      "Visual_CustomColor5": "Color 5",
+      "Visual_CustomColor5_Description": "Quinto color en la paleta personalizada.",
+      "Visual_Animation": "Animación",
+      "Visual_EnableAnimations": "Animaciones",
+      "Visual_EnableAnimations_Description": "Animar palabras cuando cambian los datos o se carga el visual.",
+      "Visual_AnimationDuration": "Duración",
+      "Visual_AnimationDuration_Description": "Establecer la duración de la animación en milisegundos. 1000 ms = 1 segundo.",
+      "Visual_HoverScale": "Escala al pasar",
+      "Visual_HoverScale_Description": "Establecer cuánto crecen las palabras al pasar el cursor. 100% = sin cambio.",
+      "Visual_ReportTheme": "Tema del informe",
+      "Visual_Fluent2": "Fluent 2",
+      "Visual_BrandBlue": "Azul corporativo",
+      "Visual_CoolTones": "Tonos fríos",
+      "Visual_WarmTones": "Tonos cálidos",
+      "Visual_Rainbow": "Arco iris",
+      "Visual_Monochrome": "Monocromático",
+      "Visual_FromImage": "Desde imagen",
+      "Visual_Custom": "Personalizado",
+      "Visual_HorizontalOnly": "Solo horizontal",
+      "Visual_VerticalOnly": "Solo vertical",
+      "Visual_Mixed": "Mixto (0° y 90°)",
+      "Visual_Diagonal": "Diagonal (±45°)",
+      "Visual_Slight": "Ligero (±15°)",
+      "Visual_Angled": "Angulado (±60°)",
+      "Visual_AnyAngle": "Cualquier ángulo (360°)",
+      "Visual_Archimedean": "Arquimediano",
+      "Visual_Rectangular": "Rectangular",
+      "Visual_Compact": "Compacto",
+      "Visual_Centered": "Centrado",
+      "Visual_RandomScatter": "Dispersión aleatoria",
+      "Landing_Title": "DataZoe Word Cloud",
+      "Landing_Instructions": "Agregue campos de datos para visualizar su texto:",
+      "Landing_Required": "requerido",
+      "Landing_Optional": "opcional",
+      "Landing_Words_Desc": "Campo de texto o categoría con palabras para mostrar",
+      "Landing_Values_Desc": "Medida para determinar el tamaño de la palabra (por defecto: conteo)",
+      "Landing_Tooltips_Desc": "Campos adicionales para mostrar al pasar el cursor",
+      "Landing_Features": "Características: 8 esquemas de color • Extracción de colores de imagen • Escalado responsivo • Dividir frases • 7 estilos de rotación • 5 diseños • Accesibilidad completa"
+    },
+    "fr-FR": {
+      "Role_Words": "Mots",
+      "Role_Values": "Valeurs",
+      "Role_Tooltips": "Info-bulles",
+      "Visual_PlotAreaBackground": "Arrière-plan de la zone de traçage",
+      "Visual_PlotAreaBackground_Description": "Configurer le style d'arrière-plan du conteneur du nuage de mots.",
+      "Visual_BackgroundColor": "Arrière-plan",
+      "Visual_BackgroundColor_Description": "Définir la couleur d'arrière-plan. Les couleurs des mots s'ajustent automatiquement pour la lisibilité.",
+      "Visual_CornerRadius": "Rayon des coins",
+      "Visual_CornerRadius_Description": "Arrondir les coins du conteneur. Définir à 0 pour des coins carrés.",
+      "Visual_Padding": "Remplissage",
+      "Visual_Padding_Description": "Définir l'espace entre le bord du conteneur et les mots.",
+      "Visual_ShowBorder": "Afficher la bordure",
+      "Visual_ShowBorder_Description": "Afficher une bordure autour du conteneur du nuage de mots.",
+      "Visual_BorderWidth": "Largeur de bordure",
+      "Visual_BorderWidth_Description": "Définir l'épaisseur de la bordure en pixels.",
+      "Visual_BorderColor": "Couleur de bordure",
+      "Visual_BorderColor_Description": "Définir la couleur de la bordure.",
+      "Visual_EnableShadow": "Ombre",
+      "Visual_EnableShadow_Description": "Ajouter une ombre portée derrière le conteneur.",
+      "Visual_Text": "Texte",
+      "Visual_Text_Description": "Configurer les paramètres de police et de taille pour l'affichage des mots.",
+      "Visual_Enable": "Activer",
+      "Visual_Enable_Description": "Activer ou désactiver ce groupe de paramètres.",
+      "Visual_LayoutCard": "Disposition",
+      "Visual_LayoutCard_Description": "Configurer l'arrangement et l'espacement des mots.",
+      "Visual_SplitText": "Diviser le texte",
+      "Visual_SplitText_Description": "Diviser les phrases en mots individuels.",
+      "Visual_MinFontSize": "Taille police min.",
+      "Visual_MinFontSize_Description": "Définir la plus petite taille de police pour les mots à faible valeur.",
+      "Visual_MaxFontSize": "Taille police max.",
+      "Visual_MaxFontSize_Description": "Définir la plus grande taille de police pour les mots à haute valeur.",
+      "Visual_Font": "Police",
+      "Visual_Font_Description": "Choisir la famille de polices pour tous les mots.",
+      "Visual_Layout": "Disposition",
+      "Visual_Layout_Description": "Choisir comment les mots sont arrangés. Archimédien spirale vers l'extérieur. Rectangulaire remplit les lignes. Compact maximise la densité. Centré place les grands mots au milieu. Aléatoire disperse les mots.",
+      "Visual_Rotation": "Rotation",
+      "Visual_Rotation_Description": "Définir les angles de rotation des mots. Horizontal : tous plats. Vertical : 90°. Mixte : alterne 0° et 90°.",
+      "Visual_WordSpacing": "Espacement",
+      "Visual_WordSpacing_Description": "Définir l'espace minimum entre les mots en pixels.",
+      "Visual_MaxWords": "Mots max.",
+      "Visual_MaxWords_Description": "Définir le nombre maximum de mots à afficher. Les mots avec les valeurs les plus élevées apparaissent en premier.",
+      "Visual_WordDelimiters": "Délimiteurs",
+      "Visual_WordDelimiters_Description": "Entrer des caractères supplémentaires pour diviser les phrases. Les espaces sont toujours utilisés.",
+      "Visual_MinWordLength": "Long. mot min.",
+      "Visual_MinWordLength_Description": "Exclure les mots plus courts que ce nombre de caractères.",
+      "Visual_ExcludeWords": "Mots exclus",
+      "Visual_ExcludeWords_Description": "Entrer les mots à exclure, séparés par des virgules. Par exemple : le, et, ou, un",
+      "Visual_Colors": "Couleurs",
+      "Visual_ColorScheme": "Schéma de couleurs",
+      "Visual_ColorScheme_Description": "Choisir une palette prédéfinie ou créer des couleurs personnalisées.",
+      "Visual_ImageDataUri": "URI d'image",
+      "Visual_ImageDataUri_Description": "Coller un URI de données base64 pour extraire des couleurs d'une image.",
+      "Visual_ColorsToExtract": "Couleurs à extraire",
+      "Visual_ColorsToExtract_Description": "Définir combien de couleurs extraire de l'image.",
+      "Visual_ShowExtractedColors": "Afficher les couleurs extraites",
+      "Visual_ShowExtractedColors_Description": "Afficher la palette de couleurs extraites sur le visuel.",
+      "Visual_CustomColor1": "Couleur 1",
+      "Visual_CustomColor1_Description": "Première couleur dans la palette personnalisée.",
+      "Visual_CustomColor2": "Couleur 2",
+      "Visual_CustomColor2_Description": "Deuxième couleur dans la palette personnalisée.",
+      "Visual_CustomColor3": "Couleur 3",
+      "Visual_CustomColor3_Description": "Troisième couleur dans la palette personnalisée.",
+      "Visual_CustomColor4": "Couleur 4",
+      "Visual_CustomColor4_Description": "Quatrième couleur dans la palette personnalisée.",
+      "Visual_CustomColor5": "Couleur 5",
+      "Visual_CustomColor5_Description": "Cinquième couleur dans la palette personnalisée.",
+      "Visual_Animation": "Animation",
+      "Visual_EnableAnimations": "Animations",
+      "Visual_EnableAnimations_Description": "Animer les mots lorsque les données changent ou lorsque le visuel se charge.",
+      "Visual_AnimationDuration": "Durée",
+      "Visual_AnimationDuration_Description": "Définir la durée de l'animation en millisecondes. 1000 ms = 1 seconde.",
+      "Visual_HoverScale": "Échelle au survol",
+      "Visual_HoverScale_Description": "Définir le grossissement des mots au survol. 100% = pas de changement.",
+      "Visual_ReportTheme": "Thème du rapport",
+      "Visual_Fluent2": "Fluent 2",
+      "Visual_BrandBlue": "Bleu de marque",
+      "Visual_CoolTones": "Tons froids",
+      "Visual_WarmTones": "Tons chauds",
+      "Visual_Rainbow": "Arc-en-ciel",
+      "Visual_Monochrome": "Monochrome",
+      "Visual_FromImage": "À partir d'une image",
+      "Visual_Custom": "Personnalisé",
+      "Visual_HorizontalOnly": "Horizontal uniquement",
+      "Visual_VerticalOnly": "Vertical uniquement",
+      "Visual_Mixed": "Mixte (0° et 90°)",
+      "Visual_Diagonal": "Diagonal (±45°)",
+      "Visual_Slight": "Léger (±15°)",
+      "Visual_Angled": "Angulaire (±60°)",
+      "Visual_AnyAngle": "Tout angle (360°)",
+      "Visual_Archimedean": "Archimédien",
+      "Visual_Rectangular": "Rectangulaire",
+      "Visual_Compact": "Compact",
+      "Visual_Centered": "Centré",
+      "Visual_RandomScatter": "Dispersion aléatoire",
+      "Landing_Title": "DataZoe Word Cloud",
+      "Landing_Instructions": "Ajoutez des champs de données pour visualiser votre texte :",
+      "Landing_Required": "requis",
+      "Landing_Optional": "optionnel",
+      "Landing_Words_Desc": "Champ texte ou catégorie contenant les mots à afficher",
+      "Landing_Values_Desc": "Mesure pour déterminer la taille des mots (par défaut : comptage)",
+      "Landing_Tooltips_Desc": "Champs supplémentaires à afficher au survol",
+      "Landing_Features": "Fonctionnalités : 8 schémas de couleurs • Extraction de couleurs d'image • Mise à l'échelle responsive • Diviser les phrases • 7 styles de rotation • 5 dispositions • Accessibilité complète"
+    },
+    "ja-JP": {
+      "Role_Words": "単語",
+      "Role_Values": "値",
+      "Role_Tooltips": "ヒント",
+      "Visual_PlotAreaBackground": "プロット領域の背景",
+      "Visual_PlotAreaBackground_Description": "ワードクラウドコンテナの背景スタイルを設定します。",
+      "Visual_BackgroundColor": "背景",
+      "Visual_BackgroundColor_Description": "背景色を設定します。単語の色は読みやすさのため自動的に調整されます。",
+      "Visual_CornerRadius": "角の半径",
+      "Visual_CornerRadius_Description": "コンテナの角を丸くします。0に設定すると角張になります。",
+      "Visual_Padding": "パディング",
+      "Visual_Padding_Description": "コンテナの端と単語の間のスペースを設定します。",
+      "Visual_ShowBorder": "枠線を表示",
+      "Visual_ShowBorder_Description": "ワードクラウドコンテナの周りに枠線を表示します。",
+      "Visual_BorderWidth": "枠線の幅",
+      "Visual_BorderWidth_Description": "枠線の太さをピクセルで設定します。",
+      "Visual_BorderColor": "枠線の色",
+      "Visual_BorderColor_Description": "枠線の色を設定します。",
+      "Visual_EnableShadow": "影",
+      "Visual_EnableShadow_Description": "コンテナの後ろに影を追加します。",
+      "Visual_Text": "テキスト",
+      "Visual_Text_Description": "単語表示のフォントとサイズ設定を構成します。",
+      "Visual_Enable": "有効化",
+      "Visual_Enable_Description": "この設定グループを有効または無効にします。",
+      "Visual_LayoutCard": "レイアウト",
+      "Visual_LayoutCard_Description": "単語の配置と間隔を設定します。",
+      "Visual_SplitText": "テキストを分割",
+      "Visual_SplitText_Description": "フレーズを個々の単語に分割します。",
+      "Visual_MinFontSize": "最小フォント",
+      "Visual_MinFontSize_Description": "低い値の単語の最小フォントサイズを設定します。",
+      "Visual_MaxFontSize": "最大フォント",
+      "Visual_MaxFontSize_Description": "高い値の単語の最大フォントサイズを設定します。",
+      "Visual_Font": "フォント",
+      "Visual_Font_Description": "すべての単語のフォントファミリーを選択します。",
+      "Visual_Layout": "レイアウト",
+      "Visual_Layout_Description": "単語の配置方法を選択します。アルキメデスは外側に渦巻きます。長方形は行を埋めます。コンパクトは密度を最大化します。中央は大きな単語を中央に配置します。ランダムは単語を散らします。",
+      "Visual_Rotation": "回転",
+      "Visual_Rotation_Description": "単語の回転角度を設定します。水平：すべて平ら。垂直：90°。混合：0°と90°を交互。",
+      "Visual_WordSpacing": "間隔",
+      "Visual_WordSpacing_Description": "単語間の最小スペースをピクセルで設定します。",
+      "Visual_MaxWords": "最大単語数",
+      "Visual_MaxWords_Description": "表示する単語の最大数を設定します。値が高い単語が最初に表示されます。",
+      "Visual_WordDelimiters": "区切り文字",
+      "Visual_WordDelimiters_Description": "フレーズを分割するための追加文字を入力します。スペースは常に使用されます。",
+      "Visual_MinWordLength": "最小単語長",
+      "Visual_MinWordLength_Description": "この文字数より短い単語を除外します。",
+      "Visual_ExcludeWords": "除外単語",
+      "Visual_ExcludeWords_Description": "除外する単語をカンマで区切って入力します。例：の、と、または、ある",
+      "Visual_Colors": "色",
+      "Visual_ColorScheme": "配色",
+      "Visual_ColorScheme_Description": "プリセットパレットを選択するか、カスタムカラーを作成します。",
+      "Visual_ImageDataUri": "画像URI",
+      "Visual_ImageDataUri_Description": "画像から色を抽出するためのbase64データURIを貼り付けます。",
+      "Visual_ColorsToExtract": "抽出する色の数",
+      "Visual_ColorsToExtract_Description": "画像から抽出する色の数を設定します。",
+      "Visual_ShowExtractedColors": "抽出した色を表示",
+      "Visual_ShowExtractedColors_Description": "抽出したカラーパレットをビジュアルに表示します。",
+      "Visual_CustomColor1": "カラー 1",
+      "Visual_CustomColor1_Description": "カスタムパレットの最初の色。",
+      "Visual_CustomColor2": "カラー 2",
+      "Visual_CustomColor2_Description": "カスタムパレットの2番目の色。",
+      "Visual_CustomColor3": "カラー 3",
+      "Visual_CustomColor3_Description": "カスタムパレットの3番目の色。",
+      "Visual_CustomColor4": "カラー 4",
+      "Visual_CustomColor4_Description": "カスタムパレットの4番目の色。",
+      "Visual_CustomColor5": "カラー 5",
+      "Visual_CustomColor5_Description": "カスタムパレットの5番目の色。",
+      "Visual_Animation": "アニメーション",
+      "Visual_EnableAnimations": "アニメーション",
+      "Visual_EnableAnimations_Description": "データが変更されたときやビジュアルが読み込まれたときに単語をアニメーションします。",
+      "Visual_AnimationDuration": "時間",
+      "Visual_AnimationDuration_Description": "アニメーションの長さをミリ秒で設定します。1000 ms = 1秒。",
+      "Visual_HoverScale": "ホバー時の拡大",
+      "Visual_HoverScale_Description": "ホバー時に単語がどれだけ大きくなるかを設定します。100% = 変化なし。",
+      "Visual_ReportTheme": "レポートテーマ",
+      "Visual_Fluent2": "Fluent 2",
+      "Visual_BrandBlue": "ブランドブルー",
+      "Visual_CoolTones": "クールトーン",
+      "Visual_WarmTones": "ウォームトーン",
+      "Visual_Rainbow": "レインボー",
+      "Visual_Monochrome": "モノクロ",
+      "Visual_FromImage": "画像から",
+      "Visual_Custom": "カスタム",
+      "Visual_HorizontalOnly": "水平のみ",
+      "Visual_VerticalOnly": "垂直のみ",
+      "Visual_Mixed": "混合 (0° & 90°)",
+      "Visual_Diagonal": "対角線 (±45°)",
+      "Visual_Slight": "わずか (±15°)",
+      "Visual_Angled": "角度付き (±60°)",
+      "Visual_AnyAngle": "任意の角度 (360°)",
+      "Visual_Archimedean": "アルキメデス",
+      "Visual_Rectangular": "長方形",
+      "Visual_Compact": "コンパクト",
+      "Visual_Centered": "中央",
+      "Visual_RandomScatter": "ランダム分散",
+      "Landing_Title": "DataZoe Word Cloud",
+      "Landing_Instructions": "テキストを視覚化するデータフィールドを追加してください：",
+      "Landing_Required": "必須",
+      "Landing_Optional": "オプション",
+      "Landing_Words_Desc": "表示する単語を含むテキストまたはカテゴリフィールド",
+      "Landing_Values_Desc": "単語サイズを決定するメジャー（デフォルト：単語数）",
+      "Landing_Tooltips_Desc": "ホバー時に表示する追加フィールド",
+      "Landing_Features": "機能: 8つの配色 • 画像からの色抽出 • レスポンシブスケーリング • フレーズ分割 • 7つの回転スタイル • 5つのレイアウト • フルアクセシビリティ"
+    },
+    "pt-BR": {
+      "Role_Words": "Palavras",
+      "Role_Values": "Valores",
+      "Role_Tooltips": "Dicas de ferramenta",
+      "Visual_PlotAreaBackground": "Fundo da área de plotagem",
+      "Visual_PlotAreaBackground_Description": "Configurar o estilo de fundo para o contêiner da nuvem de palavras.",
+      "Visual_BackgroundColor": "Fundo",
+      "Visual_BackgroundColor_Description": "Definir a cor de fundo. As cores das palavras se ajustam automaticamente para legibilidade.",
+      "Visual_CornerRadius": "Raio do canto",
+      "Visual_CornerRadius_Description": "Arredondar os cantos do contêiner. Definir como 0 para cantos quadrados.",
+      "Visual_Padding": "Preenchimento",
+      "Visual_Padding_Description": "Definir o espaço entre a borda do contêiner e as palavras.",
+      "Visual_ShowBorder": "Mostrar borda",
+      "Visual_ShowBorder_Description": "Mostrar uma borda ao redor do contêiner da nuvem de palavras.",
+      "Visual_BorderWidth": "Largura da borda",
+      "Visual_BorderWidth_Description": "Definir a espessura da borda em pixels.",
+      "Visual_BorderColor": "Cor da borda",
+      "Visual_BorderColor_Description": "Definir a cor da borda.",
+      "Visual_EnableShadow": "Sombra",
+      "Visual_EnableShadow_Description": "Adicionar uma sombra atrás do contêiner.",
+      "Visual_Text": "Texto",
+      "Visual_Text_Description": "Configurar ajustes de fonte e tamanho para exibição de palavras.",
+      "Visual_Enable": "Ativar",
+      "Visual_Enable_Description": "Ativar ou desativar este grupo de configurações.",
+      "Visual_LayoutCard": "Layout",
+      "Visual_LayoutCard_Description": "Configurar organização e espaçamento de palavras.",
+      "Visual_SplitText": "Dividir texto",
+      "Visual_SplitText_Description": "Dividir frases em palavras individuais.",
+      "Visual_MinFontSize": "Tam. fonte mín.",
+      "Visual_MinFontSize_Description": "Definir o menor tamanho de fonte para palavras de baixo valor.",
+      "Visual_MaxFontSize": "Tam. fonte máx.",
+      "Visual_MaxFontSize_Description": "Definir o maior tamanho de fonte para palavras de alto valor.",
+      "Visual_Font": "Fonte",
+      "Visual_Font_Description": "Escolher a família de fontes para todas as palavras.",
+      "Visual_Layout": "Layout",
+      "Visual_Layout_Description": "Escolher como as palavras são organizadas. Arquimediano espirala para fora. Retangular preenche linhas. Compacto maximiza densidade. Centralizado coloca palavras grandes no meio. Aleatório dispersa palavras.",
+      "Visual_Rotation": "Rotação",
+      "Visual_Rotation_Description": "Definir ângulos de rotação das palavras. Horizontal: todas planas. Vertical: 90°. Misto: alterna 0° e 90°.",
+      "Visual_WordSpacing": "Espaçamento",
+      "Visual_WordSpacing_Description": "Definir o espaço mínimo entre palavras em pixels.",
+      "Visual_MaxWords": "Máx. palavras",
+      "Visual_MaxWords_Description": "Definir o número máximo de palavras a exibir. Palavras com valores mais altos aparecem primeiro.",
+      "Visual_WordDelimiters": "Delimitadores",
+      "Visual_WordDelimiters_Description": "Inserir caracteres adicionais para dividir frases. Espaços são sempre usados.",
+      "Visual_MinWordLength": "Comp. mín. palavra",
+      "Visual_MinWordLength_Description": "Excluir palavras mais curtas que este número de caracteres.",
+      "Visual_ExcludeWords": "Palavras excluídas",
+      "Visual_ExcludeWords_Description": "Inserir palavras a excluir, separadas por vírgulas. Por exemplo: o, e, ou, um",
+      "Visual_Colors": "Cores",
+      "Visual_ColorScheme": "Esquema de cores",
+      "Visual_ColorScheme_Description": "Escolher uma paleta predefinida ou criar cores personalizadas.",
+      "Visual_ImageDataUri": "URI de imagem",
+      "Visual_ImageDataUri_Description": "Colar um URI de dados base64 para extrair cores de uma imagem.",
+      "Visual_ColorsToExtract": "Cores a extrair",
+      "Visual_ColorsToExtract_Description": "Definir quantas cores extrair da imagem.",
+      "Visual_ShowExtractedColors": "Mostrar cores extraídas",
+      "Visual_ShowExtractedColors_Description": "Exibir a paleta de cores extraídas no visual.",
+      "Visual_CustomColor1": "Cor 1",
+      "Visual_CustomColor1_Description": "Primeira cor na paleta personalizada.",
+      "Visual_CustomColor2": "Cor 2",
+      "Visual_CustomColor2_Description": "Segunda cor na paleta personalizada.",
+      "Visual_CustomColor3": "Cor 3",
+      "Visual_CustomColor3_Description": "Terceira cor na paleta personalizada.",
+      "Visual_CustomColor4": "Cor 4",
+      "Visual_CustomColor4_Description": "Quarta cor na paleta personalizada.",
+      "Visual_CustomColor5": "Cor 5",
+      "Visual_CustomColor5_Description": "Quinta cor na paleta personalizada.",
+      "Visual_Animation": "Animação",
+      "Visual_EnableAnimations": "Animações",
+      "Visual_EnableAnimations_Description": "Animar palavras quando os dados mudam ou quando o visual carrega.",
+      "Visual_AnimationDuration": "Duração",
+      "Visual_AnimationDuration_Description": "Definir a duração da animação em milissegundos. 1000 ms = 1 segundo.",
+      "Visual_HoverScale": "Escala ao passar",
+      "Visual_HoverScale_Description": "Definir quanto as palavras crescem ao passar o mouse. 100% = sem mudança.",
+      "Visual_ReportTheme": "Tema do relatório",
+      "Visual_Fluent2": "Fluent 2",
+      "Visual_BrandBlue": "Azul da marca",
+      "Visual_CoolTones": "Tons frios",
+      "Visual_WarmTones": "Tons quentes",
+      "Visual_Rainbow": "Arco-íris",
+      "Visual_Monochrome": "Monocromático",
+      "Visual_FromImage": "Da imagem",
+      "Visual_Custom": "Personalizado",
+      "Visual_HorizontalOnly": "Apenas horizontal",
+      "Visual_VerticalOnly": "Apenas vertical",
+      "Visual_Mixed": "Misto (0° e 90°)",
+      "Visual_Diagonal": "Diagonal (±45°)",
+      "Visual_Slight": "Leve (±15°)",
+      "Visual_Angled": "Angulado (±60°)",
+      "Visual_AnyAngle": "Qualquer ângulo (360°)",
+      "Visual_Archimedean": "Arquimediano",
+      "Visual_Rectangular": "Retangular",
+      "Visual_Compact": "Compacto",
+      "Visual_Centered": "Centralizado",
+      "Visual_RandomScatter": "Dispersão aleatória",
+      "Landing_Title": "DataZoe Word Cloud",
+      "Landing_Instructions": "Adicione campos de dados para visualizar seu texto:",
+      "Landing_Required": "obrigatório",
+      "Landing_Optional": "opcional",
+      "Landing_Words_Desc": "Campo de texto ou categoria com palavras para exibir",
+      "Landing_Values_Desc": "Medida para determinar o tamanho da palavra (padrão: contagem)",
+      "Landing_Tooltips_Desc": "Campos adicionais para mostrar ao passar o mouse",
+      "Landing_Features": "Recursos: 8 esquemas de cores • Extração de cores de imagem • Escala responsiva • Dividir frases • 7 estilos de rotação • 5 layouts • Acessibilidade completa"
+    },
+    "zh-CN": {
+      "Role_Words": "词",
+      "Role_Values": "值",
+      "Role_Tooltips": "工具提示",
+      "Visual_PlotAreaBackground": "绘图区背景",
+      "Visual_PlotAreaBackground_Description": "配置词云容器的背景样式。",
+      "Visual_BackgroundColor": "背景",
+      "Visual_BackgroundColor_Description": "设置背景色。文字颜色将自动调整以确保可读性。",
+      "Visual_CornerRadius": "圆角半径",
+      "Visual_CornerRadius_Description": "圆角化容器角落。设为0为直角。",
+      "Visual_Padding": "内边距",
+      "Visual_Padding_Description": "设置容器边缘与文字之间的距离。",
+      "Visual_ShowBorder": "显示边框",
+      "Visual_ShowBorder_Description": "在词云容器周围显示边框。",
+      "Visual_BorderWidth": "边框宽度",
+      "Visual_BorderWidth_Description": "设置边框粗细（像素）。",
+      "Visual_BorderColor": "边框颜色",
+      "Visual_BorderColor_Description": "设置边框颜色。",
+      "Visual_EnableShadow": "阴影",
+      "Visual_EnableShadow_Description": "在容器后面添加阴影。",
+      "Visual_Text": "文本",
+      "Visual_Text_Description": "配置词显示的字体和大小设置。",
+      "Visual_Enable": "启用",
+      "Visual_Enable_Description": "启用或禁用此设置组。",
+      "Visual_LayoutCard": "布局",
+      "Visual_LayoutCard_Description": "配置词的排列和间距。",
+      "Visual_SplitText": "拆分文本",
+      "Visual_SplitText_Description": "将短语拆分成单个词。",
+      "Visual_MinFontSize": "最小字号",
+      "Visual_MinFontSize_Description": "设置低值词的最小字体大小。",
+      "Visual_MaxFontSize": "最大字号",
+      "Visual_MaxFontSize_Description": "设置高值词的最大字体大小。",
+      "Visual_Font": "字体",
+      "Visual_Font_Description": "选择所有词的字体系列。",
+      "Visual_Layout": "布局",
+      "Visual_Layout_Description": "选择词的排列方式。阿基米德向外螺旋。矩形填充行。紧凑最大化密度。居中将大词放在中间。随机分散词。",
+      "Visual_Rotation": "旋转",
+      "Visual_Rotation_Description": "设置词的旋转角度。水平：全部水平。垂直：90°。混合：交替0°和90°。",
+      "Visual_WordSpacing": "间距",
+      "Visual_WordSpacing_Description": "设置词之间的最小距离（像素）。",
+      "Visual_MaxWords": "最大词数",
+      "Visual_MaxWords_Description": "设置要显示的最大词数。值最高的词先显示。",
+      "Visual_WordDelimiters": "分隔符",
+      "Visual_WordDelimiters_Description": "输入用于拆分短语的额外字符。空格始终被使用。",
+      "Visual_MinWordLength": "最小词长",
+      "Visual_MinWordLength_Description": "排除少于此字符数的词。",
+      "Visual_ExcludeWords": "排除词",
+      "Visual_ExcludeWords_Description": "输入要排除的词，用逗号分隔。例如：的，和，或，一",
+      "Visual_Colors": "颜色",
+      "Visual_ColorScheme": "配色方案",
+      "Visual_ColorScheme_Description": "选择预设调色板或创建自定义颜色。",
+      "Visual_ImageDataUri": "图像URI",
+      "Visual_ImageDataUri_Description": "粘贴base64数据URI以从图像提取颜色。",
+      "Visual_ColorsToExtract": "提取颜色数",
+      "Visual_ColorsToExtract_Description": "设置从图像提取的颜色数量。",
+      "Visual_ShowExtractedColors": "显示提取的颜色",
+      "Visual_ShowExtractedColors_Description": "在视觉对象上显示提取的调色板。",
+      "Visual_CustomColor1": "颜色 1",
+      "Visual_CustomColor1_Description": "自定义调色板中的第一个颜色。",
+      "Visual_CustomColor2": "颜色 2",
+      "Visual_CustomColor2_Description": "自定义调色板中的第二个颜色。",
+      "Visual_CustomColor3": "颜色 3",
+      "Visual_CustomColor3_Description": "自定义调色板中的第三个颜色。",
+      "Visual_CustomColor4": "颜色 4",
+      "Visual_CustomColor4_Description": "自定义调色板中的第四个颜色。",
+      "Visual_CustomColor5": "颜色 5",
+      "Visual_CustomColor5_Description": "自定义调色板中的第五个颜色。",
+      "Visual_Animation": "动画",
+      "Visual_EnableAnimations": "动画",
+      "Visual_EnableAnimations_Description": "当数据更改或视觉对象加载时添加动画。",
+      "Visual_AnimationDuration": "时长",
+      "Visual_AnimationDuration_Description": "设置动画时长（毫秒）。1000毫秒 = 1秒。",
+      "Visual_HoverScale": "悬停缩放",
+      "Visual_HoverScale_Description": "设置悬停时词的放大程度。100% = 无变化。",
+      "Visual_ReportTheme": "报表主题",
+      "Visual_Fluent2": "Fluent 2",
+      "Visual_BrandBlue": "品牌蓝",
+      "Visual_CoolTones": "冷色调",
+      "Visual_WarmTones": "暖色调",
+      "Visual_Rainbow": "彩虹",
+      "Visual_Monochrome": "单色",
+      "Visual_FromImage": "从图像",
+      "Visual_Custom": "自定义",
+      "Visual_HorizontalOnly": "仅水平",
+      "Visual_VerticalOnly": "仅垂直",
+      "Visual_Mixed": "混合 (0° & 90°)",
+      "Visual_Diagonal": "对角线 (±45°)",
+      "Visual_Slight": "轻微 (±15°)",
+      "Visual_Angled": "倾斜 (±60°)",
+      "Visual_AnyAngle": "任意角度 (360°)",
+      "Visual_Archimedean": "阿基米德",
+      "Visual_Rectangular": "矩形",
+      "Visual_Compact": "紧凑",
+      "Visual_Centered": "居中",
+      "Visual_RandomScatter": "随机分散",
+      "Landing_Title": "DataZoe Word Cloud",
+      "Landing_Instructions": "添加数据字段以可视化您的文本：",
+      "Landing_Required": "必填",
+      "Landing_Optional": "可选",
+      "Landing_Words_Desc": "包含要显示的单词的文本或类别字段",
+      "Landing_Values_Desc": "确定单词大小的度量值（默认：字数统计）",
+      "Landing_Tooltips_Desc": "悬停时显示的其他字段",
+      "Landing_Features": "功能：8种配色方案 • 图像颜色提取 • 响应式缩放 • 分割短语 • 7种旋转样式 • 5种布局 • 完整无障碍"
+    }
+  },
+  "capabilities": {
+    "supportsHighlight": true,
+    "supportsMultiVisualSelection": true,
+    "supportsLandingPage": true,
+    "supportsEmptyDataView": true,
+    "supportsKeyboardFocus": true,
+    "tooltips": {
+      "supportedTypes": {
+        "default": true,
+        "canvas": true
+      },
+      "roles": [
+        "tooltips"
+      ],
+      "supportEnhancedTooltips": true
+    },
+    "dataRoles": [
+      {
+        "displayName": "Words",
+        "displayNameKey": "Role_Words",
+        "name": "category",
+        "kind": "Grouping"
+      },
+      {
+        "displayName": "Values",
+        "displayNameKey": "Role_Values",
+        "name": "values",
+        "kind": "Measure"
+      },
+      {
+        "displayName": "Tooltips",
+        "displayNameKey": "Role_Tooltips",
+        "name": "tooltips",
+        "kind": "Measure"
+      }
+    ],
+    "objects": {
+      "generalSettings": {
+        "displayName": "Plot area background",
+        "displayNameKey": "Visual_PlotAreaBackground",
+        "properties": {
+          "backgroundColor": {
+            "displayName": "Background color",
+            "displayNameKey": "Visual_BackgroundColor",
+            "type": {
+              "fill": {
+                "solid": {
+                  "color": true
+                }
+              }
+            }
+          },
+          "borderRadius": {
+            "displayName": "Corner radius",
+            "displayNameKey": "Visual_CornerRadius",
+            "type": {
+              "numeric": true
+            }
+          },
+          "padding": {
+            "displayName": "Padding",
+            "displayNameKey": "Visual_Padding",
+            "type": {
+              "numeric": true
+            }
+          },
+          "showBorder": {
+            "displayName": "Show border",
+            "displayNameKey": "Visual_ShowBorder",
+            "type": {
+              "bool": true
+            }
+          },
+          "borderWidth": {
+            "displayName": "Border width",
+            "displayNameKey": "Visual_BorderWidth",
+            "type": {
+              "numeric": true
+            }
+          },
+          "borderColor": {
+            "displayName": "Border color",
+            "displayNameKey": "Visual_BorderColor",
+            "type": {
+              "fill": {
+                "solid": {
+                  "color": true
+                }
+              }
+            }
+          },
+          "enableShadow": {
+            "displayName": "Enable shadow",
+            "displayNameKey": "Visual_EnableShadow",
+            "type": {
+              "bool": true
+            }
+          }
+        }
+      },
+      "textSettings": {
+        "displayName": "Text",
+        "displayNameKey": "Visual_Text",
+        "properties": {
+          "minFontSize": {
+            "displayName": "Minimum font size",
+            "displayNameKey": "Visual_MinFontSize",
+            "type": {
+              "numeric": true
+            }
+          },
+          "maxFontSize": {
+            "displayName": "Maximum font size",
+            "displayNameKey": "Visual_MaxFontSize",
+            "type": {
+              "numeric": true
+            }
+          },
+          "fontFamily": {
+            "displayName": "Font",
+            "displayNameKey": "Visual_Font",
+            "type": {
+              "enumeration": [
+                {
+                  "value": "Segoe UI",
+                  "displayName": "Segoe UI"
+                },
+                {
+                  "value": "Segoe UI Semibold",
+                  "displayName": "Segoe UI Semibold"
+                },
+                {
+                  "value": "Arial",
+                  "displayName": "Arial"
+                },
+                {
+                  "value": "Calibri",
+                  "displayName": "Calibri"
+                },
+                {
+                  "value": "Cambria",
+                  "displayName": "Cambria"
+                },
+                {
+                  "value": "Georgia",
+                  "displayName": "Georgia"
+                },
+                {
+                  "value": "Verdana",
+                  "displayName": "Verdana"
+                },
+                {
+                  "value": "Trebuchet MS",
+                  "displayName": "Trebuchet MS"
+                }
+              ]
+            }
+          }
+        }
+      },
+      "layoutSettings": {
+        "displayName": "Layout",
+        "displayNameKey": "Visual_LayoutCard",
+        "properties": {
+          "spiralType": {
+            "displayName": "Layout",
+            "displayNameKey": "Visual_Layout",
+            "type": {
+              "enumeration": [
+                {
+                  "value": "archimedean",
+                  "displayName": "Archimedean",
+                  "displayNameKey": "Visual_Archimedean"
+                },
+                {
+                  "value": "rectangular",
+                  "displayName": "Rectangular",
+                  "displayNameKey": "Visual_Rectangular"
+                },
+                {
+                  "value": "compact",
+                  "displayName": "Compact",
+                  "displayNameKey": "Visual_Compact"
+                },
+                {
+                  "value": "centered",
+                  "displayName": "Centered",
+                  "displayNameKey": "Visual_Centered"
+                },
+                {
+                  "value": "random",
+                  "displayName": "Random scatter",
+                  "displayNameKey": "Visual_RandomScatter"
+                }
+              ]
+            }
+          },
+          "rotationAngles": {
+            "displayName": "Rotation",
+            "displayNameKey": "Visual_Rotation",
+            "type": {
+              "enumeration": [
+                {
+                  "value": "horizontal",
+                  "displayName": "Horizontal only",
+                  "displayNameKey": "Visual_HorizontalOnly"
+                },
+                {
+                  "value": "vertical",
+                  "displayName": "Vertical only",
+                  "displayNameKey": "Visual_VerticalOnly"
+                },
+                {
+                  "value": "mixed",
+                  "displayName": "Mixed (0° & 90°)",
+                  "displayNameKey": "Visual_Mixed"
+                },
+                {
+                  "value": "diagonal",
+                  "displayName": "Diagonal (±45°)",
+                  "displayNameKey": "Visual_Diagonal"
+                },
+                {
+                  "value": "slight",
+                  "displayName": "Slight (±15°)",
+                  "displayNameKey": "Visual_Slight"
+                },
+                {
+                  "value": "angled",
+                  "displayName": "Angled (±60°)",
+                  "displayNameKey": "Visual_Angled"
+                },
+                {
+                  "value": "full",
+                  "displayName": "Any angle (360°)",
+                  "displayNameKey": "Visual_AnyAngle"
+                }
+              ]
+            }
+          },
+          "wordPadding": {
+            "displayName": "Word spacing",
+            "displayNameKey": "Visual_WordSpacing",
+            "type": {
+              "numeric": true
+            }
+          },
+          "maxWords": {
+            "displayName": "Maximum words",
+            "displayNameKey": "Visual_MaxWords",
+            "type": {
+              "numeric": true
+            }
+          }
+        }
+      },
+      "splitTextSettings": {
+        "displayName": "Split text",
+        "displayNameKey": "Visual_SplitText",
+        "properties": {
+          "enabled": {
+            "displayName": "Enable",
+            "displayNameKey": "Visual_Enable",
+            "type": {
+              "bool": true
+            }
+          },
+          "wordDelimiters": {
+            "displayName": "Word delimiters",
+            "displayNameKey": "Visual_WordDelimiters",
+            "type": {
+              "text": true
+            }
+          },
+          "minWordLength": {
+            "displayName": "Minimum word length",
+            "displayNameKey": "Visual_MinWordLength",
+            "type": {
+              "numeric": true
+            }
+          },
+          "excludeWords": {
+            "displayName": "Exclude words",
+            "displayNameKey": "Visual_ExcludeWords",
+            "type": {
+              "text": true
+            }
+          }
+        }
+      },
+      "colorSettings": {
+        "displayName": "Colors",
+        "displayNameKey": "Visual_Colors",
+        "properties": {
+          "colorScheme": {
+            "displayName": "Color scheme",
+            "displayNameKey": "Visual_ColorScheme",
+            "type": {
+              "enumeration": [
+                {
+                  "value": "theme",
+                  "displayName": "Report theme",
+                  "displayNameKey": "Visual_ReportTheme"
+                },
+                {
+                  "value": "fluent",
+                  "displayName": "Fluent 2",
+                  "displayNameKey": "Visual_Fluent2"
+                },
+                {
+                  "value": "brand",
+                  "displayName": "Brand blue",
+                  "displayNameKey": "Visual_BrandBlue"
+                },
+                {
+                  "value": "cool",
+                  "displayName": "Cool tones",
+                  "displayNameKey": "Visual_CoolTones"
+                },
+                {
+                  "value": "warm",
+                  "displayName": "Warm tones",
+                  "displayNameKey": "Visual_WarmTones"
+                },
+                {
+                  "value": "rainbow",
+                  "displayName": "Rainbow",
+                  "displayNameKey": "Visual_Rainbow"
+                },
+                {
+                  "value": "monochrome",
+                  "displayName": "Monochrome",
+                  "displayNameKey": "Visual_Monochrome"
+                },
+                {
+                  "value": "image",
+                  "displayName": "From image",
+                  "displayNameKey": "Visual_FromImage"
+                },
+                {
+                  "value": "custom",
+                  "displayName": "Custom",
+                  "displayNameKey": "Visual_Custom"
+                }
+              ]
+            }
+          },
+          "imageUrl": {
+            "displayName": "Image data URI",
+            "displayNameKey": "Visual_ImageDataUri",
+            "type": {
+              "text": true
+            }
+          },
+          "colorCount": {
+            "displayName": "Colors to extract",
+            "displayNameKey": "Visual_ColorsToExtract",
+            "type": {
+              "numeric": true
+            }
+          },
+          "showExtractedColors": {
+            "displayName": "Show extracted colors",
+            "displayNameKey": "Visual_ShowExtractedColors",
+            "type": {
+              "bool": true
+            }
+          },
+          "customColor1": {
+            "displayName": "Custom color 1",
+            "displayNameKey": "Visual_CustomColor1",
+            "type": {
+              "fill": {
+                "solid": {
+                  "color": true
+                }
+              }
+            }
+          },
+          "customColor2": {
+            "displayName": "Custom color 2",
+            "displayNameKey": "Visual_CustomColor2",
+            "type": {
+              "fill": {
+                "solid": {
+                  "color": true
+                }
+              }
+            }
+          },
+          "customColor3": {
+            "displayName": "Custom color 3",
+            "displayNameKey": "Visual_CustomColor3",
+            "type": {
+              "fill": {
+                "solid": {
+                  "color": true
+                }
+              }
+            }
+          },
+          "customColor4": {
+            "displayName": "Custom color 4",
+            "displayNameKey": "Visual_CustomColor4",
+            "type": {
+              "fill": {
+                "solid": {
+                  "color": true
+                }
+              }
+            }
+          },
+          "customColor5": {
+            "displayName": "Custom color 5",
+            "displayNameKey": "Visual_CustomColor5",
+            "type": {
+              "fill": {
+                "solid": {
+                  "color": true
+                }
+              }
+            }
+          }
+        }
+      },
+      "animationSettings": {
+        "displayName": "Animation",
+        "displayNameKey": "Visual_Animation",
+        "properties": {
+          "enableAnimation": {
+            "displayName": "Enable animations",
+            "displayNameKey": "Visual_EnableAnimations",
+            "type": {
+              "bool": true
+            }
+          },
+          "animationDuration": {
+            "displayName": "Animation duration",
+            "displayNameKey": "Visual_AnimationDuration",
+            "type": {
+              "numeric": true
+            }
+          },
+          "hoverScale": {
+            "displayName": "Hover scale",
+            "displayNameKey": "Visual_HoverScale",
+            "type": {
+              "numeric": true
+            }
+          }
+        }
+      }
+    },
+    "dataViewMappings": [
+      {
+        "conditions": [
+          {
+            "category": {
+              "max": 1
+            },
+            "values": {
+              "max": 1
+            },
+            "tooltips": {
+              "max": 5
+            }
+          }
+        ],
+        "categorical": {
+          "categories": {
+            "for": {
+              "in": "category"
+            },
+            "dataReductionAlgorithm": {
+              "top": {
+                "count": 500
+              }
+            }
+          },
+          "values": {
+            "select": [
+              {
+                "bind": {
+                  "to": "values"
+                }
+              },
+              {
+                "bind": {
+                  "to": "tooltips"
+                }
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "privileges": []
+  },
+  "content": {
+    "js": "var dataZoeWordCloud7A4B8C9D0E1F2A3B4C5D6E7F8A9B0C1D;(()=>{\"use strict\";var t={210(t){t.exports=null},511(t,e,o){o.d(e,{b:()=>h});var a=o(674),i=o(566);const s={fluent:[\"#0F6CBD\",\"#2886DE\",\"#5EB3FF\",\"#107C10\",\"#13A10E\",\"#5DC264\",\"#5C2D91\",\"#8764B8\",\"#B4A0FF\",\"#D83B01\",\"#F7630C\",\"#FF9349\"],brand:[\"#0078D4\",\"#106EBE\",\"#2B88D8\",\"#71AFE5\",\"#C7E0F4\",\"#004578\",\"#005A9E\",\"#0078D4\",\"#2B88D8\",\"#71AFE5\"],cool:[\"#0078D4\",\"#00BCF2\",\"#00B294\",\"#107C10\",\"#5C2D91\",\"#8764B8\",\"#038387\",\"#00AD56\",\"#4F6BED\",\"#7160E8\"],warm:[\"#D83B01\",\"#F7630C\",\"#FF8C00\",\"#FFB900\",\"#FF6F69\",\"#E74856\",\"#EA005E\",\"#C30052\",\"#FF9349\",\"#FFC83D\"],rainbow:[\"#E74856\",\"#FF8C00\",\"#FFB900\",\"#107C10\",\"#0078D4\",\"#5C2D91\",\"#EA005E\",\"#00B294\",\"#F7630C\",\"#4F6BED\"],monochrome:[\"#242424\",\"#424242\",\"#616161\",\"#757575\",\"#9E9E9E\",\"#BDBDBD\",\"#3D3D3D\",\"#525252\",\"#6B6B6B\",\"#858585\"]};function r(t){t=t.replace(/^#?([a-f\\d])([a-f\\d])([a-f\\d])$/i,(t,e,o,a)=>e+e+o+o+a+a);const e=/^#?([a-f\\d]{2})([a-f\\d]{2})([a-f\\d]{2})$/i.exec(t);return e?{r:parseInt(e[1],16),g:parseInt(e[2],16),b:parseInt(e[3],16)}:null}function n(t,e,o){return\"#\"+[t,e,o].map(t=>{const e=Math.round(Math.max(0,Math.min(255,t))).toString(16);return 1===e.length?\"0\"+e:e}).join(\"\")}function l(t,e,o){const[a,i,s]=[t,e,o].map(t=>(t/=255)<=.03928?t/12.92:Math.pow((t+.055)/1.055,2.4));return.2126*a+.7152*i+.0722*s}function d(t,e){const o=r(t),a=r(e);if(!o||!a)return 1;const i=l(o.r,o.g,o.b),s=l(a.r,a.g,a.b);return(Math.max(i,s)+.05)/(Math.min(i,s)+.05)}function c(t,e,o=4.5){const a=r(e),i=r(t);if(!a||!i)return t;if(d(t,e)>=o)return t;const s=l(a.r,a.g,a.b)<.5;let c=i.r,h=i.g,u=i.b;const g=s?10:-10;for(let t=0;t<50;t++){const t=n(c,h,u);if(d(t,e)>=o)return t;if(c=Math.max(0,Math.min(255,c+g)),h=Math.max(0,Math.min(255,h+g)),u=Math.max(0,Math.min(255,u+g)),s&&c>=255&&h>=255&&u>=255)break;if(!s&&c<=0&&h<=0&&u<=0)break}return n(c,h,u)}class h{target;container;svgContainer;wordGroup;formattingSettings;formattingSettingsService;host;selectionManager;tooltipService;events;localizationManager;allowInteractions=!0;isLandingPageOn=!1;landingPageRemoved=!1;landingPage=null;isHighContrast=!1;foregroundColor=\"\";backgroundColor=\"\";foregroundSelectedColor=\"\";hyperlinkColor=\"\";wordData=[];extractedColors=[];lastImageUrl=\"\";lastColorCount=0;colorExtractionCanvas=null;textMeasureCanvas=null;textMeasureContext=null;wordCountLabel=null;totalWordsProvided=0;refreshButton=null;colorSwatchesContainer=null;lastViewport=null;lastLayoutHash=\"\";cachedLayout=null;lastRotationSetting=\"\";hasValuesMeasure=!1;static REFERENCE_AREA=12e4;constructor(t){this.host=t.host,this.formattingSettingsService=new a.O,this.events=t.host.eventService,this.selectionManager=this.host.createSelectionManager(),this.tooltipService=this.host.tooltipService,this.localizationManager=this.host.createLocalizationManager(),this.target=t.element,this.allowInteractions=this.host.hostCapabilities?.allowInteractions??!0,this.container=document.createElement(\"div\"),this.container.className=\"word-cloud-container\",this.target.appendChild(this.container),this.svgContainer=document.createElementNS(\"http://www.w3.org/2000/svg\",\"svg\"),this.svgContainer.setAttribute(\"class\",\"word-cloud-svg\"),this.container.appendChild(this.svgContainer),this.wordGroup=document.createElementNS(\"http://www.w3.org/2000/svg\",\"g\"),this.wordGroup.setAttribute(\"class\",\"word-group\"),this.svgContainer.appendChild(this.wordGroup),this.svgContainer.addEventListener(\"click\",t=>{t.target===this.svgContainer&&this.selectionManager.clear().then(()=>{this.updateSelectionState([])})}),this.svgContainer.addEventListener(\"contextmenu\",t=>{t.target!==this.svgContainer&&t.target!==this.wordGroup||(this.selectionManager.showContextMenu({},{x:t.clientX,y:t.clientY}),t.preventDefault())}),this.wordCountLabel=document.createElement(\"div\"),this.wordCountLabel.className=\"word-count-label\",this.container.appendChild(this.wordCountLabel),this.refreshButton=document.createElement(\"button\"),this.refreshButton.className=\"refresh-button\";const e=document.createElementNS(\"http://www.w3.org/2000/svg\",\"svg\");e.setAttribute(\"width\",\"16\"),e.setAttribute(\"height\",\"16\"),e.setAttribute(\"viewBox\",\"0 0 16 16\"),e.setAttribute(\"fill\",\"currentColor\");const o=document.createElementNS(\"http://www.w3.org/2000/svg\",\"path\");o.setAttribute(\"d\",\"M13.65 2.35A8 8 0 1 0 16 8h-2a6 6 0 1 1-1.76-4.24L10 6h6V0l-2.35 2.35z\"),e.appendChild(o),this.refreshButton.appendChild(e),this.refreshButton.title=\"Refresh layout\",this.refreshButton.addEventListener(\"click\",t=>{t.stopPropagation(),this.refreshLayout()}),this.container.appendChild(this.refreshButton),this.colorSwatchesContainer=document.createElement(\"div\"),this.colorSwatchesContainer.className=\"color-swatches\",this.container.appendChild(this.colorSwatchesContainer),this.textMeasureCanvas=document.createElement(\"canvas\"),this.textMeasureContext=this.textMeasureCanvas.getContext(\"2d\")}createLandingPage(){const t=document.createElement(\"div\");t.className=\"wordcloud-landing-page\";const e=this.isHighContrast?this.foregroundColor:\"\",o=this.isHighContrast?this.backgroundColor:\"\";this.isHighContrast&&(t.style.backgroundColor=o,t.style.color=e);const a=document.createElement(\"div\");a.className=\"wordcloud-landing-icon\",this.isHighContrast&&(a.style.color=e);const i=document.createElementNS(\"http://www.w3.org/2000/svg\",\"svg\");i.setAttribute(\"width\",\"64\"),i.setAttribute(\"height\",\"64\"),i.setAttribute(\"viewBox\",\"0 0 64 64\"),i.setAttribute(\"fill\",\"none\"),[{x:\"6\",y:\"20\",size:\"11\",weight:\"700\",opacity:\"1\",text:\"Word\"},{x:\"28\",y:\"32\",size:\"14\",weight:\"700\",opacity:\"1\",text:\"Cloud\"},{x:\"10\",y:\"42\",size:\"8\",weight:\"500\",opacity:\"0.7\",text:\"Visual\"},{x:\"36\",y:\"50\",size:\"9\",weight:\"500\",opacity:\"0.6\",text:\"Data\"},{x:\"4\",y:\"54\",size:\"7\",weight:\"400\",opacity:\"0.5\",text:\"Text\"},{x:\"48\",y:\"18\",size:\"6\",weight:\"400\",opacity:\"0.4\",text:\"BI\"},{x:\"42\",y:\"40\",size:\"7\",weight:\"400\",opacity:\"0.5\",text:\"Power\"}].forEach(t=>{const e=document.createElementNS(\"http://www.w3.org/2000/svg\",\"text\");e.setAttribute(\"x\",t.x),e.setAttribute(\"y\",t.y),e.setAttribute(\"font-size\",t.size),e.setAttribute(\"font-family\",\"Segoe UI, sans-serif\"),e.setAttribute(\"fill\",\"currentColor\"),e.setAttribute(\"font-weight\",t.weight),e.setAttribute(\"opacity\",t.opacity),e.textContent=t.text,i.appendChild(e)}),a.appendChild(i),t.appendChild(a);const s=document.createElement(\"h2\");s.className=\"wordcloud-landing-title\",s.textContent=this.localizationManager.getDisplayName(\"Landing_Title\"),this.isHighContrast&&(s.style.color=e),t.appendChild(s);const r=document.createElement(\"div\");r.className=\"wordcloud-landing-instructions\",this.isHighContrast&&(r.style.color=e);const n=document.createElement(\"p\");n.textContent=this.localizationManager.getDisplayName(\"Landing_Instructions\"),this.isHighContrast&&(n.style.color=e),r.appendChild(n);const l=document.createElement(\"ul\"),d=this.localizationManager.getDisplayName(\"Landing_Required\"),c=this.localizationManager.getDisplayName(\"Landing_Optional\");[{name:this.localizationManager.getDisplayName(\"Role_Words\"),required:!0,desc:this.localizationManager.getDisplayName(\"Landing_Words_Desc\")},{name:this.localizationManager.getDisplayName(\"Role_Values\"),required:!1,desc:this.localizationManager.getDisplayName(\"Landing_Values_Desc\")},{name:this.localizationManager.getDisplayName(\"Role_Tooltips\"),required:!1,desc:this.localizationManager.getDisplayName(\"Landing_Tooltips_Desc\")}].forEach(t=>{const o=document.createElement(\"li\");this.isHighContrast&&(o.style.color=e);const a=document.createElement(\"strong\");a.textContent=t.name,this.isHighContrast&&(a.style.color=e),o.appendChild(a);const i=document.createElement(\"span\");i.className=t.required?\"required\":\"optional\",i.textContent=` (${t.required?d:c})`,this.isHighContrast&&(i.style.color=e),o.appendChild(i),o.appendChild(document.createTextNode(\" - \"+t.desc)),l.appendChild(o)}),r.appendChild(l),t.appendChild(r);const h=document.createElement(\"div\");h.className=\"wordcloud-landing-features\",this.isHighContrast&&(h.style.borderTopColor=e);const u=document.createElement(\"p\");u.className=\"features-hint\",u.textContent=this.localizationManager.getDisplayName(\"Landing_Features\"),this.isHighContrast&&(u.style.color=e),h.appendChild(u),t.appendChild(h);const g=document.createElement(\"div\");return g.className=\"wordcloud-landing-version\",g.textContent=\"v1.0.5.0\",this.isHighContrast&&(g.style.color=e),t.appendChild(g),t}handleLandingPage(t){t?this.isLandingPageOn&&!this.landingPageRemoved&&this.landingPage&&(this.landingPage.remove(),this.isLandingPageOn=!1,this.landingPageRemoved=!0,this.landingPage=null,this.svgContainer.style.display=\"\"):this.isLandingPageOn||(this.isLandingPageOn=!0,this.landingPage=this.createLandingPage(),this.container.appendChild(this.landingPage),this.svgContainer.style.display=\"none\")}update(t){this.events.renderingStarted(t);try{this.formattingSettings=this.formattingSettingsService.populateFormattingSettingsModel(i.S,t.dataViews?.[0]);const e=this.host.colorPalette;e.isHighContrast?(this.isHighContrast=!0,this.foregroundColor=e.foreground.value,this.backgroundColor=e.background.value,this.foregroundSelectedColor=e.foregroundSelected.value,this.hyperlinkColor=e.hyperlink.value):this.isHighContrast=!1,this.applyContainerStyling(t.viewport);const o=t.dataViews?.[0],a=this.hasValidData(o);if(this.handleLandingPage(a),!a)return void this.events.renderingFinished(t);const s=this.formattingSettings.colorSettingsCard.colorScheme.value.value,r=this.formattingSettings.colorSettingsCard.imageUrl.value,n=this.formattingSettings.colorSettingsCard.colorCount.value;if(console.log(\"Color scheme:\",s,\"Image URL length:\",r?.length,\"Color count:\",n,\"Last color count:\",this.lastColorCount),\"image\"===s&&r){console.log(\"Using image color scheme, lastImageUrl length:\",this.lastImageUrl?.length,\"extractedColors:\",this.extractedColors.length);const e=r!==this.lastImageUrl,a=n!==this.lastColorCount,i=this.formattingSettings.colorSettingsCard.showExtractedColors.value;if(console.log(\"URL changed:\",e,\"Count changed:\",a),e||a||0===this.extractedColors.length)return console.log(\"Starting color extraction...\"),this.lastImageUrl=r,this.lastColorCount=n,void this.extractColorsFromImage(r,n).then(e=>{this.extractedColors=e,console.log(\"Extracted colors from image:\",e),this.updateColorSwatches(e,i),this.wordData=this.parseData(o),this.renderWordCloud(t.viewport),this.events.renderingFinished(t)}).catch(e=>{console.error(\"Failed to extract colors:\",e),this.updateColorSwatches([],!1),this.wordData=this.parseData(o),this.renderWordCloud(t.viewport),this.events.renderingFinished(t)});this.updateColorSwatches(this.extractedColors,i)}else this.updateColorSwatches([],!1),\"image\"!==s&&(this.lastImageUrl=\"\");this.wordData=this.parseData(o),this.renderWordCloud(t.viewport),this.events.renderingFinished(t)}catch(e){this.events.renderingFailed(t,e.message)}}hasValidData(t){if(!t||!t.categorical)return!1;const e=t.categorical.categories;return t.categorical.values,!!(e&&e.length>0&&e[0].values.length>0)}parseData(t){const e=t.categorical,o=e.categories[0],a=e.values?.[0],i=this.formattingSettings.colorSettingsCard.colorScheme.value.value,s=this.getColorPalette(i),r=this.getEffectiveBackgroundColor(),n=this.formattingSettings.textSettingsCard.maxFontSize.value,l=this.formattingSettings.textSettingsCard.minFontSize.value,d=this.formattingSettings.layoutSettingsCard.maxWords.value,h=a&&a.values.some(t=>null!=t);this.hasValuesMeasure=h;const u=this.formattingSettings.splitTextSettingsCard.enabled.value,g=u&&this.formattingSettings.splitTextSettingsCard.wordDelimiters.value||\"\",m=u?this.formattingSettings.splitTextSettingsCard.minWordLength.value:1,p=u&&this.formattingSettings.splitTextSettingsCard.excludeWords.value||\"\",C=new Set(p.toLowerCase().split(\",\").map(t=>t.trim()).filter(t=>t.length>0)),v=new Map;for(let t=0;t<o.values.length;t++){const e=String(o.values[t]||\"\");if(!e.trim())continue;const i=h&&a.values[t]||1;if(u){const o=this.splitIntoWords(e,g,m,C);for(const a of o){const o=a.toLowerCase(),s=v.get(o);s?(s.value+=i,s.indices.push(t),s.originalPhrases.includes(e)||s.originalPhrases.push(e)):v.set(o,{value:i,indices:[t],originalPhrases:[e]})}}else{const o=e.trim();if(o.length>=m&&!C.has(o.toLowerCase())){const e=v.get(o.toLowerCase());e?(e.value+=i,e.indices.push(t)):v.set(o.toLowerCase(),{value:i,indices:[t],originalPhrases:[o]})}}}const y=Array.from(v.entries()).sort((t,e)=>e[1].value-t[1].value).slice(0,d);this.totalWordsProvided=v.size;let f=1/0,w=-1/0;for(const[,t]of y)f=Math.min(f,t.value),w=Math.max(w,t.value);isFinite(f)||(f=1),isFinite(w)||(w=1);const S=y.length;let b=n,x=l;S<=10?(b=1.3*n,x=1.2*l):S<=25?(b=1.15*n,x=1.1*l):S>200?(b=l+(n-l)*Math.max(.3,1-(S-100)/400),x=Math.max(6,.8*l)):S>100?(b=l+(n-l)*Math.max(.4,1-(S-50)/200),x=Math.max(6,.9*l)):S>50&&(b=l+(n-l)*Math.max(.6,1-(S-50)/200));const N=[];let M=0;for(const[t,e]of y){const i=u?this.capitalizeWord(t):e.originalPhrases[0],d=e.value;let g;if(h||u)g=w===f?(l+n)/2:l+(d-f)/(w-f)*(n-l);else{const t=i.length;g=x+(b-x)*Math.max(.6,1-(t-3)/30)}const m=this.host.createSelectionIdBuilder().withCategory(o,e.indices[0]).createSelectionId(),p=[{displayName:u?\"Word\":o.source.displayName||\"Word\",value:i}];if(p.push({displayName:h?a.source.displayName||\"Value\":\"Count\",value:this.formatValue(d)}),u&&e.originalPhrases.length>0){const t=e.originalPhrases.slice(0,3);p.push({displayName:\"From Phrases\",value:t.join(\", \")+(e.originalPhrases.length>3?\"...\":\"\")})}N.push({text:i,size:g,value:d,selectionId:m,tooltipData:p,color:c(s[M%s.length],r)}),M++}return N.sort((t,e)=>e.value-t.value)}splitIntoWords(t,e,o,a){let i=\"\\\\s+\";e&&(i=`[\\\\s${e.split(\"\").map(t=>t.replace(/[.*+?^${}()|[\\]\\\\]/g,\"\\\\$&\")).join(\"\")}]+`);const s=new RegExp(i,\"g\");return t.split(s).map(t=>t.trim()).filter(t=>t.length>=o&&!a.has(t.toLowerCase()))}capitalizeWord(t){return t?t.charAt(0).toUpperCase()+t.slice(1).toLowerCase():t}getEffectiveBackgroundColor(){if(this.isHighContrast)return this.backgroundColor||\"#000000\";const t=this.formattingSettings.generalSettingsCard.backgroundColor.value?.value;return t||\"#FFFFFF\"}getColorPalette(t){if(this.isHighContrast)return[this.foregroundColor];if(\"theme\"===t){const t=[],e=this.host.colorPalette;for(let o=0;o<12;o++)try{const a=e.getColor(`color${o}`);a&&a.value&&t.push(a.value)}catch{break}return t.length>0?t:s.fluent}return\"custom\"===t?[this.formattingSettings.colorSettingsCard.customColor1.value.value,this.formattingSettings.colorSettingsCard.customColor2.value.value,this.formattingSettings.colorSettingsCard.customColor3.value.value,this.formattingSettings.colorSettingsCard.customColor4.value.value,this.formattingSettings.colorSettingsCard.customColor5.value.value]:\"image\"===t?this.extractedColors.length>0?this.extractedColors:s.fluent:s[t]||s.fluent}async extractColorsFromImage(t,e){return t?t.startsWith(\"data:image/\")?(console.log(\"Loading image from data URI, length:\",t.length),new Promise(o=>{const a=new Image,i=setTimeout(()=>{console.error(\"Image decode timeout\"),this.showColorSwatchError(\"Image decode timeout\"),o([])},1e4);a.onload=()=>{clearTimeout(i),console.log(\"Image loaded successfully:\",a.width,\"x\",a.height);try{const t=this.extractColorsFromLoadedImage(a,e);o(t)}catch(t){console.error(\"Error extracting colors:\",t),this.showColorSwatchError(\"Extraction failed\"),o([])}},a.onerror=t=>{clearTimeout(i),console.error(\"Failed to decode image:\",t),this.showColorSwatchError(\"Invalid image data\"),o([])},a.src=t})):(console.error(\"Invalid image data - must be a data URI starting with data:image/\"),this.showColorSwatchError(\"Use data:image/... URI\"),[]):[]}extractColorsFromLoadedImage(t,e){this.colorExtractionCanvas||(this.colorExtractionCanvas=document.createElement(\"canvas\"));const o=this.colorExtractionCanvas,a=o.getContext(\"2d\");if(!a)return console.error(\"Could not get canvas context\"),this.showColorSwatchError(\"Canvas error\"),[];const i=Math.min(100/t.width,100/t.height,1);o.width=t.width*i,o.height=t.height*i,a.drawImage(t,0,0,o.width,o.height);const s=a.getImageData(0,0,o.width,o.height).data,r=new Map;for(let t=0;t<s.length;t+=4){const e=s[t],o=s[t+1],a=s[t+2];if(s[t+3]<128)continue;const i=`${32*Math.round(e/32)},${32*Math.round(o/32)},${32*Math.round(a/32)}`,n=r.get(i);n?(n.r+=e,n.g+=o,n.b+=a,n.count++):r.set(i,{r:e,g:o,b:a,count:1})}const n=Array.from(r.values()).sort((t,e)=>e.count-t.count).slice(0,3*e),l=[];for(const t of n){const o=Math.round(t.r/t.count),a=Math.round(t.g/t.count),i=Math.round(t.b/t.count),s=(o+a+i)/3;if(s<30||s>240)continue;let r=!1;for(const t of l){const[e,s,n]=this.hexToRgb(t);if(Math.sqrt(Math.pow(o-e,2)+Math.pow(a-s,2)+Math.pow(i-n,2))<60){r=!0;break}}if(!r&&(l.push(this.rgbToHex(o,a,i)),l.length>=e))break}return l}showColorSwatchError(t){if(!this.colorSwatchesContainer)return;for(;this.colorSwatchesContainer.firstChild;)this.colorSwatchesContainer.removeChild(this.colorSwatchesContainer.firstChild);this.colorSwatchesContainer.style.display=\"flex\";const e=document.createElement(\"span\");e.className=\"color-swatches-error\",e.textContent=`⚠ ${t}`,this.colorSwatchesContainer.appendChild(e)}hexToRgb(t){const e=/^#?([a-f\\d]{2})([a-f\\d]{2})([a-f\\d]{2})$/i.exec(t);return e?[parseInt(e[1],16),parseInt(e[2],16),parseInt(e[3],16)]:[0,0,0]}rgbToHex(t,e,o){return\"#\"+[t,e,o].map(t=>{const e=Math.min(255,Math.max(0,t)).toString(16);return 1===e.length?\"0\"+e:e}).join(\"\")}formatValue(t){return Math.abs(t)>=1e9?(t/1e9).toFixed(1)+\"B\":Math.abs(t)>=1e6?(t/1e6).toFixed(1)+\"M\":Math.abs(t)>=1e3?(t/1e3).toFixed(1)+\"K\":t.toLocaleString()}updateColorSwatches(t,e){if(!this.colorSwatchesContainer)return;for(;this.colorSwatchesContainer.firstChild;)this.colorSwatchesContainer.removeChild(this.colorSwatchesContainer.firstChild);if(!e||0===t.length)return void(this.colorSwatchesContainer.style.display=\"none\");this.colorSwatchesContainer.style.display=\"flex\",this.isHighContrast?(this.colorSwatchesContainer.style.backgroundColor=this.backgroundColor,this.colorSwatchesContainer.style.border=`1px solid ${this.foregroundColor}`):(this.colorSwatchesContainer.style.backgroundColor=\"\",this.colorSwatchesContainer.style.border=\"\");const o=document.createElement(\"span\");o.className=\"color-swatches-label\",o.textContent=\"Extracted:\",this.isHighContrast&&(o.style.color=this.foregroundColor),this.colorSwatchesContainer.appendChild(o),t.forEach(t=>{const e=document.createElement(\"div\");e.className=\"color-swatch\",e.style.backgroundColor=t,e.title=t,this.isHighContrast&&(e.style.border=`2px solid ${this.foregroundColor}`),e.addEventListener(\"click\",o=>{o.stopPropagation(),navigator.clipboard.writeText(t).then(()=>{e.classList.add(\"copied\"),setTimeout(()=>e.classList.remove(\"copied\"),1e3)})}),this.colorSwatchesContainer.appendChild(e)})}applyContainerStyling(t){const e=this.formattingSettings.generalSettingsCard;let o=e.backgroundColor.value?.value;this.isHighContrast&&(o=this.backgroundColor);const a=[`border-radius: ${e.borderRadius.value}px`,`padding: ${e.padding.value}px`];o?a.push(`background-color: ${o}`):a.push(\"background-color: transparent\"),e.showBorder.value&&a.push(`border: ${e.borderWidth.value}px solid ${e.borderColor.value.value}`),e.enableShadow.value&&!this.isHighContrast&&a.push(\"box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1), 0 1px 4px rgba(0, 0, 0, 0.06)\"),this.container.style.cssText=a.join(\"; \"),this.container.style.width=\"100%\",this.container.style.height=\"100%\",this.container.style.boxSizing=\"border-box\",this.applyHighContrastToUIElements()}applyHighContrastToUIElements(){this.wordCountLabel&&(this.isHighContrast?(this.wordCountLabel.style.backgroundColor=this.backgroundColor,this.wordCountLabel.style.color=this.foregroundColor,this.wordCountLabel.style.border=`1px solid ${this.foregroundColor}`,this.wordCountLabel.style.backdropFilter=\"none\"):(this.wordCountLabel.style.backgroundColor=\"\",this.wordCountLabel.style.color=\"\",this.wordCountLabel.style.border=\"\",this.wordCountLabel.style.backdropFilter=\"\")),this.refreshButton&&(this.isHighContrast?(this.refreshButton.style.backgroundColor=this.backgroundColor,this.refreshButton.style.color=this.foregroundColor,this.refreshButton.style.border=`1px solid ${this.foregroundColor}`,this.refreshButton.style.backdropFilter=\"none\",this.refreshButton.style.boxShadow=\"none\"):(this.refreshButton.style.backgroundColor=\"\",this.refreshButton.style.color=\"\",this.refreshButton.style.border=\"\",this.refreshButton.style.backdropFilter=\"\",this.refreshButton.style.boxShadow=\"\"))}refreshLayout(){if(this.lastViewport&&this.wordData.length){for(;this.wordGroup.firstChild;)this.wordGroup.removeChild(this.wordGroup.firstChild);this.renderWordCloud(this.lastViewport)}}renderWordCloud(t){const e=this.formattingSettings.generalSettingsCard.padding.value,o=t.width-2*e,a=t.height-2*e;if(o<=0||a<=0)return;this.lastViewport=t,this.svgContainer.setAttribute(\"width\",String(o)),this.svgContainer.setAttribute(\"height\",String(a)),this.svgContainer.style.overflow=\"hidden\";const i=this.formattingSettings.layoutSettingsCard.rotationAngles.value.value,s=this.formattingSettings.textSettingsCard.fontFamily.value.value,r=this.formattingSettings.layoutSettingsCard.wordPadding.value,n=this.formattingSettings.layoutSettingsCard.spiralType.value.value,l=o*a,d=Math.sqrt(l/h.REFERENCE_AREA),c=this.hasValuesMeasure?1.4:1,u=Math.max(.6,Math.min(3,d*c)),g=this.wordData.map(t=>({...t,size:t.size*u})),m=this.customWordCloudLayout(g,o,a,s,i,r,n);this.drawWords(m,o,a)}customWordCloudLayout(t,e,o,a,i,s,r){const n=[],l=[];let d=[...t];\"random\"===r?d=this.shuffleArray(d):d.sort((t,e)=>e.size-t.size);const c=Math.sqrt(e*e+o*o)/2;for(const t of d){const d=this.getWordRotation(i),h=this.measureWord(t.text,t.size,a,d),u=this.findWordPosition(h,l,e,o,0,0,c,s,r);if(u){const e={...t,x:u.x,y:u.y,rotate:d,font:a};n.push(e),l.push({x:u.x,y:u.y,width:h.width,height:h.height,rotation:d})}}return n}getWordRotation(t){switch(t){case\"horizontal\":default:return 0;case\"vertical\":return 90;case\"mixed\":return this.secureRandom()<.5?0:90;case\"angled\":return 120*(this.secureRandom()-.5);case\"diagonal\":return this.secureRandom()<.5?-45:45;case\"slight\":return 30*(this.secureRandom()-.5);case\"full\":return 360*this.secureRandom()}}secureRandom(){const t=new Uint32Array(1);return crypto.getRandomValues(t),t[0]/4294967296}measureWord(t,e,o,a){let i;this.textMeasureContext?(this.textMeasureContext.font=`${e}px ${o}`,i=this.textMeasureContext.measureText(t).width):i=t.length*e*.6;const s=1.1*e,r=Math.abs(a)*Math.PI/180,n=Math.cos(r),l=Math.sin(r);return{width:Math.abs(i*n)+Math.abs(s*l),height:Math.abs(i*l)+Math.abs(s*n),textWidth:i,textHeight:s}}findWordPosition(t,e,o,a,i,s,r,n,l){const d=o/2,c=a/2,h=t.width/2+n+3,u=t.height/2+n+3,g=\"rectangular\"===l?Math.PI/2:.1;let m=0,p=0;for(let o=0;o<1e4;o++){let o,a;if(\"rectangular\"===l){const t=m;switch(Math.floor(p/(Math.PI/2))%4){case 0:o=t,a=0;break;case 1:o=m,a=t-m;break;case 2:o=2*m-t,a=m;break;default:o=0,a=3*m-t}o=i+o-m/2,a=s+a-m/2}else o=i+m*Math.cos(p),a=s+m*Math.sin(p);if(Math.abs(o)+h<=d&&Math.abs(a)+u<=c&&!this.checkCollision(o,a,t.width,t.height,e,n))return{x:o,y:a};if(\"rectangular\"===l?(p+=g,p>=2*Math.PI&&(p=0,m+=8)):(p+=g,m=2*p/(2*Math.PI)*5),m>r)break}return null}checkCollision(t,e,o,a,i,s){const r=o/2+s,n=a/2+s;for(const o of i){const a=o.width/2+s,i=o.height/2+s;if(Math.abs(t-o.x)<r+a&&Math.abs(e-o.y)<n+i)return!0}return!1}shuffleArray(t){const e=[...t];for(let t=e.length-1;t>0;t--){const o=Math.floor(this.secureRandom()*(t+1));[e[t],e[o]]=[e[o],e[t]]}return e}drawWords(t,e,o){const a=this.formattingSettings.animationSettingsCard.enableAnimation.value,i=this.formattingSettings.animationSettingsCard.animationDuration.value,s=this.formattingSettings.animationSettingsCard.hoverScale.value/100,r=e/2,n=o/2,l=t;this.wordCountLabel&&(this.wordCountLabel.textContent=`${l.length} / ${this.totalWordsProvided}`,this.wordCountLabel.title=`Showing ${l.length} words out of ${this.totalWordsProvided} total`),this.wordGroup.setAttribute(\"transform\",`translate(${r}, ${n})`);const d=new Map,c=this.wordGroup.querySelectorAll(\"g.word-wrapper\");c.forEach(t=>{const e=t.querySelector(\"text\"),o=e?.textContent||\"\";d.set(o,t)});const h=new Set(l.map(t=>t.text));c.forEach(t=>{const e=t.querySelector(\"text\"),o=e?.textContent||\"\";h.has(o)||(a?(t.style.transition=`opacity ${i/2}ms`,t.style.opacity=\"0\",setTimeout(()=>t.remove(),i/2)):t.remove())}),l.forEach(t=>{let e,o=d.get(t.text);o?(e=o.querySelector(\"text\"),o.setAttribute(\"aria-label\",`${t.text}, value: ${this.formatValue(t.value)}`)):(o=document.createElementNS(\"http://www.w3.org/2000/svg\",\"g\"),o.setAttribute(\"class\",\"word-wrapper\"),o.setAttribute(\"tabindex\",\"0\"),o.setAttribute(\"role\",\"button\"),o.setAttribute(\"aria-label\",`${t.text}, value: ${this.formatValue(t.value)}`),o.style.opacity=\"0\",e=document.createElementNS(\"http://www.w3.org/2000/svg\",\"text\"),e.setAttribute(\"class\",\"word\"),e.setAttribute(\"text-anchor\",\"middle\"),e.setAttribute(\"dominant-baseline\",\"middle\"),e.setAttribute(\"x\",\"0\"),e.setAttribute(\"y\",\"0\"),e.textContent=t.text,e.style.cursor=\"pointer\",o.appendChild(e),this.wordGroup.appendChild(o),o.addEventListener(\"click\",e=>this.handleWordClick(e,t)),o.addEventListener(\"contextmenu\",e=>this.handleWordContextMenu(e,t)),o.addEventListener(\"mouseover\",e=>this.handleWordHover(e,t,s)),o.addEventListener(\"mouseout\",e=>this.handleWordMouseOut(e,t)),o.addEventListener(\"mousemove\",e=>this.handleMouseMove(e,t)),o.addEventListener(\"keydown\",e=>this.handleWordKeydown(e,t)),o.addEventListener(\"focus\",e=>this.handleWordFocus(e,t,s)),o.addEventListener(\"blur\",e=>this.handleWordBlur(e,t))),o.__wordData__=t,e.style.fontFamily=t.font||\"Segoe UI\",e.style.fill=t.color,e.style.fontSize=`${t.size}px`,o.setAttribute(\"transform\",`translate(${t.x}, ${t.y}) rotate(${t.rotate||0})`),o.style.transition=a?`opacity ${i}ms, transform ${i}ms`:\"none\",requestAnimationFrame(()=>{o&&(o.style.opacity=\"1\")})})}handleWordClick(t,e){if(t.stopPropagation(),!this.allowInteractions||!e.selectionId)return;const o=t.ctrlKey||t.metaKey;this.selectionManager.select(e.selectionId,o).then(t=>{this.updateSelectionState(t)})}handleWordContextMenu(t,e){t.preventDefault(),t.stopPropagation();const o=e.selectionId?{dataPoints:e.selectionId}:{};this.selectionManager.showContextMenu(o,{x:t.clientX,y:t.clientY})}handleWordHover(t,e,o){const a=t.currentTarget.querySelector(\"text\");if(!a)return;const i=e.size*o;a.style.transition=\"font-size 200ms, filter 200ms\",a.style.fontSize=`${i}px`,a.style.filter=\"drop-shadow(0 2px 4px rgba(0, 0, 0, 0.2))\"}handleWordMouseOut(t,e){const o=t.currentTarget.querySelector(\"text\");o&&(o.style.transition=\"font-size 200ms, filter 200ms\",o.style.fontSize=`${e.size}px`,o.style.filter=\"none\",this.tooltipService.hide({immediately:!0,isTouchEvent:!1}))}handleMouseMove(t,e){e.tooltipData&&e.tooltipData.length>0&&this.tooltipService.show({dataItems:e.tooltipData,identities:e.selectionId?[e.selectionId]:[],coordinates:[t.clientX,t.clientY],isTouchEvent:!1})}handleWordKeydown(t,e){if(\"Enter\"===t.key||\" \"===t.key){if(t.preventDefault(),t.stopPropagation(),!this.allowInteractions||!e.selectionId)return;const o=t.ctrlKey||t.metaKey;this.selectionManager.select(e.selectionId,o).then(t=>{this.updateSelectionState(t)})}\"Escape\"===t.key&&this.selectionManager.clear().then(()=>{this.updateSelectionState([])})}handleWordFocus(t,e,o){const a=t.currentTarget,i=a.querySelector(\"text\");if(!i)return;const s=e.size*o;if(i.style.transition=\"font-size 200ms, filter 200ms\",i.style.fontSize=`${s}px`,i.style.filter=\"drop-shadow(0 2px 4px rgba(0, 0, 0, 0.2))\",a.style.outline=\"2px solid #0078D4\",a.style.outlineOffset=\"2px\",e.tooltipData&&e.tooltipData.length>0){const t=a.getBoundingClientRect();this.tooltipService.show({dataItems:e.tooltipData,identities:e.selectionId?[e.selectionId]:[],coordinates:[t.left+t.width/2,t.top],isTouchEvent:!1})}}handleWordBlur(t,e){const o=t.currentTarget,a=o.querySelector(\"text\");a&&(a.style.transition=\"font-size 200ms, filter 200ms\",a.style.fontSize=`${e.size}px`,a.style.filter=\"none\",o.style.outline=\"none\",this.tooltipService.hide({immediately:!0,isTouchEvent:!1}))}updateSelectionState(t){const e=t.length>0;this.wordGroup.querySelectorAll(\"g.word-wrapper\").forEach(o=>{const a=o.__wordData__,i=o.querySelector(\"text\");if(a&&a.selectionId){const s=t.some(t=>t.equals(a.selectionId));this.isHighContrast?e?s?(i.style.fill=this.foregroundSelectedColor,o.style.opacity=\"1\"):(i.style.fill=this.foregroundColor,o.style.opacity=\"0.4\"):(i.style.fill=this.foregroundColor,o.style.opacity=\"1\"):o.style.opacity=e?s?\"1\":\"0.3\":\"1\"}else o.style.opacity=e?this.isHighContrast?\"0.4\":\"0.3\":\"1\"})}getFormattingModel(){const t=this.formattingSettings?.colorSettingsCard?.colorScheme?.value?.value,e=\"custom\"===t,o=\"image\"===t;if(this.formattingSettings){this.formattingSettings.colorSettingsCard.imageUrl.visible=o,this.formattingSettings.colorSettingsCard.colorCount.visible=o,this.formattingSettings.colorSettingsCard.customColor1.visible=e,this.formattingSettings.colorSettingsCard.customColor2.visible=e,this.formattingSettings.colorSettingsCard.customColor3.visible=e,this.formattingSettings.colorSettingsCard.customColor4.visible=e,this.formattingSettings.colorSettingsCard.customColor5.visible=e;const t=this.formattingSettings.generalSettingsCard.showBorder.value;this.formattingSettings.generalSettingsCard.borderWidth.visible=t,this.formattingSettings.generalSettingsCard.borderColor.visible=t}return this.formattingSettingsService.buildFormattingModel(this.formattingSettings)}}},566(t,e,o){o.d(e,{S:()=>u}),o(210);var a=o(674),i=a.z.Tn,s=a.z.Kx;class r extends i{backgroundColor=new a.z.sk({name:\"backgroundColor\",displayName:\"Background\",description:\"Set the background color. Word colors automatically adjust for readability. Clear to use no fill.\",value:{value:\"#FFFFFF\"},instanceKind:3,isNoFillItemSupported:!0});borderRadius=new a.z.iB({name:\"borderRadius\",displayName:\"Corner radius\",description:\"Round the corners of the container. Set to 0 for square corners.\",value:8,options:{minValue:{type:0,value:0},maxValue:{type:1,value:50}}});padding=new a.z.iB({name:\"padding\",displayName:\"Padding\",description:\"Set the space between the container edge and the words.\",value:8,options:{minValue:{type:0,value:0},maxValue:{type:1,value:100}}});showBorder=new a.z.jF({name:\"showBorder\",displayName:\"Show border\",description:\"Show a border around the word cloud container.\",value:!1});borderWidth=new a.z.iB({name:\"borderWidth\",displayName:\"Border width\",description:\"Set the border thickness in pixels.\",value:1,options:{minValue:{type:0,value:1},maxValue:{type:1,value:10}}});borderColor=new a.z.sk({name:\"borderColor\",displayName:\"Border color\",description:\"Set the border color.\",value:{value:\"#E0E0E0\"}});enableShadow=new a.z.jF({name:\"enableShadow\",displayName:\"Shadow\",description:\"Add a drop shadow behind the container.\",value:!0});name=\"generalSettings\";displayName=\"Plot area background\";slices=[this.backgroundColor,this.borderRadius,this.padding,this.showBorder,this.borderWidth,this.borderColor,this.enableShadow]}class n extends i{minFontSize=new a.z.iB({name:\"minFontSize\",displayName:\"Min font size\",description:\"Set the smallest font size for low-value words.\",value:10,options:{minValue:{type:0,value:6},maxValue:{type:1,value:50}}});maxFontSize=new a.z.iB({name:\"maxFontSize\",displayName:\"Max font size\",description:\"Set the largest font size for high-value words.\",value:24,options:{minValue:{type:0,value:10},maxValue:{type:1,value:200}}});fontFamily=new a.z.PA({name:\"fontFamily\",displayName:\"Font\",description:\"Choose the font family for all words.\",items:[{value:\"Segoe UI\",displayName:\"Segoe UI\"},{value:\"Segoe UI Semibold\",displayName:\"Segoe UI Semibold\"},{value:\"Arial\",displayName:\"Arial\"},{value:\"Calibri\",displayName:\"Calibri\"},{value:\"Cambria\",displayName:\"Cambria\"},{value:\"Georgia\",displayName:\"Georgia\"},{value:\"Verdana\",displayName:\"Verdana\"},{value:\"Trebuchet MS\",displayName:\"Trebuchet MS\"}],value:{value:\"Segoe UI\",displayName:\"Segoe UI\"}});name=\"textSettings\";displayName=\"Text\";slices=[this.minFontSize,this.maxFontSize,this.fontFamily]}class l extends i{spiralType=new a.z.PA({name:\"spiralType\",displayName:\"Layout\",description:\"Choose how words are arranged. **Archimedean** spirals outward. **Rectangular** fills rows. **Compact** maximizes density. **Centered** places large words in the middle. **Random** scatters words.\",items:[{value:\"archimedean\",displayName:\"Archimedean\"},{value:\"rectangular\",displayName:\"Rectangular\"},{value:\"compact\",displayName:\"Compact\"},{value:\"centered\",displayName:\"Centered\"},{value:\"random\",displayName:\"Random scatter\"}],value:{value:\"archimedean\",displayName:\"Archimedean\"}});rotationAngles=new a.z.PA({name:\"rotationAngles\",displayName:\"Rotation\",description:\"Set word rotation angles. **Horizontal**: all flat. **Vertical**: 90°. **Mixed**: alternates 0° and 90°.\",items:[{value:\"horizontal\",displayName:\"Horizontal only\"},{value:\"vertical\",displayName:\"Vertical only\"},{value:\"mixed\",displayName:\"Mixed (0° & 90°)\"},{value:\"diagonal\",displayName:\"Diagonal (±45°)\"},{value:\"slight\",displayName:\"Slight (±15°)\"},{value:\"angled\",displayName:\"Angled (±60°)\"},{value:\"full\",displayName:\"Any angle (360°)\"}],value:{value:\"horizontal\",displayName:\"Horizontal only\"}});wordPadding=new a.z.iB({name:\"wordPadding\",displayName:\"Spacing\",description:\"Set the minimum space between words in pixels.\",value:2,options:{minValue:{type:0,value:0},maxValue:{type:1,value:30}}});maxWords=new a.z.iB({name:\"maxWords\",displayName:\"Max words\",description:\"Set the maximum number of words to display. Words with the highest values appear first.\",value:300,options:{minValue:{type:0,value:10},maxValue:{type:1,value:1e3}}});name=\"layoutSettings\";displayName=\"Layout\";slices=[this.spiralType,this.rotationAngles,this.wordPadding,this.maxWords]}class d extends i{enabled=new a.z.jF({name:\"enabled\",displayName:\"Split phrases\",description:\"Break phrases into individual words and combine their values.\",value:!1});wordDelimiters=new a.z.ks({name:\"wordDelimiters\",displayName:\"Delimiters\",description:\"Enter additional characters for splitting phrases. Spaces are always used.\",placeholder:\",-;:\",value:\"\"});minWordLength=new a.z.iB({name:\"minWordLength\",displayName:\"Min word length\",description:\"Exclude words shorter than this number of characters.\",value:1,options:{minValue:{type:0,value:1},maxValue:{type:1,value:20}}});excludeWords=new a.z.ks({name:\"excludeWords\",displayName:\"Excluded words\",description:\"Enter words to exclude, separated by commas. For example: the, and, or, a\",placeholder:\"e.g. the,and,or,a,an\",value:\"\"});name=\"splitTextSettings\";displayName=\"Split text\";topLevelSlice=this.enabled;slices=[this.wordDelimiters,this.minWordLength,this.excludeWords]}class c extends i{colorScheme=new a.z.PA({name:\"colorScheme\",displayName:\"Color scheme\",description:\"Choose a preset palette or create custom colors.\",items:[{value:\"theme\",displayName:\"Report theme\"},{value:\"fluent\",displayName:\"Fluent 2\"},{value:\"brand\",displayName:\"Brand blue\"},{value:\"cool\",displayName:\"Cool tones\"},{value:\"warm\",displayName:\"Warm tones\"},{value:\"rainbow\",displayName:\"Rainbow\"},{value:\"monochrome\",displayName:\"Monochrome\"},{value:\"image\",displayName:\"From image\"},{value:\"custom\",displayName:\"Custom\"}],value:{value:\"theme\",displayName:\"Report theme\"}});imageUrl=new a.z.fs({name:\"imageUrl\",displayName:\"Image URI\",description:\"Paste a base64 data URI to extract colors from an image.\",placeholder:\"data:image/png;base64,...\",value:\"\"});colorCount=new a.z.iB({name:\"colorCount\",displayName:\"Colors to extract\",description:\"Set how many colors to extract from the image.\",value:6,options:{minValue:{type:0,value:2},maxValue:{type:1,value:12}}});showExtractedColors=new a.z.jF({name:\"showExtractedColors\",displayName:\"Show extracted colors\",description:\"Display the extracted color palette on the visual.\",value:!0});customColor1=new a.z.sk({name:\"customColor1\",displayName:\"Color 1\",description:\"First color in the custom palette.\",value:{value:\"#0F6CBD\"}});customColor2=new a.z.sk({name:\"customColor2\",displayName:\"Color 2\",description:\"Second color in the custom palette.\",value:{value:\"#107C10\"}});customColor3=new a.z.sk({name:\"customColor3\",displayName:\"Color 3\",description:\"Third color in the custom palette.\",value:{value:\"#5C2D91\"}});customColor4=new a.z.sk({name:\"customColor4\",displayName:\"Color 4\",description:\"Fourth color in the custom palette.\",value:{value:\"#D83B01\"}});customColor5=new a.z.sk({name:\"customColor5\",displayName:\"Color 5\",description:\"Fifth color in the custom palette.\",value:{value:\"#008272\"}});name=\"colorSettings\";displayName=\"Colors\";slices=[this.colorScheme,this.imageUrl,this.colorCount,this.showExtractedColors,this.customColor1,this.customColor2,this.customColor3,this.customColor4,this.customColor5]}class h extends i{enableAnimation=new a.z.jF({name:\"enableAnimation\",displayName:\"Animations\",description:\"Animate words when data changes or when the visual loads.\",value:!0});animationDuration=new a.z.iB({name:\"animationDuration\",displayName:\"Duration\",description:\"Set animation length in milliseconds. 1000 ms = 1 second.\",value:800,options:{minValue:{type:0,value:100},maxValue:{type:1,value:3e3}}});hoverScale=new a.z.iB({name:\"hoverScale\",displayName:\"Hover scale\",description:\"Set how much words grow on hover. 100% = no change.\",value:110,options:{minValue:{type:0,value:100},maxValue:{type:1,value:150}}});name=\"animationSettings\";displayName=\"Animation\";slices=[this.enableAnimation,this.animationDuration,this.hoverScale]}class u extends s{generalSettingsCard=new r;textSettingsCard=new n;layoutSettingsCard=new l;splitTextSettingsCard=new d;colorSettingsCard=new c;animationSettingsCard=new h;cards=[this.textSettingsCard,this.layoutSettingsCard,this.splitTextSettingsCard,this.colorSettingsCard,this.animationSettingsCard,this.generalSettingsCard]}},639(t,e,o){function a(t,e){return{objectName:t,propertyName:e.name,selector:e.selector,altConstantValueSelector:e.altConstantSelector,instanceKind:e.instanceKind}}function i(t,e,o){return null==e||\"object\"==typeof e&&!e.solid?o:e.solid?{value:null==e?void 0:e.solid.color}:\"Dropdown\"===(null==t?void 0:t.type)&&t.items?t.items.find(t=>t.value==e):e}o.d(e,{D:()=>i,y:()=>a})},667(t,e,o){o.d(e,{A:()=>i});var a=o(754);const i=class{constructor(t){this.localizationManager=t}populateFormattingSettingsModel(t,e){var o,i;const s=new t,r=null===(o=null==e?void 0:e.metadata)||void 0===o?void 0:o.objects;return r&&(null===(i=s.cards)||void 0===i||i.forEach(t=>{var e;t instanceof a.St&&(null===(e=t.topLevelSlice)||void 0===e||e.setPropertiesValues(r,t.name)),(t instanceof a.Tn?[t]:t.groups).forEach(e=>{var o,a,i,s;null===(o=e.topLevelSlice)||void 0===o||o.setPropertiesValues(r,t.name),null===(a=null==e?void 0:e.slices)||void 0===a||a.forEach(e=>{null==e||e.setPropertiesValues(r,t.name)}),null===(s=null===(i=null==e?void 0:e.container)||void 0===i?void 0:i.containerItems)||void 0===s||s.forEach(e=>{var o;null===(o=null==e?void 0:e.slices)||void 0===o||o.forEach(e=>{null==e||e.setPropertiesValues(r,t.name)})})})})),s}buildFormattingModel(t){const e={cards:[]};return t.cards.filter(({visible:t=!0})=>t).forEach(t=>{var o;const i={displayName:this.localizationManager&&t.displayNameKey?this.localizationManager.getDisplayName(t.displayNameKey):t.displayName,description:this.localizationManager&&t.descriptionKey?this.localizationManager.getDisplayName(t.descriptionKey):t.description,groups:[],uid:t.name+\"-card\",analyticsPane:t.analyticsPane},s=t.name;if(t.topLevelSlice){const e=t.topLevelSlice.getFormattingSlice(s,this.localizationManager);e.suppressDisplayName=!0,i.topLevelToggle=e}null===(o=t.onPreProcess)||void 0===o||o.call(t);const r=t instanceof a.Tn;(r?[t].filter(({visible:t=!0})=>t):t.groups.filter(({visible:t=!0})=>t)).forEach(t=>{const e=t.name+\"-group\",o={displayName:r?void 0:this.localizationManager&&t.displayNameKey?this.localizationManager.getDisplayName(t.displayNameKey):t.displayName,description:r?void 0:this.localizationManager&&t.descriptionKey?this.localizationManager.getDisplayName(t.descriptionKey):t.description,slices:[],uid:e,collapsible:t.collapsible,delaySaveSlices:t.delaySaveSlices,disabled:t.disabled,disabledReason:t.disabledReason};i.groups.push(o);const a={};if(t.container){const i=t.container,r=e+\"-container\",n={displayName:this.localizationManager&&i.displayNameKey?this.localizationManager.getDisplayName(i.displayNameKey):i.displayName,description:this.localizationManager&&i.descriptionKey?this.localizationManager.getDisplayName(i.descriptionKey):i.description,containerItems:[],uid:r};i.containerItems.forEach(t=>{const e=t.displayNameKey?t.displayNameKey:t.displayName,o=r+e,i={displayName:this.localizationManager&&t.displayNameKey?this.localizationManager.getDisplayName(t.displayNameKey):t.displayName,slices:[],uid:o};this.buildFormattingSlices({slices:t.slices,objectName:s,sliceNames:a,formattingSlices:i.slices}),n.containerItems.push(i)}),o.container=n}if(t.slices){if(t.topLevelSlice){const e=t.topLevelSlice.getFormattingSlice(s,this.localizationManager);e.suppressDisplayName=!0,(null==o.displayName?i:o).topLevelToggle=e}this.buildFormattingSlices({slices:t.slices,objectName:s,sliceNames:a,formattingSlices:o.slices})}}),i.revertToDefaultDescriptors=this.getRevertToDefaultDescriptor(t),e.cards.push(i)}),e}buildFormattingSlices({slices:t,objectName:e,sliceNames:o,formattingSlices:a}){null==t||t.filter(({visible:t=!0})=>t).forEach(t=>{const i=null==t?void 0:t.getFormattingSlice(e,this.localizationManager);i&&(void 0===o[t.name]?o[t.name]=0:(o[t.name]++,i.uid=`${i.uid}-${o[t.name]}`),a.push(i))})}getRevertToDefaultDescriptor(t){var e;const o={},i=[];let s,r=[];return t instanceof a.St&&t.topLevelSlice&&i.push(...null===(e=t.topLevelSlice)||void 0===e?void 0:e.getRevertToDefaultDescriptor(t.name)),(t instanceof a.Tn?[t].filter(({visible:t=!0})=>t):t.groups.filter(({visible:t=!0})=>t)).forEach(e=>{var a,n;s=this.getSlicesRevertToDefaultDescriptor(t.name,e.slices,o,e.topLevelSlice),null===(n=null===(a=e.container)||void 0===a?void 0:a.containerItems)||void 0===n||n.forEach(e=>{r=r.concat(this.getSlicesRevertToDefaultDescriptor(t.name,e.slices,o))}),i.push(...s.concat(r))}),i}getSlicesRevertToDefaultDescriptor(t,e,o,a){let i=[];return a&&(o[a.name]=!0,i=i.concat(a.getRevertToDefaultDescriptor(t))),null==e||e.forEach(e=>{e&&!o[e.name]&&(o[e.name]=!0,i=i.concat(e.getRevertToDefaultDescriptor(t)))}),i}}},674(t,e,o){o.d(e,{O:()=>i.A,z:()=>a});var a=o(754),i=o(667)},754(t,e,o){o.d(e,{Kx:()=>r,PA:()=>g,St:()=>n,Tn:()=>l,fs:()=>p,iB:()=>u,jF:()=>c,ks:()=>m,sk:()=>h});var a=o(639);class i{}class s extends i{}class r{}class n extends i{}class l extends s{}class d extends i{constructor(t){super(),Object.assign(this,t)}getFormattingSlice(t,e){const o=this.type,a=this.name,i={displayName:e&&this.displayNameKey?e.getDisplayName(this.displayNameKey):this.displayName,description:e&&this.descriptionKey?e.getDisplayName(this.descriptionKey):this.description,uid:t+\"-\"+a};return Object.assign(Object.assign({},i),{control:{type:o,properties:this.getFormattingComponent(t,e)}})}getFormattingComponent(t,e){return{descriptor:a.y(t,this),value:this.value}}getRevertToDefaultDescriptor(t){return[{objectName:t,propertyName:this.name}]}setPropertiesValues(t,e){var o;const i=null===(o=null==t?void 0:t[e])||void 0===o?void 0:o[this.name];this.value=a.D(this,i,this.value)}}class c extends d{constructor(t){super(t),this.type=\"ToggleSwitch\"}}class h extends d{constructor(t){super(t),this.type=\"ColorPicker\"}getFormattingComponent(t){return Object.assign(Object.assign({},super.getFormattingComponent(t)),{defaultColor:this.defaultColor,isNoFillItemSupported:this.isNoFillItemSupported})}}class u extends d{constructor(t){super(t),this.type=\"NumUpDown\"}getFormattingComponent(t){return Object.assign(Object.assign({},super.getFormattingComponent(t)),{options:this.options})}}class g extends d{constructor(t){super(t),this.type=\"Dropdown\"}getFormattingComponent(t){return Object.assign(Object.assign({},super.getFormattingComponent(t)),{items:this.items})}}class m extends d{constructor(t){super(t),this.type=\"TextInput\"}getFormattingComponent(t){return Object.assign(Object.assign({},super.getFormattingComponent(t)),{placeholder:this.placeholder})}}class p extends m{constructor(){super(...arguments),this.type=\"TextArea\"}}}},e={};function o(a){var i=e[a];if(void 0!==i)return i.exports;var s=e[a]={exports:{}};return t[a](s,s.exports,o),s.exports}o.n=t=>{var e=t&&t.__esModule?()=>t.default:()=>t;return o.d(e,{a:e}),e},o.d=(t,e)=>{for(var a in e)o.o(e,a)&&!o.o(t,a)&&Object.defineProperty(t,a,{enumerable:!0,get:e[a]})},o.o=(t,e)=>Object.prototype.hasOwnProperty.call(t,e),o.r=t=>{\"undefined\"!=typeof Symbol&&Symbol.toStringTag&&Object.defineProperty(t,Symbol.toStringTag,{value:\"Module\"}),Object.defineProperty(t,\"__esModule\",{value:!0})};var a={};o.r(a),o.d(a,{default:()=>n});var i=o(511),s=window.powerbi,r={name:\"dataZoeWordCloud7A4B8C9D0E1F2A3B4C5D6E7F8A9B0C1D_DEBUG\",displayName:\"DataZoe Word Cloud\",class:\"Visual\",apiVersion:\"5.3.0\",create:t=>{if(i.b)return new i.b(t);throw\"Visual instance not found\"},createModalDialog:(t,e,o)=>{const a=globalThis.dialogRegistry;t in a&&new a[t](e,o)},custom:!0};void 0!==s&&(s.visuals=s.visuals||{},s.visuals.plugins=s.visuals.plugins||{},s.visuals.plugins.dataZoeWordCloud7A4B8C9D0E1F2A3B4C5D6E7F8A9B0C1D_DEBUG=r);const n=r;dataZoeWordCloud7A4B8C9D0E1F2A3B4C5D6E7F8A9B0C1D=a})();",
+    "css": "/* Fluent 2 Design System - Word Cloud Visual Styles */\n.word-cloud-container {\n  width: 100%;\n  height: 100%;\n  box-sizing: border-box;\n  font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif;\n  display: flex;\n  align-items: center;\n  justify-content: center;\n  overflow: hidden;\n  position: relative;\n}\n/* Word Count Label */\n.word-count-label {\n  position: absolute;\n  bottom: 8px;\n  right: 12px;\n  font-size: 11px;\n  font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif;\n  color: #616161;\n  background-color: rgba(255, 255, 255, 0.85);\n  padding: 2px 8px;\n  border-radius: 4px;\n  pointer-events: none;\n  z-index: 10;\n  backdrop-filter: blur(4px);\n  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.08);\n}\n/* Refresh Button */\n.refresh-button {\n  position: absolute;\n  bottom: 8px;\n  left: 12px;\n  width: 28px;\n  height: 28px;\n  border: none;\n  border-radius: 6px;\n  background-color: rgba(255, 255, 255, 0.9);\n  color: #616161;\n  cursor: pointer;\n  display: flex;\n  align-items: center;\n  justify-content: center;\n  z-index: 10;\n  backdrop-filter: blur(4px);\n  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);\n  transition: all 0.15s ease;\n  padding: 0;\n}\n.refresh-button:hover {\n  background-color: #ffffff;\n  color: #0F6CBD;\n  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);\n  transform: scale(1.05);\n}\n.refresh-button:active {\n  transform: scale(0.95);\n}\n.refresh-button svg {\n  width: 14px;\n  height: 14px;\n}\n/* Extracted Color Swatches */\n.color-swatches {\n  position: absolute;\n  top: 8px;\n  left: 12px;\n  display: none;\n  align-items: center;\n  gap: 4px;\n  background-color: rgba(255, 255, 255, 0.95);\n  padding: 4px 8px;\n  border-radius: 6px;\n  z-index: 10;\n  backdrop-filter: blur(4px);\n  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);\n  font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif;\n}\n.color-swatches-label {\n  font-size: 10px;\n  color: #616161;\n  margin-right: 4px;\n}\n.color-swatches-error {\n  font-size: 10px;\n  color: #d83b01;\n}\n.color-swatch {\n  width: 16px;\n  height: 16px;\n  border-radius: 3px;\n  cursor: pointer;\n  border: 1px solid rgba(0, 0, 0, 0.1);\n  transition: transform 0.15s ease, box-shadow 0.15s ease;\n  position: relative;\n}\n.color-swatch:hover {\n  transform: scale(1.2);\n  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);\n  z-index: 1;\n}\n.color-swatch:active {\n  transform: scale(0.95);\n}\n.color-swatch.copied::after {\n  content: '✓';\n  position: absolute;\n  top: 50%;\n  left: 50%;\n  transform: translate(-50%, -50%);\n  font-size: 10px;\n  color: white;\n  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.5);\n}\n.word-cloud-svg {\n  display: block;\n  overflow: hidden;\n}\n.word-group .word {\n  font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif;\n  cursor: pointer;\n  transition: transform 0.2s ease, filter 0.2s ease, opacity 0.3s ease;\n  transform-origin: center center;\n  user-select: none;\n}\n.word-group .word:hover {\n  filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.2));\n}\n.word-group .word:focus {\n  outline: 2px solid #0F6CBD;\n  outline-offset: 2px;\n}\n.word-group .word.selected {\n  filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.3));\n}\n.word-group .word.dimmed {\n  opacity: 0.3;\n}\n/* Landing Page Styles */\n.wordcloud-landing-page {\n  display: flex;\n  flex-direction: column;\n  align-items: center;\n  justify-content: center;\n  height: 100%;\n  padding: 32px;\n  text-align: center;\n  font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif;\n  animation: fadeIn 0.3s ease-out;\n  box-sizing: border-box;\n}\n.wordcloud-landing-icon {\n  margin-bottom: 16px;\n  color: #0F6CBD;\n}\n.wordcloud-landing-icon svg {\n  display: block;\n}\n.wordcloud-landing-title {\n  font-size: 20px;\n  font-weight: 600;\n  color: #242424;\n  margin: 0 0 16px 0;\n  line-height: 1.3;\n}\n.wordcloud-landing-instructions {\n  text-align: left;\n  width: 100%;\n  max-width: 360px;\n  margin: 0 auto;\n}\n.wordcloud-landing-instructions p {\n  font-size: 13px;\n  color: #616161;\n  margin: 0 0 12px 0;\n  line-height: 1.4;\n}\n.wordcloud-landing-instructions ul {\n  list-style: none;\n  padding: 0;\n  margin: 0;\n}\n.wordcloud-landing-instructions li {\n  font-size: 12px;\n  color: #424242;\n  margin: 8px 0;\n  line-height: 1.5;\n  padding-left: 12px;\n  position: relative;\n}\n.wordcloud-landing-instructions li::before {\n  content: \"•\";\n  position: absolute;\n  left: 0;\n  color: #0F6CBD;\n  font-weight: bold;\n}\n.wordcloud-landing-instructions strong {\n  color: #242424;\n  font-weight: 600;\n}\n.wordcloud-landing-instructions .required {\n  color: #0F6CBD;\n  font-size: 11px;\n}\n.wordcloud-landing-instructions .optional {\n  color: #8A8886;\n  font-size: 11px;\n}\n.wordcloud-landing-features {\n  margin-top: 20px;\n  padding-top: 16px;\n  border-top: 1px solid #E1DFDD;\n  width: 100%;\n  max-width: 360px;\n}\n.wordcloud-landing-features .features-hint {\n  font-size: 11px;\n  color: #616161;\n  margin: 0;\n  line-height: 1.6;\n  text-align: center;\n}\n.wordcloud-landing-version {\n  margin-top: 16px;\n  font-size: 10px;\n  color: #A19F9D;\n}\n/* Fluent 2 Animation */\n@keyframes fadeIn {\n  from {\n    opacity: 0;\n    transform: translateY(8px);\n  }\n  to {\n    opacity: 1;\n    transform: translateY(0);\n  }\n}\n@keyframes wordAppear {\n  from {\n    opacity: 0;\n    transform: scale(0.8);\n  }\n  to {\n    opacity: 1;\n    transform: scale(1);\n  }\n}\n/* High Contrast Mode Support */\n@media (forced-colors: active) {\n  .word-cloud-container {\n    border: 1px solid ButtonText;\n  }\n  .word-group .word {\n    fill: ButtonText;\n  }\n  .word-group .word:hover,\n  .word-group .word:focus {\n    fill: Highlight;\n  }\n  .word-count-label {\n    background-color: Canvas;\n    color: ButtonText;\n    border: 1px solid ButtonText;\n  }\n  .refresh-button {\n    background-color: Canvas;\n    color: ButtonText;\n    border: 1px solid ButtonText;\n    forced-color-adjust: none;\n  }\n  .refresh-button:hover {\n    background-color: Highlight;\n    color: HighlightText;\n    border-color: Highlight;\n  }\n  .refresh-button svg {\n    fill: currentColor;\n  }\n  .color-swatches {\n    background-color: Canvas;\n    border: 1px solid ButtonText;\n  }\n  .color-swatches-label {\n    color: ButtonText;\n  }\n  .color-swatches-error {\n    color: ButtonText;\n  }\n  .color-swatch {\n    border: 2px solid ButtonText;\n    forced-color-adjust: none;\n  }\n  .color-swatch:hover {\n    border-color: Highlight;\n  }\n  .wordcloud-landing-page {\n    background-color: Canvas;\n  }\n  .wordcloud-landing-icon {\n    color: ButtonText;\n  }\n  .wordcloud-landing-title {\n    color: ButtonText;\n  }\n  .wordcloud-landing-instructions p,\n  .wordcloud-landing-instructions li,\n  .wordcloud-landing-instructions strong {\n    color: ButtonText;\n  }\n  .wordcloud-landing-instructions .required,\n  .wordcloud-landing-instructions .optional {\n    color: ButtonText;\n  }\n  .wordcloud-landing-instructions li::before {\n    color: ButtonText;\n  }\n  .wordcloud-landing-features {\n    border-top-color: ButtonText;\n  }\n  .wordcloud-landing-features .features-hint {\n    color: ButtonText;\n  }\n  .wordcloud-landing-version {\n    color: ButtonText;\n  }\n}\n/* Focus visible for accessibility */\n.word:focus-visible {\n  outline: 2px solid #0F6CBD;\n  outline-offset: 2px;\n}\n/* Responsive adjustments */\n@media (max-width: 300px) {\n  .wordcloud-landing-page {\n    padding: 16px;\n  }\n  .wordcloud-landing-title {\n    font-size: 16px;\n  }\n  .wordcloud-landing-instructions p {\n    font-size: 11px;\n  }\n  .wordcloud-landing-instructions li {\n    font-size: 10px;\n  }\n  .wordcloud-landing-features .features-hint {\n    font-size: 10px;\n  }\n}\n/* Scrollbar styling for Fluent 2 */\n.word-cloud-container::-webkit-scrollbar {\n  width: 8px;\n  height: 8px;\n}\n.word-cloud-container::-webkit-scrollbar-track {\n  background: transparent;\n}\n.word-cloud-container::-webkit-scrollbar-thumb {\n  background-color: #C8C6C4;\n  border-radius: 4px;\n  border: 2px solid transparent;\n  background-clip: padding-box;\n}\n.word-cloud-container::-webkit-scrollbar-thumb:hover {\n  background-color: #A19F9D;\n}\n/* Subtle surface for cards */\n.word-cloud-surface {\n  background-color: #FAFAFA;\n  border-radius: 8px;\n  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.04), 0 1px 2px rgba(0, 0, 0, 0.06);\n}\n/* Fluent 2 elevation levels */\n.elevation-1 {\n  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.04), 0 1px 2px rgba(0, 0, 0, 0.06);\n}\n.elevation-2 {\n  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08), 0 1px 4px rgba(0, 0, 0, 0.06);\n}\n.elevation-3 {\n  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12), 0 2px 8px rgba(0, 0, 0, 0.08);\n}\n\n",
+    "iconBase64": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAIAAAAC64paAAAAPElEQVR4nGP4TwFgGEyaO3AA2msmx9kuRANqa6bI2RCQhhfQUjM5zjYmEVBPM0XORgMzMQC9NBMJBk4zAOhG2R5vXOMlAAAAAElFTkSuQmCC"
+  },
+  "visualEntryPoint": "",
+  "externalJS": [],
+  "assets": {
+    "icon": "assets/icon.png"
+  }
+}

@@ -224,7 +224,12 @@ cultureInfo en-US
 			            "State": "Generated"
 			          }
 			        },
-			        {},
+			        {
+			          "state": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
 			        {
 			          "state province": {
 			            "State": "Generated",
@@ -876,7 +881,12 @@ cultureInfo en-US
 			            "State": "Generated"
 			          }
 			        },
-			        {},
+			        {
+			          "state": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
 			        {
 			          "state province": {
 			            "State": "Generated",
@@ -7136,7 +7146,12 @@ cultureInfo en-US
 			            "State": "Generated"
 			          }
 			        },
-			        {},
+			        {
+			          "state": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
 			        {
 			          "state province": {
 			            "State": "Generated",
@@ -7574,7 +7589,11 @@ cultureInfo en-US
 			              "Role": "territory"
 			            },
 			            "Verbs": [
-			              {}
+			              {
+			                "state": {
+			                  "State": "Generated"
+			                }
+			              }
 			            ],
 			            "PrepositionalPhrases": [
 			              {
@@ -9367,7 +9386,11 @@ cultureInfo en-US
 			              "Role": "account"
 			            },
 			            "Verbs": [
-			              {}
+			              {
+			                "state": {
+			                  "State": "Generated"
+			                }
+			              }
 			            ],
 			            "PrepositionalPhrases": [
 			              {
@@ -9885,7 +9908,11 @@ cultureInfo en-US
 			              "Role": "account"
 			            },
 			            "Verbs": [
-			              {}
+			              {
+			                "state": {
+			                  "State": "Generated"
+			                }
+			              }
 			            ],
 			            "PrepositionalPhrases": [
 			              {

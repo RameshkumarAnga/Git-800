@@ -1,0 +1,37 @@
+table 'Shape map for regions'
+	lineageTag: 8d0ec681-d26f-49dd-ae4a-2d6a94b62b41
+	sourceLineageTag: c4fe54e8-8120-4307-833a-9d4eb0a0f9e6
+
+	measure 'Total Sales' = EXTERNALMEASURE("Total Sales", VARIANT, "DirectQuery to AS - b61f1fb3-db93-481e-a308-cb99db714dc0/7b201774-9a43-43b8-9edf-9b6a77ec7123")
+		formatString: 0
+		lineageTag: ae08d6e8-dd8e-4bbf-9f9e-0fdd7f1f50c1
+		sourceLineageTag: 9f15b6af-9b1f-4502-bbdd-d305717b0dd0
+
+	measure 'Region Gradient Color' = EXTERNALMEASURE("Region Gradient Color", VARIANT, "DirectQuery to AS - b61f1fb3-db93-481e-a308-cb99db714dc0/7b201774-9a43-43b8-9edf-9b6a77ec7123")
+		lineageTag: 1bef2e35-0d18-4023-83f7-95f7be8afd8d
+		sourceLineageTag: 6a1de7fa-992b-463f-9edd-e2de7a35a114
+
+	column 'Sales amt'
+		dataType: int64
+		lineageTag: 893044d4-1d17-4ff6-956d-72c894423ec0
+		sourceLineageTag: a20ad4d6-6e44-43d4-9472-5ab316696fa7
+		sourceColumn: Sales amt
+
+	partition 'Shape map for regions-partition' = entity
+		mode: directQuery
+		source
+			entityName: Shape map for regions
+			expressionSource: 'DirectQuery to AS - b61f1fb3-db93-481e-a308-cb99db714dc0/7b201774-9a43-43b8-9edf-9b6a77ec7123'
+
+		annotation ONT_WorkspaceId = 00000000-0000-0000-0000-000000000000
+
+		annotation ONT_ItemId = 77ec7123-9b6a-9edf-43b8-9a437b201774
+
+		annotation ONT_ItemKind = SemanticModel
+
+		annotation ONT_ItemName = ONT_ALM_ITEM_NAME
+
+		annotation ONT_WorkspaceName = WORKSPACE_NAME_PLACEHOLDER
+
+		annotation ONT_PinnedAtUtc = 2026-10-27T07:25:54.2599420+00:00
+

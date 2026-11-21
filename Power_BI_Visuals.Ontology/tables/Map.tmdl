@@ -1,0 +1,23 @@
+/// Hidden helper table listing US states and Australian territories with random values, used for map visual demos.
+table Map
+	lineageTag: a5fce571-e9dc-4e21-aa4b-25b037a9ac03
+	sourceLineageTag: 9e8f248f-04a5-4f9a-bc73-d5479656519f
+
+	partition Map-partition = entity
+		mode: directQuery
+		source
+			entityName: Map
+			expressionSource: 'DirectQuery to AS - b61f1fb3-db93-481e-a308-cb99db714dc0/7b201774-9a43-43b8-9edf-9b6a77ec7123'
+
+		annotation ONT_WorkspaceId = 00000000-0000-0000-0000-000000000000
+
+		annotation ONT_ItemId = 77ec7123-9b6a-9edf-43b8-9a437b201774
+
+		annotation ONT_ItemKind = SemanticModel
+
+		annotation ONT_ItemName = ONT_ALM_ITEM_NAME
+
+		annotation ONT_WorkspaceName = WORKSPACE_NAME_PLACEHOLDER
+
+		annotation ONT_PinnedAtUtc = 2026-10-27T07:25:54.2599420+00:00
+

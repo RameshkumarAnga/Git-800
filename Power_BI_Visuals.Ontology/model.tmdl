@@ -1,0 +1,22 @@
+model Model
+
+ref table Map
+ref table Formatting
+ref table Markdown
+ref table 'Field parameter'
+ref table 'Scatter symmetry'
+ref table 'Gantt software project'
+ref table 'Category parameter'
+ref table Financials
+ref table Calculations
+ref table 'Time Calculation'
+ref table Date
+ref table 'Shape map for regions'
+ref table 'Shape map for stores'
+ref table 'SalesLT Financials'
+
+ref entity Financials
+ref entity Date
+
+ref namespace default
+

@@ -9,7 +9,7 @@ model Model
 
 annotation __PBI_TimeIntelligenceEnabled = 0
 
-annotation PBI_QueryOrder = ["Year1","Year2"]
+annotation PBI_QueryOrder = ["Year1","Year2","SalesLT Financials"]
 
 annotation PBI_ProTooling = ["CalcGroup","DaxCopilot_Change_Accepted_In_Desktop","DaxQueryView_Desktop","TMDLView_Desktop","MCP-PBIModeling","WebModelingEdit"]
 
@@ -27,6 +27,7 @@ ref table 'Time Calculation'
 ref table Date
 ref table 'Shape map for regions'
 ref table 'Shape map for stores'
+ref table 'SalesLT Financials'
 
 ref cultureInfo en-US
 

@@ -1,0 +1,12 @@
+entity Date
+	lineageTag: 9f7435ca-0bc5-47de-9c4c-f6a80a64419b
+	backingTable: Date
+
+	/// First day of the month, used for monthly-level aggregations.
+	property Monthly
+		dataType: dateTime
+		lineageTag: bd21ff94-d959-47e4-95e9-65227cfb4605
+
+		backingConfiguration
+			valueColumn: Date.Monthly
+

@@ -1,0 +1,30 @@
+/// Date dimension table covering 2025–2026 with Year, Quarter, Month, Day of Week, and Month Year attributes for time intelligence.
+table Date
+	lineageTag: 1a2d8ee1-e8a8-462b-948e-2d73ca69b77a
+	sourceLineageTag: b002f691-2a53-4fb2-b5a0-24c884632d3d
+
+	/// First day of the month, used for monthly-level aggregations.
+	column Monthly
+		dataType: dateTime
+		lineageTag: bd21ff94-d959-47e4-95e9-65227cfb4605
+		sourceLineageTag: 2e7bb133-33e4-4bf8-9321-130bb8953200
+		sourceColumn: Monthly
+
+	partition Date-partition = entity
+		mode: directQuery
+		source
+			entityName: Date
+			expressionSource: 'DirectQuery to AS - b61f1fb3-db93-481e-a308-cb99db714dc0/7b201774-9a43-43b8-9edf-9b6a77ec7123'
+
+		annotation ONT_WorkspaceId = 00000000-0000-0000-0000-000000000000
+
+		annotation ONT_ItemId = 77ec7123-9b6a-9edf-43b8-9a437b201774
+
+		annotation ONT_ItemKind = SemanticModel
+
+		annotation ONT_ItemName = ONT_ALM_ITEM_NAME
+
+		annotation ONT_WorkspaceName = WORKSPACE_NAME_PLACEHOLDER
+
+		annotation ONT_PinnedAtUtc = 2026-10-27T07:25:54.2599420+00:00
+

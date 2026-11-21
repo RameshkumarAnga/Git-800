@@ -1,0 +1,29 @@
+/// Calculation group providing reusable time intelligence variants (e.g., MoM, YoY, YTD) applied to base measures.
+table 'Time Calculation'
+	lineageTag: 3bb7c00e-bdcd-45b0-8721-02d482ba2267
+	sourceLineageTag: 855d4a7d-79ae-4753-ab07-d45b0d8f889a
+
+	/// Calculation item selector (e.g., Current, MoM, YoY, YTD) applied to the base measure in context.
+	column 'Time Calculation'
+		dataType: string
+		lineageTag: 725eedee-3ae0-48ab-9fc4-0eddfd67de74
+		sourceLineageTag: 79c3211b-451a-4006-808c-5324dda82647
+
+	partition 'Time Calculation-partition' = entity
+		mode: directQuery
+		source
+			entityName: Time Calculation
+			expressionSource: 'DirectQuery to AS - b61f1fb3-db93-481e-a308-cb99db714dc0/7b201774-9a43-43b8-9edf-9b6a77ec7123'
+
+		annotation ONT_WorkspaceId = 00000000-0000-0000-0000-000000000000
+
+		annotation ONT_ItemId = 77ec7123-9b6a-9edf-43b8-9a437b201774
+
+		annotation ONT_ItemKind = SemanticModel
+
+		annotation ONT_ItemName = ONT_ALM_ITEM_NAME
+
+		annotation ONT_WorkspaceName = WORKSPACE_NAME_PLACEHOLDER
+
+		annotation ONT_PinnedAtUtc = 2026-10-27T07:25:54.2599420+00:00
+

@@ -1,0 +1,119 @@
+/// Sample financial fact data with sales, costs, profit, and discount details by segment, country, product, discount band, and month.
+table 'SalesLT Financials'
+	lineageTag: ecfbd9fb-b90e-4e32-8281-7dba9271d382
+	sourceLineageTag: 36dc0167-c589-4a14-8bd1-9d596b3382f6
+
+	column Segment
+		dataType: string
+		lineageTag: 5ce9bdeb-f55c-4a8f-8f8b-efc530541568
+		sourceLineageTag: 7f462580-5a6e-4ca8-a61d-04554b913c19
+		sourceColumn: Segment
+
+	column Country
+		dataType: string
+		lineageTag: 21d898ed-683f-4913-8753-637acad97f1e
+		sourceLineageTag: cea1cb75-33af-427e-9fbb-a155791da4d1
+		sourceColumn: Country
+
+	column Product
+		dataType: string
+		lineageTag: 947b8dae-fb4d-4787-b5aa-f95b0dd890b8
+		sourceLineageTag: 0f306176-90e3-4977-a2c4-323f8e161eea
+		sourceColumn: Product
+
+	column 'Discount Band'
+		dataType: string
+		lineageTag: 4b82fd65-ba9c-4b09-82a0-d8b0c06527c5
+		sourceLineageTag: 20fbea93-ab77-46f8-bc72-b48b08ec03e2
+		sourceColumn: Discount Band
+
+	column 'Units Sold'
+		dataType: double
+		lineageTag: 425baad1-6f5c-44a0-8ccc-650ba7c98303
+		sourceLineageTag: 3ac26a7a-5797-4ce2-b9ad-2560810803ee
+		sourceColumn: Units Sold
+
+	column 'Manufacturing Price'
+		dataType: int64
+		lineageTag: de43f9ed-4f74-400c-a093-8b23b2dc9cee
+		sourceLineageTag: 185420c9-e9f4-4c88-b057-79904554662a
+		sourceColumn: Manufacturing Price
+
+	column 'Sale Price'
+		dataType: int64
+		lineageTag: 51a1f5e7-6128-41f9-9222-808232c2abbe
+		sourceLineageTag: 46ce4905-5be9-408d-9874-1479b68a0ae3
+		sourceColumn: Sale Price
+
+	column 'Gross Sales'
+		dataType: decimal
+		lineageTag: 39a4bd73-efa3-4e1d-b1cb-055f77d719d0
+		sourceLineageTag: 3259b9b0-4dc8-4d77-8f2e-65e3ec104358
+		sourceColumn: Gross Sales
+
+	column Discounts
+		dataType: double
+		lineageTag: a278df0c-4964-4791-b646-4c05273d150d
+		sourceLineageTag: aebe2985-a622-447d-b1b2-51a9285c4697
+		sourceColumn: Discounts
+
+	column ' Sales'
+		dataType: decimal
+		lineageTag: 1325309f-e030-429a-a107-6d02f67e43f9
+		sourceLineageTag: 94e3d353-af42-4b8f-89e0-a40d17e3aced
+		sourceColumn: " Sales"
+
+	column COGS
+		dataType: decimal
+		lineageTag: 68d55341-573a-4632-8089-517fe729085b
+		sourceLineageTag: a35eb7d3-7aa1-421a-aeb5-bfbb8c8779df
+		sourceColumn: COGS
+
+	column Profit
+		dataType: decimal
+		lineageTag: 90a1d0b4-884c-4242-b69a-fb1f2e13746c
+		sourceLineageTag: df427eb7-8878-457d-ad18-e845cf93d1da
+		sourceColumn: Profit
+
+	column Date
+		dataType: dateTime
+		lineageTag: f9fec870-6f8e-4fad-bd9c-a20e2cdf88f6
+		sourceLineageTag: bd58efc0-2cf9-4dc6-9a99-f7dd866ed761
+		sourceColumn: Date
+
+	column 'Month Number'
+		dataType: int64
+		lineageTag: 1df3b06e-97bc-4552-9804-3b76b4a6a002
+		sourceLineageTag: b8a0180c-70cc-441c-bc09-0417af17963d
+		sourceColumn: Month Number
+
+	column 'Month Name'
+		dataType: string
+		lineageTag: 294f9931-c9d7-49b3-a6ca-0f9880f5b931
+		sourceLineageTag: a37e8deb-54e2-4dbe-a3e4-787392686d4b
+		sourceColumn: Month Name
+
+	column Year
+		dataType: int64
+		lineageTag: e6b0ef20-4dd9-4484-b009-51a9ba3cfdb4
+		sourceLineageTag: 7c91dff4-7196-4eec-977d-fb604de58eec
+		sourceColumn: Year
+
+	partition 'SalesLT Financials-partition' = entity
+		mode: directQuery
+		source
+			entityName: SalesLT Financials
+			expressionSource: 'DirectQuery to AS - b61f1fb3-db93-481e-a308-cb99db714dc0/7b201774-9a43-43b8-9edf-9b6a77ec7123'
+
+		annotation ONT_WorkspaceId = 00000000-0000-0000-0000-000000000000
+
+		annotation ONT_ItemId = 77ec7123-9b6a-9edf-43b8-9a437b201774
+
+		annotation ONT_ItemKind = SemanticModel
+
+		annotation ONT_ItemName = ONT_ALM_ITEM_NAME
+
+		annotation ONT_WorkspaceName = WORKSPACE_NAME_PLACEHOLDER
+
+		annotation ONT_PinnedAtUtc = 2026-10-27T07:25:54.2599420+00:00
+

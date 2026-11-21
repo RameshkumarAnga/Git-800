@@ -1,0 +1,294 @@
+/// Measure table grouping all reusable DAX measures (sales, COGS, profit, MoM, YoY, YTD).
+table Calculations
+	lineageTag: 0b12bf33-b8a4-4481-bbfa-fed7d28e6e04
+	sourceLineageTag: df461a75-e5fe-4877-a07a-2432e148b444
+
+	/// Average revenue per unit sold (Sales divided by Units).
+	measure 'Avg Selling Price' = EXTERNALMEASURE("Avg Selling Price", VARIANT, "DirectQuery to AS - b61f1fb3-db93-481e-a308-cb99db714dc0/7b201774-9a43-43b8-9edf-9b6a77ec7123")
+		formatString: \$#,0;(\$#,0);\$#,0
+		lineageTag: 985fc716-74bf-4185-b5ec-1072b1a5cef4
+		sourceLineageTag: 254580fe-f33a-4021-8a29-7a65a3db112b
+
+		annotation PBI_FormatHint = {"currencyCulture":"en-US"}
+
+	/// Average cost per unit sold (COGS divided by Units).
+	measure 'COGS per Unit' = EXTERNALMEASURE("COGS per Unit", VARIANT, "DirectQuery to AS - b61f1fb3-db93-481e-a308-cb99db714dc0/7b201774-9a43-43b8-9edf-9b6a77ec7123")
+		formatString: \$#,0;(\$#,0);\$#,0
+		lineageTag: 33807567-1b16-4610-a0da-72b389f68c67
+		sourceLineageTag: 2d2f7bc7-7d5d-41d0-9b0e-96786236fc4e
+
+		annotation PBI_FormatHint = {"currencyCulture":"en-US"}
+
+	/// Change in profit compared to the prior month.
+	measure 'Profit MoM' = EXTERNALMEASURE("Profit MoM", VARIANT, "DirectQuery to AS - b61f1fb3-db93-481e-a308-cb99db714dc0/7b201774-9a43-43b8-9edf-9b6a77ec7123")
+		formatString: \$#,0;(\$#,0);\$#,0
+		lineageTag: 7549e5ea-7434-4fcf-b22e-6e6c8fc40eb6
+		sourceLineageTag: 1851a6c7-1ac6-41cb-af39-9b36d3ee9776
+
+		annotation PBI_FormatHint = {"currencyCulture":"en-US"}
+
+	/// Percentage change in profit compared to the prior month.
+	measure 'Profit MoM %' = EXTERNALMEASURE("Profit MoM %", VARIANT, "DirectQuery to AS - b61f1fb3-db93-481e-a308-cb99db714dc0/7b201774-9a43-43b8-9edf-9b6a77ec7123")
+		formatString: #,0%;-#,0%;#,0%
+		lineageTag: bfb702da-591d-4e77-a013-ae81474c5915
+		sourceLineageTag: 24b42765-a06e-40cd-b48a-3d1e96bb2958
+
+	/// Change in sales revenue compared to the same period last year. At totals, only compares months that exist in both years.
+	measure 'Sales YoY' = EXTERNALMEASURE("Sales YoY", VARIANT, "DirectQuery to AS - b61f1fb3-db93-481e-a308-cb99db714dc0/7b201774-9a43-43b8-9edf-9b6a77ec7123")
+		formatString: \$#,0;(\$#,0);\$#,0
+		lineageTag: 12215721-e51b-4895-a6b6-f0f8d2a4740e
+		sourceLineageTag: b4f269fe-56a8-470c-913e-40828d1a52e9
+
+		annotation PBI_FormatHint = {"currencyCulture":"en-US"}
+
+	/// Percentage change in sales revenue compared to the same period last year. At totals, only compares months that exist in both years.
+	measure 'Sales YoY %' = EXTERNALMEASURE("Sales YoY %", VARIANT, "DirectQuery to AS - b61f1fb3-db93-481e-a308-cb99db714dc0/7b201774-9a43-43b8-9edf-9b6a77ec7123")
+		formatString: #,0%;-#,0%;#,0%
+		lineageTag: f5a6b8a2-f3e7-4021-8e35-50bf0cf123e7
+		sourceLineageTag: 5c613fb8-1842-4965-9ba3-60651d96d218
+
+	/// Year-to-date sales from January through the latest month with data in the current year.
+	measure 'Sales YTD' = EXTERNALMEASURE("Sales YTD", VARIANT, "DirectQuery to AS - b61f1fb3-db93-481e-a308-cb99db714dc0/7b201774-9a43-43b8-9edf-9b6a77ec7123")
+		formatString: \$#,0;(\$#,0);\$#,0
+		lineageTag: 50b496d4-a01b-44ae-872e-9454caade999
+		sourceLineageTag: 489e1aaa-3711-430f-a130-be1313a81d98
+
+		annotation PBI_FormatHint = {"currencyCulture":"en-US"}
+
+	/// Total cost of goods sold.
+	measure COGS = EXTERNALMEASURE("COGS", VARIANT, "DirectQuery to AS - b61f1fb3-db93-481e-a308-cb99db714dc0/7b201774-9a43-43b8-9edf-9b6a77ec7123")
+		formatString: \$#,0;(\$#,0);\$#,0
+		lineageTag: cafbb13d-00ce-476b-8681-e7a7630a584b
+		sourceLineageTag: c633e45a-0db5-41c0-b2b2-f5aa154cb690
+
+		annotation PBI_FormatHint = {"currencyCulture":"en-US"}
+
+	/// Total discount amount applied to sales.
+	measure Discounts = EXTERNALMEASURE("Discounts", VARIANT, "DirectQuery to AS - b61f1fb3-db93-481e-a308-cb99db714dc0/7b201774-9a43-43b8-9edf-9b6a77ec7123")
+		formatString: \$#,0;(\$#,0);\$#,0
+		lineageTag: 015497ea-b59a-4293-b9b6-4e0778bf64b4
+		sourceLineageTag: 0ff52b66-c0f9-4b4d-9f2b-e303b8e23d2c
+
+		annotation PBI_FormatHint = {"currencyCulture":"en-US"}
+
+		annotation __PBI_SemanticLinks = [{"LinkTarget":{"TableName":"Financials","TableItemName":"Month Name (clusters)","ObjectType":4},"LinkType":"UsedInGroup"}]
+
+	/// Total sales revenue before discounts are applied.
+	measure 'Gross Sales' = EXTERNALMEASURE("Gross Sales", VARIANT, "DirectQuery to AS - b61f1fb3-db93-481e-a308-cb99db714dc0/7b201774-9a43-43b8-9edf-9b6a77ec7123")
+		formatString: \$#,0;(\$#,0);\$#,0
+		lineageTag: 8e4a4082-5049-4889-81be-974626ac85a1
+		sourceLineageTag: 4736df94-7fee-45fd-a58f-9f9faff06dbe
+
+		annotation PBI_FormatHint = {"currencyCulture":"en-US"}
+
+	/// Net profit calculated as Sales minus COGS.
+	measure Profit = EXTERNALMEASURE("Profit", VARIANT, "DirectQuery to AS - b61f1fb3-db93-481e-a308-cb99db714dc0/7b201774-9a43-43b8-9edf-9b6a77ec7123")
+		formatString: \$#,0;(\$#,0);\$#,0
+		lineageTag: 870fac96-21bd-4aee-aa79-5197dbe2c44e
+		sourceLineageTag: 531c4cfc-f6a0-4450-8822-a9cf92039efa
+
+		annotation PBI_FormatHint = {"currencyCulture":"en-US"}
+
+	/// Total net sales revenue after discounts.
+	measure Sales = EXTERNALMEASURE("Sales", VARIANT, "DirectQuery to AS - b61f1fb3-db93-481e-a308-cb99db714dc0/7b201774-9a43-43b8-9edf-9b6a77ec7123")
+		formatString: \$#,0;(\$#,0);\$#,0
+		lineageTag: 0285a71e-0b04-4d10-95cf-82eecd5d17a1
+		sourceLineageTag: 256c2d69-3fb3-46b7-82d6-374023463a24
+
+		annotation __PBI_SemanticLinks = [{"LinkTarget":{"TableName":"Financials","TableItemName":"Month Name (clusters)","ObjectType":4},"LinkType":"UsedInGroup"}]
+
+	/// Total number of units sold.
+	measure Units = EXTERNALMEASURE("Units", VARIANT, "DirectQuery to AS - b61f1fb3-db93-481e-a308-cb99db714dc0/7b201774-9a43-43b8-9edf-9b6a77ec7123")
+		formatString: #,0
+		lineageTag: 9b8f9d61-a167-43cf-9d5f-4b910b7d4999
+		sourceLineageTag: 82ad2da1-5e2e-4600-8c6d-7cf159fc4673
+
+	/// Change in units sold compared to the prior month.
+	measure 'Units MoM' = EXTERNALMEASURE("Units MoM", VARIANT, "DirectQuery to AS - b61f1fb3-db93-481e-a308-cb99db714dc0/7b201774-9a43-43b8-9edf-9b6a77ec7123")
+		formatString: #,0
+		lineageTag: d9bce1cf-9b8c-4d96-b224-ad27f82c8fac
+		sourceLineageTag: 1376fd1e-1413-43f5-8067-d6e621e9862d
+
+	/// Percentage change in units sold compared to the prior month.
+	measure 'Units MoM %' = EXTERNALMEASURE("Units MoM %", VARIANT, "DirectQuery to AS - b61f1fb3-db93-481e-a308-cb99db714dc0/7b201774-9a43-43b8-9edf-9b6a77ec7123")
+		formatString: #,0%;-#,0%;#,0%
+		lineageTag: 1a6e8696-2615-475f-a9d0-33abbc72e801
+		sourceLineageTag: 27f49a06-0d4f-492f-b9b1-e072d20d4739
+
+	/// Change in units sold compared to the same period last year. At totals, only compares months that exist in both years.
+	measure 'Units YoY' = EXTERNALMEASURE("Units YoY", VARIANT, "DirectQuery to AS - b61f1fb3-db93-481e-a308-cb99db714dc0/7b201774-9a43-43b8-9edf-9b6a77ec7123")
+		lineageTag: e0133f9d-57cb-4259-8b8a-46d0bee4e033
+		sourceLineageTag: 64367b98-b9a5-46c3-91c4-282efe0622c2
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	/// Percentage change in units sold compared to the same period last year. At totals, only compares months that exist in both years.
+	measure 'Units YoY %' = EXTERNALMEASURE("Units YoY %", VARIANT, "DirectQuery to AS - b61f1fb3-db93-481e-a308-cb99db714dc0/7b201774-9a43-43b8-9edf-9b6a77ec7123")
+		formatString: #,0%;-#,0%;#,0%
+		lineageTag: e3571097-c945-4d5f-bdc6-f47070a45d45
+		sourceLineageTag: 5f9aebd1-8528-4f9b-ac4a-42886fe4df84
+
+	/// Profit as a percentage of Sales. Indicates how much of each sales dollar is retained as profit.
+	measure 'Gross Margin %' = EXTERNALMEASURE("Gross Margin %", VARIANT, "DirectQuery to AS - b61f1fb3-db93-481e-a308-cb99db714dc0/7b201774-9a43-43b8-9edf-9b6a77ec7123")
+		formatString: #,0%;-#,0%;#,0%
+		lineageTag: 39a6a382-ecf0-4ba8-a969-943bc6afa793
+		sourceLineageTag: a8f8a8d2-fdb9-4a55-88bf-163327321fd5
+
+	/// Discounts as a percentage of Gross Sales. Shows how much revenue is given away through discounting.
+	measure 'Discount % of Gross' = EXTERNALMEASURE("Discount % of Gross", VARIANT, "DirectQuery to AS - b61f1fb3-db93-481e-a308-cb99db714dc0/7b201774-9a43-43b8-9edf-9b6a77ec7123")
+		formatString: #,0%;-#,0%;#,0%
+		lineageTag: ab23816d-9104-4d90-84c0-b53b949a4f99
+		sourceLineageTag: 45803d86-8e4e-4a81-9e3f-3e81c8d07857
+
+	/// Total sales for the most recent year in the current filter context.
+	measure 'Sales Current Year' = EXTERNALMEASURE("Sales Current Year", VARIANT, "DirectQuery to AS - b61f1fb3-db93-481e-a308-cb99db714dc0/7b201774-9a43-43b8-9edf-9b6a77ec7123")
+		formatString: \$#,0;(\$#,0);\$#,0
+		lineageTag: fbd88616-e31f-49f0-9695-4869ad4a6ca7
+		sourceLineageTag: e8026d78-c69f-4dc0-9327-98279acdf61f
+
+		annotation PBI_FormatHint = {"currencyCulture":"en-US"}
+
+	/// Total sales for the year prior to the most recent year in the current filter context.
+	measure 'Sales Previous Year' = EXTERNALMEASURE("Sales Previous Year", VARIANT, "DirectQuery to AS - b61f1fb3-db93-481e-a308-cb99db714dc0/7b201774-9a43-43b8-9edf-9b6a77ec7123")
+		formatString: \$#,0;(\$#,0);\$#,0
+		lineageTag: f0d1d3a8-8bae-47dd-8b73-f9415e83c3c1
+		sourceLineageTag: d26f04ee-416a-4a88-b672-4a2c61b48867
+
+		annotation PBI_FormatHint = {"currencyCulture":"en-US"}
+
+	/// Average profit earned per unit sold (Profit divided by Units).
+	measure 'Profit per Unit' = EXTERNALMEASURE("Profit per Unit", VARIANT, "DirectQuery to AS - b61f1fb3-db93-481e-a308-cb99db714dc0/7b201774-9a43-43b8-9edf-9b6a77ec7123")
+		formatString: \$#,0.00;(\$#,0.00);\$#,0.00
+		lineageTag: 64162d3b-2dea-49c9-9d20-d5efca8ed288
+		sourceLineageTag: 5bb95d23-264b-4469-a965-039cbad35461
+
+		annotation PBI_FormatHint = {"currencyCulture":"en-US"}
+
+	/// Sum of RandomValue from the Map table, used for the map visual demo.
+	measure 'Some value' = EXTERNALMEASURE("Some value", VARIANT, "DirectQuery to AS - b61f1fb3-db93-481e-a308-cb99db714dc0/7b201774-9a43-43b8-9edf-9b6a77ec7123")
+		formatString: #,0
+		lineageTag: 3752a73c-bbf2-4b85-8bec-54f7673977a4
+		sourceLineageTag: 846b688e-6444-49ec-9ad5-3e484e102601
+
+	/// Change in sales revenue compared to the prior month.
+	measure 'Sales MoM' = EXTERNALMEASURE("Sales MoM", VARIANT, "DirectQuery to AS - b61f1fb3-db93-481e-a308-cb99db714dc0/7b201774-9a43-43b8-9edf-9b6a77ec7123")
+		lineageTag: bb314ab2-fa56-4e2d-ae0b-c31d3df9b2e3
+		sourceLineageTag: be8ae058-7849-4a63-ad05-45813bbb2229
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	/// Percentage change in sales revenue compared to the prior month.
+	measure 'Sales MoM %' = EXTERNALMEASURE("Sales MoM %", VARIANT, "DirectQuery to AS - b61f1fb3-db93-481e-a308-cb99db714dc0/7b201774-9a43-43b8-9edf-9b6a77ec7123")
+		formatString: #,0%;-#,0%;#,0%
+		lineageTag: a0d9ade8-7447-407f-b0ec-7ee5e3afdbca
+		sourceLineageTag: 3eabaee0-75a6-47a1-9912-2057e407186e
+
+	/// Change in cost of goods sold compared to the prior month.
+	measure 'COGS MoM' = EXTERNALMEASURE("COGS MoM", VARIANT, "DirectQuery to AS - b61f1fb3-db93-481e-a308-cb99db714dc0/7b201774-9a43-43b8-9edf-9b6a77ec7123")
+		lineageTag: f4374c92-cfa2-4a13-befe-dde236ed1a15
+		sourceLineageTag: 02177985-69bc-4271-ad90-7a511451e8a5
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	/// Percentage change in cost of goods sold compared to the prior month.
+	measure 'COGS MoM %' = EXTERNALMEASURE("COGS MoM %", VARIANT, "DirectQuery to AS - b61f1fb3-db93-481e-a308-cb99db714dc0/7b201774-9a43-43b8-9edf-9b6a77ec7123")
+		formatString: #,0%;-#,0%;#,0%
+		lineageTag: 234e0f81-9d12-4323-98cc-1845190d6830
+		sourceLineageTag: f01a3c56-af71-46fb-b380-1c768d56c62f
+
+	/// Change in cost of goods sold compared to the same period last year. At totals, only compares months that exist in both years.
+	measure 'COGS YoY' = EXTERNALMEASURE("COGS YoY", VARIANT, "DirectQuery to AS - b61f1fb3-db93-481e-a308-cb99db714dc0/7b201774-9a43-43b8-9edf-9b6a77ec7123")
+		lineageTag: 729dea84-7257-405e-afd1-9a16738b3c9a
+		sourceLineageTag: 04728d7a-6c4f-44c5-a58f-382d367cece2
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	/// Percentage change in cost of goods sold compared to the same period last year. At totals, only compares months that exist in both years.
+	measure 'COGS YoY %' = EXTERNALMEASURE("COGS YoY %", VARIANT, "DirectQuery to AS - b61f1fb3-db93-481e-a308-cb99db714dc0/7b201774-9a43-43b8-9edf-9b6a77ec7123")
+		formatString: #,0%;-#,0%;#,0%
+		lineageTag: 1524c203-9a6f-4872-af8f-64723ad2f353
+		sourceLineageTag: f3bceee0-2e82-4b5e-b964-0a8a5a3c53ed
+
+	/// Change in gross sales compared to the prior month.
+	measure 'Gross Sales MoM' = EXTERNALMEASURE("Gross Sales MoM", VARIANT, "DirectQuery to AS - b61f1fb3-db93-481e-a308-cb99db714dc0/7b201774-9a43-43b8-9edf-9b6a77ec7123")
+		lineageTag: d561cac7-c05f-4423-9c87-11833c3879cb
+		sourceLineageTag: 47e3d280-46b3-4d80-b0e7-ef88f455a094
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	/// Percentage change in gross sales compared to the prior month.
+	measure 'Gross Sales MoM %' = EXTERNALMEASURE("Gross Sales MoM %", VARIANT, "DirectQuery to AS - b61f1fb3-db93-481e-a308-cb99db714dc0/7b201774-9a43-43b8-9edf-9b6a77ec7123")
+		formatString: #,0%;-#,0%;#,0%
+		lineageTag: 0b66f0a8-d5ee-41ae-b2ed-299edb2714da
+		sourceLineageTag: 4f9fce24-9ffe-4891-8dae-5ea63f61572e
+
+	/// Change in gross sales compared to the same period last year. At totals, only compares months that exist in both years.
+	measure 'Gross Sales YoY' = EXTERNALMEASURE("Gross Sales YoY", VARIANT, "DirectQuery to AS - b61f1fb3-db93-481e-a308-cb99db714dc0/7b201774-9a43-43b8-9edf-9b6a77ec7123")
+		lineageTag: 5b2960d5-bdec-4b8f-b0d9-004f69e55fb4
+		sourceLineageTag: 79cdece5-2ec8-4bb0-b1e4-560a51c84cce
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	/// Percentage change in gross sales compared to the same period last year. At totals, only compares months that exist in both years.
+	measure 'Gross Sales YoY %' = EXTERNALMEASURE("Gross Sales YoY %", VARIANT, "DirectQuery to AS - b61f1fb3-db93-481e-a308-cb99db714dc0/7b201774-9a43-43b8-9edf-9b6a77ec7123")
+		formatString: #,0%;-#,0%;#,0%
+		lineageTag: 0cffb414-6ca3-4936-aa44-7171ef4f4123
+		sourceLineageTag: ffa1eede-e9fa-438b-91c9-8a8a2198e90b
+
+	/// Change in discount amount compared to the prior month.
+	measure 'Discounts MoM' = EXTERNALMEASURE("Discounts MoM", VARIANT, "DirectQuery to AS - b61f1fb3-db93-481e-a308-cb99db714dc0/7b201774-9a43-43b8-9edf-9b6a77ec7123")
+		lineageTag: 53b34f67-9fca-4d0d-b33d-6406530a3144
+		sourceLineageTag: 3b169b07-362a-4a12-88b1-ffb78db3630b
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	/// Percentage change in discount amount compared to the prior month.
+	measure 'Discounts MoM %' = EXTERNALMEASURE("Discounts MoM %", VARIANT, "DirectQuery to AS - b61f1fb3-db93-481e-a308-cb99db714dc0/7b201774-9a43-43b8-9edf-9b6a77ec7123")
+		formatString: #,0%;-#,0%;#,0%
+		lineageTag: 870d3934-addd-4ed1-a8da-24431ef957e7
+		sourceLineageTag: 49c2dd8f-7bf9-4f22-a669-703ac60fb421
+
+	/// Change in discount amount compared to the same period last year. At totals, only compares months that exist in both years.
+	measure 'Discounts YoY' = EXTERNALMEASURE("Discounts YoY", VARIANT, "DirectQuery to AS - b61f1fb3-db93-481e-a308-cb99db714dc0/7b201774-9a43-43b8-9edf-9b6a77ec7123")
+		lineageTag: 0b9d975b-50b3-4c15-9d09-95d1d927d68d
+		sourceLineageTag: cc9b13b5-93e7-4217-b836-8fa1195db649
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	/// Percentage change in discount amount compared to the same period last year. At totals, only compares months that exist in both years.
+	measure 'Discounts YoY %' = EXTERNALMEASURE("Discounts YoY %", VARIANT, "DirectQuery to AS - b61f1fb3-db93-481e-a308-cb99db714dc0/7b201774-9a43-43b8-9edf-9b6a77ec7123")
+		formatString: #,0%;-#,0%;#,0%
+		lineageTag: dea18229-2596-49c8-9789-35fbc30d08e9
+		sourceLineageTag: 1daef4f6-1e3f-4371-ab09-33d3beb51708
+
+	/// Change in profit compared to the same period last year. At totals, only compares months that exist in both years.
+	measure 'Profit YoY' = EXTERNALMEASURE("Profit YoY", VARIANT, "DirectQuery to AS - b61f1fb3-db93-481e-a308-cb99db714dc0/7b201774-9a43-43b8-9edf-9b6a77ec7123")
+		lineageTag: 16f30ac1-9b55-4f7e-a60d-2172590f99df
+		sourceLineageTag: cf2b7c06-329f-49ec-afec-09a0098ab5af
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	/// Percentage change in profit compared to the same period last year. At totals, only compares months that exist in both years.
+	measure 'Profit YoY %' = EXTERNALMEASURE("Profit YoY %", VARIANT, "DirectQuery to AS - b61f1fb3-db93-481e-a308-cb99db714dc0/7b201774-9a43-43b8-9edf-9b6a77ec7123")
+		formatString: #,0%;-#,0%;#,0%
+		lineageTag: 31b016b1-50b8-4448-81b7-fa70ff02303c
+		sourceLineageTag: 22df66ec-1e0e-4449-99ca-85ff5c71fce0
+
+	partition Calculations-partition = entity
+		mode: directQuery
+		source
+			entityName: Calculations
+			expressionSource: 'DirectQuery to AS - b61f1fb3-db93-481e-a308-cb99db714dc0/7b201774-9a43-43b8-9edf-9b6a77ec7123'
+
+		annotation ONT_WorkspaceId = 00000000-0000-0000-0000-000000000000
+
+		annotation ONT_ItemId = 77ec7123-9b6a-9edf-43b8-9a437b201774
+
+		annotation ONT_ItemKind = SemanticModel
+
+		annotation ONT_ItemName = ONT_ALM_ITEM_NAME
+
+		annotation ONT_WorkspaceName = WORKSPACE_NAME_PLACEHOLDER
+
+		annotation ONT_PinnedAtUtc = 2026-10-27T07:25:54.2599420+00:00
+

@@ -1,0 +1,177 @@
+/// Measure table for measures used in conditional formatting, titles, colors, and icons.
+table Formatting
+	lineageTag: 4897ef42-e77c-4fc9-b28a-38372e2b8126
+	sourceLineageTag: d66db350-8ec9-47df-85d5-4e0cf7dfda08
+
+	/// Constant value 1, used as the upper bound for percentage-style data bars and gauges.
+	measure 100% = EXTERNALMEASURE("100%", VARIANT, "DirectQuery to AS - b61f1fb3-db93-481e-a308-cb99db714dc0/7b201774-9a43-43b8-9edf-9b6a77ec7123")
+		formatString: 0
+		displayFolder: Values
+		lineageTag: 4f1ca8f0-cdb7-495b-aeb4-40584099ceff
+		sourceLineageTag: 5fbf58fa-f941-4920-b854-4a84320ee699
+
+	/// Constant value 0.75, used as a target/threshold for conditional formatting.
+	measure 75% = EXTERNALMEASURE("75%", VARIANT, "DirectQuery to AS - b61f1fb3-db93-481e-a308-cb99db714dc0/7b201774-9a43-43b8-9edf-9b6a77ec7123")
+		displayFolder: Values
+		lineageTag: 01ef0c28-036f-4565-96f3-ac985fb7e32e
+		sourceLineageTag: 2c420bdb-b90a-4973-b6b5-96df1146e530
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	/// Dynamic title showing the segment with the highest total sales in the current filter context.
+	measure 'Title Total Sales Top Segment' = EXTERNALMEASURE("Title Total Sales Top Segment", VARIANT, "DirectQuery to AS - b61f1fb3-db93-481e-a308-cb99db714dc0/7b201774-9a43-43b8-9edf-9b6a77ec7123")
+		displayFolder: Titles
+		lineageTag: c84dbfe1-dd31-4f62-9b03-7f0261cc8d7f
+		sourceLineageTag: 504123ea-9cd3-4d3d-8b77-88d06cfae4fa
+
+	/// Variant of the top-segment title used directly as a DAX measure title.
+	measure 'Title Total Sales Top Segment (DAX measure)' = EXTERNALMEASURE("Title Total Sales Top Segment (DAX measure)", VARIANT, "DirectQuery to AS - b61f1fb3-db93-481e-a308-cb99db714dc0/7b201774-9a43-43b8-9edf-9b6a77ec7123")
+		displayFolder: Titles
+		lineageTag: abcaf578-8397-403f-94d4-c9a49a8fc39e
+		sourceLineageTag: a355fcfc-7c5d-4d3b-8a8f-2f97a712ba43
+
+	/// Helper text/link measure pointing users to docs on table conditional formatting.
+	measure 'Learn more about table conditional formatting' = EXTERNALMEASURE("Learn more about table conditional formatting", VARIANT, "DirectQuery to AS - b61f1fb3-db93-481e-a308-cb99db714dc0/7b201774-9a43-43b8-9edf-9b6a77ec7123")
+		displayFolder: Titles
+		lineageTag: d51acf75-965e-48d6-ac3e-ce3f14c3ec51
+		sourceLineageTag: 447fb25e-7904-4c29-8570-013733dd0864
+		dataCategory: WebUrl
+
+	/// Hex color code returned per Discount Band, used to color visuals consistently.
+	measure 'Discount Band Color' = EXTERNALMEASURE("Discount Band Color", VARIANT, "DirectQuery to AS - b61f1fb3-db93-481e-a308-cb99db714dc0/7b201774-9a43-43b8-9edf-9b6a77ec7123")
+		displayFolder: Colors
+		lineageTag: 16619927-69fd-4376-967e-eab9167814d5
+		sourceLineageTag: c32ca556-6d89-4eda-bd0b-6f87c6cf8d07
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	/// DAX-measure variant of Discount Band Color used in conditional formatting rules.
+	measure 'Discount Band Color (DAX measure)' = EXTERNALMEASURE("Discount Band Color (DAX measure)", VARIANT, "DirectQuery to AS - b61f1fb3-db93-481e-a308-cb99db714dc0/7b201774-9a43-43b8-9edf-9b6a77ec7123")
+		displayFolder: Colors
+		lineageTag: f9481ba8-4281-4d9e-8c79-50baf1d4ce12
+		sourceLineageTag: 4e09a0ae-c66e-4cfa-94e4-0442f86dfa9d
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	/// Dynamic title displaying total sales for the current filter context.
+	measure 'Title total sales' = EXTERNALMEASURE("Title total sales", VARIANT, "DirectQuery to AS - b61f1fb3-db93-481e-a308-cb99db714dc0/7b201774-9a43-43b8-9edf-9b6a77ec7123")
+		displayFolder: Titles
+		lineageTag: be162d45-6cbe-472e-acc0-62259976b2bb
+		sourceLineageTag: 36ffce8b-caf0-4798-8b50-f88627ae80a8
+
+	/// Icon from https://remixicon.com/
+	measure 'COGS icon' = EXTERNALMEASURE("COGS icon", VARIANT, "DirectQuery to AS - b61f1fb3-db93-481e-a308-cb99db714dc0/7b201774-9a43-43b8-9edf-9b6a77ec7123")
+		displayFolder: Icons
+		lineageTag: fa9bc2d0-800e-43c5-bb91-dee77450effd
+		sourceLineageTag: fb222c20-eaaa-46f5-bc9c-e9cdb9b1f9c6
+		dataCategory: ImageUrl
+
+	/// Icon from https://remixicon.com/
+	measure 'Discount icon' = EXTERNALMEASURE("Discount icon", VARIANT, "DirectQuery to AS - b61f1fb3-db93-481e-a308-cb99db714dc0/7b201774-9a43-43b8-9edf-9b6a77ec7123")
+		displayFolder: Icons
+		lineageTag: ae6b2757-709d-4eb3-97e0-48997422eb40
+		sourceLineageTag: d9fb359e-3e75-4e0a-b9df-3f51a2c3a624
+		dataCategory: ImageUrl
+
+	/// Icon (URL/SVG) representing the Month dimension, used in card and table visuals.
+	measure 'Month icon' = EXTERNALMEASURE("Month icon", VARIANT, "DirectQuery to AS - b61f1fb3-db93-481e-a308-cb99db714dc0/7b201774-9a43-43b8-9edf-9b6a77ec7123")
+		displayFolder: Icons
+		lineageTag: fd6660be-959d-47e9-9487-78f5ea3de758
+		sourceLineageTag: 8893af94-37b9-42dd-9e15-e78e1e898112
+		dataCategory: ImageUrl
+
+	/// Icon from https://remixicon.com/
+	measure 'Profit icon' = EXTERNALMEASURE("Profit icon", VARIANT, "DirectQuery to AS - b61f1fb3-db93-481e-a308-cb99db714dc0/7b201774-9a43-43b8-9edf-9b6a77ec7123")
+		displayFolder: Icons
+		lineageTag: 26e87989-c178-4488-befb-e4e95ff5fd53
+		sourceLineageTag: 1d1e9fe8-6c51-42c5-bc17-ca8137d876de
+		dataCategory: ImageUrl
+
+	/// Icon from https://remixicon.com/
+	measure 'Sales icon' = EXTERNALMEASURE("Sales icon", VARIANT, "DirectQuery to AS - b61f1fb3-db93-481e-a308-cb99db714dc0/7b201774-9a43-43b8-9edf-9b6a77ec7123")
+		displayFolder: Icons
+		lineageTag: 4bdc29f2-c13e-4190-8405-9a0c8e6526ef
+		sourceLineageTag: 79f31f5f-e8af-4ff7-8fa1-98a983323ec8
+		dataCategory: ImageUrl
+
+	/// Icon from https://remixicon.com/
+	measure 'Segment icon' = EXTERNALMEASURE("Segment icon", VARIANT, "DirectQuery to AS - b61f1fb3-db93-481e-a308-cb99db714dc0/7b201774-9a43-43b8-9edf-9b6a77ec7123")
+		displayFolder: Icons
+		lineageTag: 797878bb-9b63-4929-8a79-6b0266a8120e
+		sourceLineageTag: fbfe7a72-1877-4e94-9199-57aca5332666
+		dataCategory: ImageUrl
+
+	/// Icon from https://remixicon.com/
+	measure 'Segment icon (white)' = EXTERNALMEASURE("Segment icon (white)", VARIANT, "DirectQuery to AS - b61f1fb3-db93-481e-a308-cb99db714dc0/7b201774-9a43-43b8-9edf-9b6a77ec7123")
+		displayFolder: Icons
+		lineageTag: b0e172d3-3fcb-42bf-a023-9b1d8a6c03fc
+		sourceLineageTag: 8845b45b-cbed-4402-a731-7213d148c146
+		dataCategory: ImageUrl
+
+	/// Icon from https://remixicon.com/
+	measure 'Segment: Channel partners' = EXTERNALMEASURE("Segment: Channel partners", VARIANT, "DirectQuery to AS - b61f1fb3-db93-481e-a308-cb99db714dc0/7b201774-9a43-43b8-9edf-9b6a77ec7123")
+		displayFolder: Icons
+		lineageTag: 646f9986-7219-44d0-b139-32f7722abf55
+		sourceLineageTag: cc55af7b-7226-48d8-8fc0-eaa3e8ad55cb
+		dataCategory: ImageUrl
+
+	/// Icon from https://remixicon.com/
+	measure 'Segment: Enterprise icon' = EXTERNALMEASURE("Segment: Enterprise icon", VARIANT, "DirectQuery to AS - b61f1fb3-db93-481e-a308-cb99db714dc0/7b201774-9a43-43b8-9edf-9b6a77ec7123")
+		displayFolder: Icons
+		lineageTag: 51224d2c-c5d0-4bd0-8b40-951fb1d3ad60
+		sourceLineageTag: 88d7f0a8-928c-479b-baa5-25fdcd22a01e
+		dataCategory: ImageUrl
+
+	/// Icon from https://remixicon.com/
+	measure 'Segment: Government icon' = EXTERNALMEASURE("Segment: Government icon", VARIANT, "DirectQuery to AS - b61f1fb3-db93-481e-a308-cb99db714dc0/7b201774-9a43-43b8-9edf-9b6a77ec7123")
+		displayFolder: Icons
+		lineageTag: c80f8072-f14f-40b6-af7c-4482cab68168
+		sourceLineageTag: b999349e-eda2-47e0-a65f-ba8d4eac8dac
+		dataCategory: ImageUrl
+
+	/// Icon from https://remixicon.com/
+	measure 'Segment: Midmarket icon' = EXTERNALMEASURE("Segment: Midmarket icon", VARIANT, "DirectQuery to AS - b61f1fb3-db93-481e-a308-cb99db714dc0/7b201774-9a43-43b8-9edf-9b6a77ec7123")
+		displayFolder: Icons
+		lineageTag: f5e8b23c-0add-4138-9c64-62ba3f218468
+		sourceLineageTag: df346341-1ad8-4d99-b83a-301d2b906c5e
+		dataCategory: ImageUrl
+
+	/// Icon from https://remixicon.com/
+	measure 'Segment: Small business icon' = EXTERNALMEASURE("Segment: Small business icon", VARIANT, "DirectQuery to AS - b61f1fb3-db93-481e-a308-cb99db714dc0/7b201774-9a43-43b8-9edf-9b6a77ec7123")
+		displayFolder: Icons
+		lineageTag: aebb2ca3-85a4-4a27-b589-86458ab83450
+		sourceLineageTag: cc45cca0-06f3-4b12-82e8-d54f9b1ca8d0
+		dataCategory: ImageUrl
+
+	/// Icon from https://remixicon.com/
+	measure 'Units icon' = EXTERNALMEASURE("Units icon", VARIANT, "DirectQuery to AS - b61f1fb3-db93-481e-a308-cb99db714dc0/7b201774-9a43-43b8-9edf-9b6a77ec7123")
+		displayFolder: Icons
+		lineageTag: be9a21d2-0273-45f7-b98f-d611243eef4b
+		sourceLineageTag: 46edeccc-0f83-491e-b672-e42b76605949
+		dataCategory: ImageUrl
+
+	measure 'Segment or Product Drill' = EXTERNALMEASURE("Segment or Product Drill", VARIANT, "DirectQuery to AS - b61f1fb3-db93-481e-a308-cb99db714dc0/7b201774-9a43-43b8-9edf-9b6a77ec7123")
+		displayFolder: Tooltips
+		lineageTag: b53c4e11-bb6f-4a40-8384-898d95c5369e
+		sourceLineageTag: 9874f2f3-4c1c-48b5-88bf-e1ce3af292f5
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition Formatting-partition = entity
+		mode: directQuery
+		source
+			entityName: Formatting
+			expressionSource: 'DirectQuery to AS - b61f1fb3-db93-481e-a308-cb99db714dc0/7b201774-9a43-43b8-9edf-9b6a77ec7123'
+
+		annotation ONT_WorkspaceId = 00000000-0000-0000-0000-000000000000
+
+		annotation ONT_ItemId = 77ec7123-9b6a-9edf-43b8-9a437b201774
+
+		annotation ONT_ItemKind = SemanticModel
+
+		annotation ONT_ItemName = ONT_ALM_ITEM_NAME
+
+		annotation ONT_WorkspaceName = WORKSPACE_NAME_PLACEHOLDER
+
+		annotation ONT_PinnedAtUtc = 2026-10-27T07:25:54.2599420+00:00
+

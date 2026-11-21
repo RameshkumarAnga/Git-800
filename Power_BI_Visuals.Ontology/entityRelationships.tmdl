@@ -1,0 +1,6 @@
+entityRelationship 'many to one'
+	label: many to one
+	lineageTag: 504c959a-6f75-4b20-89fd-e28507f44a75
+	fromEntity: Financials
+	toEntity: Date
+

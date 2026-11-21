@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Ontology",
+    "displayName": "Power_BI_Visuals"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "2958c6db-e8e6-ad06-41c7-5de31a2a8887"
+  }
+}

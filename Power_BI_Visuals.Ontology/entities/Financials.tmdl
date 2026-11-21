@@ -1,0 +1,12 @@
+entity Financials
+	lineageTag: e4200132-aa0d-42b1-abc1-fb68e302d388
+	backingTable: Financials
+
+	/// Clusters for Month Name
+	property 'Month Name (clusters)'
+		dataType: string
+		lineageTag: e35ad069-9412-498e-8a96-21046d3ad6bd
+
+		backingConfiguration
+			valueColumn: Financials.'Month Name (clusters)'
+

@@ -1,0 +1,51 @@
+/// Sample data of software-project tasks (start, end, progress, dependencies) for Gantt visual demos.
+table 'Gantt software project'
+	lineageTag: 0eaf6bd4-5e6c-4441-9d76-59e79b2754e8
+	sourceLineageTag: c287e114-ab1e-4921-b12a-cb5fedf6c255
+
+	/// Marker measure used for the Gantt chart demo.
+	measure FabCon = EXTERNALMEASURE("FabCon", VARIANT, "DirectQuery to AS - b61f1fb3-db93-481e-a308-cb99db714dc0/7b201774-9a43-43b8-9edf-9b6a77ec7123")
+		formatString: General Date
+		lineageTag: 934c0040-49c9-4c78-a3fe-1358f52178b8
+		sourceLineageTag: c3714bb6-261e-4871-bb26-df90f39f2dee
+
+	/// The start date of the task, rolling up to start date of category or entire project.
+	measure 'Start date' = EXTERNALMEASURE("Start date", VARIANT, "DirectQuery to AS - b61f1fb3-db93-481e-a308-cb99db714dc0/7b201774-9a43-43b8-9edf-9b6a77ec7123")
+		formatString: dd mmm yyyy
+		lineageTag: 2f0d8765-55cf-4068-b14f-859de10fd4b3
+		sourceLineageTag: 9049d0c7-57e2-489b-82b0-6d4097c340f5
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	/// For the task to show as a milestone, the end date should return blank.
+	measure 'End date' = EXTERNALMEASURE("End date", VARIANT, "DirectQuery to AS - b61f1fb3-db93-481e-a308-cb99db714dc0/7b201774-9a43-43b8-9edf-9b6a77ec7123")
+		formatString: dd mmm yyyy
+		lineageTag: a142f9fb-db35-4c01-9d33-ded767962bc2
+		sourceLineageTag: b6fe4680-ff36-4f67-8a66-7d10c48432c2
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	/// The percentage of the task that is completed.
+	measure 'Progress %' = EXTERNALMEASURE("Progress %", VARIANT, "DirectQuery to AS - b61f1fb3-db93-481e-a308-cb99db714dc0/7b201774-9a43-43b8-9edf-9b6a77ec7123")
+		formatString: #,0%;-#,0%;#,0%
+		lineageTag: 3dd631a6-4e31-43c5-98e6-e6ae7cd20f3e
+		sourceLineageTag: ddc65479-a2ba-47ee-bf48-744398369df5
+
+	partition 'Gantt software project-partition' = entity
+		mode: directQuery
+		source
+			entityName: Gantt software project
+			expressionSource: 'DirectQuery to AS - b61f1fb3-db93-481e-a308-cb99db714dc0/7b201774-9a43-43b8-9edf-9b6a77ec7123'
+
+		annotation ONT_WorkspaceId = 00000000-0000-0000-0000-000000000000
+
+		annotation ONT_ItemId = 77ec7123-9b6a-9edf-43b8-9a437b201774
+
+		annotation ONT_ItemKind = SemanticModel
+
+		annotation ONT_ItemName = ONT_ALM_ITEM_NAME
+
+		annotation ONT_WorkspaceName = WORKSPACE_NAME_PLACEHOLDER
+
+		annotation ONT_PinnedAtUtc = 2026-10-27T07:25:54.2599420+00:00
+

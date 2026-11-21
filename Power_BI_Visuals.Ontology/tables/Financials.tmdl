@@ -1,0 +1,30 @@
+/// Sample financial fact data with sales, costs, profit, and discount details by segment, country, product, discount band, and month.
+table Financials
+	lineageTag: 2cf27415-1c66-4703-b9e5-e59268308218
+	sourceLineageTag: 8e007377-8f22-4929-a737-bc7718ef6cc9
+
+	/// Clusters for Month Name
+	column 'Month Name (clusters)'
+		dataType: string
+		lineageTag: e35ad069-9412-498e-8a96-21046d3ad6bd
+		sourceLineageTag: 50e4af50-65c4-42a7-af4e-208d06264c85
+		sourceColumn: Month Name (clusters)
+
+	partition Financials-partition = entity
+		mode: directQuery
+		source
+			entityName: Financials
+			expressionSource: 'DirectQuery to AS - b61f1fb3-db93-481e-a308-cb99db714dc0/7b201774-9a43-43b8-9edf-9b6a77ec7123'
+
+		annotation ONT_WorkspaceId = 00000000-0000-0000-0000-000000000000
+
+		annotation ONT_ItemId = 77ec7123-9b6a-9edf-43b8-9a437b201774
+
+		annotation ONT_ItemKind = SemanticModel
+
+		annotation ONT_ItemName = ONT_ALM_ITEM_NAME
+
+		annotation ONT_WorkspaceName = WORKSPACE_NAME_PLACEHOLDER
+
+		annotation ONT_PinnedAtUtc = 2026-10-27T07:25:54.2599420+00:00
+

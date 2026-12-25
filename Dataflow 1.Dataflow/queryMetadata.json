@@ -8,20 +8,20 @@
   "documentLocale": "en-US",
   "gatewayObjectId": "eab3f563-ebaa-4385-995f-51017efd790a",
   "queriesMetadata": {
+    "DefaultDestination": {
+      "queryId": "1da78dc7-9f50-4202-9673-5e69bb3d74cc",
+      "queryName": "DefaultDestination",
+      "isHidden": true,
+      "loadEnabled": false
+    },
     "Financials": {
       "queryId": "c5797fa2-9ab7-4487-90ac-54a43c119a36",
       "queryName": "Financials",
       "loadEnabled": false
     },
     "Financials_DataDestination": {
-      "queryId": "b043f8c5-dc4a-4be3-87aa-7e7072b2e4ca",
+      "queryId": "8ae1794b-3486-46a2-9a40-cf63f897f291",
       "queryName": "Financials_DataDestination",
-      "isHidden": true,
-      "loadEnabled": false
-    },
-    "DefaultDestination": {
-      "queryId": "1da78dc7-9f50-4202-9673-5e69bb3d74cc",
-      "queryName": "DefaultDestination",
       "isHidden": true,
       "loadEnabled": false
     }

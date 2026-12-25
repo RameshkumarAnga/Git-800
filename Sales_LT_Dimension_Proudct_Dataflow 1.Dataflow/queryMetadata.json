@@ -13,6 +13,12 @@
       "queryName": "CustomerAddress",
       "loadEnabled": false
     },
+    "DefaultDestination": {
+      "queryId": "a42684ec-b3e6-4327-af10-1f06e8cfb2f0",
+      "queryName": "DefaultDestination",
+      "isHidden": true,
+      "loadEnabled": false
+    },
     "ProductCategory": {
       "queryId": "e5a6cd73-9569-4cde-806d-c777ec1c2d91",
       "queryName": "ProductCategory",
@@ -31,12 +37,6 @@
     "ProductModelProductDescription_DataDestination": {
       "queryId": "4b69884a-5058-4465-9b7b-e7abd25cd849",
       "queryName": "ProductModelProductDescription_DataDestination",
-      "isHidden": true,
-      "loadEnabled": false
-    },
-    "DefaultDestination": {
-      "queryId": "a42684ec-b3e6-4327-af10-1f06e8cfb2f0",
-      "queryName": "DefaultDestination",
       "isHidden": true,
       "loadEnabled": false
     }

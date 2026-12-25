@@ -8,15 +8,15 @@
   "documentLocale": "en-US",
   "gatewayObjectId": "eab3f563-ebaa-4385-995f-51017efd790a",
   "queriesMetadata": {
-    "ProductCategory": {
-      "queryId": "a82a2619-614d-442d-8bd1-2d094e192f5c",
-      "queryName": "ProductCategory",
-      "loadEnabled": false
-    },
     "DefaultDestination": {
       "queryId": "1961312a-2cdf-4cf9-a9d8-f34ff1ee7d72",
       "queryName": "DefaultDestination",
       "isHidden": true,
+      "loadEnabled": false
+    },
+    "ProductCategory": {
+      "queryId": "a82a2619-614d-442d-8bd1-2d094e192f5c",
+      "queryName": "ProductCategory",
       "loadEnabled": false
     }
   },

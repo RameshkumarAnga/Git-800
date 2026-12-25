@@ -8,6 +8,12 @@
   "documentLocale": "en-US",
   "gatewayObjectId": "eab3f563-ebaa-4385-995f-51017efd790a",
   "queriesMetadata": {
+    "DefaultDestination": {
+      "queryId": "039ba7fd-78b0-496f-825b-fbe3336bd8b5",
+      "queryName": "DefaultDestination",
+      "isHidden": true,
+      "loadEnabled": false
+    },
     "SalesOrderDetail": {
       "queryId": "bcc17c93-9b60-40b4-acfe-dc7291c8deaa",
       "queryName": "SalesOrderDetail",
@@ -16,12 +22,6 @@
     "SalesOrderHeader": {
       "queryId": "b45f146d-d4db-470a-8616-3d3919046d61",
       "queryName": "SalesOrderHeader",
-      "loadEnabled": false
-    },
-    "DefaultDestination": {
-      "queryId": "039ba7fd-78b0-496f-825b-fbe3336bd8b5",
-      "queryName": "DefaultDestination",
-      "isHidden": true,
       "loadEnabled": false
     }
   },

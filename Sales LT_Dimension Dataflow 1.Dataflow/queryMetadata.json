@@ -23,6 +23,12 @@
       "queryName": "CustomerAddress",
       "loadEnabled": false
     },
+    "DefaultDestination": {
+      "queryId": "aee8d9a7-28aa-4cd0-9428-b0dc2dc11291",
+      "queryName": "DefaultDestination",
+      "isHidden": true,
+      "loadEnabled": false
+    },
     "Product": {
       "queryId": "9432440f-4eb3-49cb-b7e7-10b05eae6d56",
       "queryName": "Product",
@@ -46,12 +52,6 @@
     "ProductModelProductDescription": {
       "queryId": "c98d60cf-b3e0-431f-beb3-57727a40905b",
       "queryName": "ProductModelProductDescription",
-      "loadEnabled": false
-    },
-    "DefaultDestination": {
-      "queryId": "aee8d9a7-28aa-4cd0-9428-b0dc2dc11291",
-      "queryName": "DefaultDestination",
-      "isHidden": true,
       "loadEnabled": false
     }
   },
